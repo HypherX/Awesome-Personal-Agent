@@ -1,0 +1,4143 @@
+schema_version: 1
+last_updated: '2026-12-03'
+timezone: Asia/Shanghai
+description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
+  and render the README.
+entries:
+- id: '2401.05459'
+  title: 'Personal LLM Agents: Insights and Survey about the Capability, Efficiency and Security'
+  year: 2024
+  venue: arXiv preprint
+  type: survey
+  section: surveys
+  tags:
+  - survey
+  - definition
+  - systems
+  - security
+  - on-device
+  summary: Early systems survey that defines personal LLM agents as models deeply integrated with personal
+    data, devices, and services, and reviews capability, efficiency, and security.
+  urls:
+    code: https://github.com/MobileLLM/Personal_LLM_Agents_Survey
+    paper: https://arxiv.org/abs/2401.05459
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuanchun Li
+  - Hao Wen
+  - Weijun Wang
+  - Xiangyu Li
+  - Yizhen Yuan
+  - Guohong Liu
+  - Jiacheng Liu
+  - Wenxing Xu
+  - Xiang Wang
+  - Yi Sun
+  - Rui Kong
+  - Yile Wang
+  - Hanfei Geng
+  - Jian Luan
+  - Xuefeng Jin
+  - Zilong Ye
+  - Guanjing Xiong
+  - Fan Zhang
+  - Xiang Li
+  - Mengwei Xu
+  - Zhijun Li
+  - Peng Li
+  - Yang Liu
+  - Ya-Qin Zhang
+  - Yunxin Liu
+  published: '2024-01-10'
+  arxiv: '2401.05459'
+- id: '2504.10147'
+  title: 'A Survey of Personalization: From RAG to Agent'
+  year: 2025
+  venue: arXiv preprint
+  type: survey
+  section: surveys
+  tags:
+  - survey
+  - personalization
+  - RAG
+  - agents
+  summary: Survey of personalization from personalized RAG through LLM agents (understanding, planning/execution,
+    and generation), with an official paper list.
+  urls:
+    code: https://github.com/Applied-Machine-Learning-Lab/Awesome-Personalized-RAG-Agent
+    paper: https://arxiv.org/abs/2504.10147
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xiaopeng Li
+  - Pengyue Jia
+  - Derong Xu
+  - Yi Wen
+  - Yingyi Zhang
+  - Wenlin Zhang
+  - Wanyu Wang
+  - Yichao Wang
+  - Zhaocheng Du
+  - Xiangyang Li
+  - Yong Liu
+  - Huifeng Guo
+  - Ruiming Tang
+  - Xiangyu Zhao
+  published: '2025-04-14'
+  arxiv: '2504.10147'
+- id: '2305.02750'
+  title: 'A Survey on Proactive Dialogue Systems: Problems, Methods, and Prospects'
+  year: 2023
+  venue: IJCAI 2023 Survey Track
+  type: survey
+  section: surveys
+  tags:
+  - survey
+  - proactivity
+  - dialogue
+  summary: 'Classic survey of proactive dialogue systems: leading the conversation toward system-side
+    goals, covering problems, methods, and prospects (pre-tool-agent era).'
+  urls:
+    paper: https://arxiv.org/abs/2305.02750
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yang Deng
+  - Wenqiang Lei
+  - Wai Lam
+  - Tat-Seng Chua
+  published: '2023-05-04'
+  arxiv: '2305.02750'
+- id: '2609.37267'
+  title: 'Foundations of Proactive Agents: Principles, Technical Layers, and Proactivity-Gym'
+  year: 2026
+  venue: arXiv preprint
+  type: survey
+  section: surveys
+  tags:
+  - survey
+  - proactivity
+  - evaluation
+  - principles
+  summary: Foundational account of proactive LLM agents around Task Capability, Temporal Allocation, and
+    Trust, plus a design space and the Proactivity-Gym testbed.
+  urls:
+    paper: https://arxiv.org/abs/2609.37267
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jio Oh
+  - Seunghyun Do
+  - Young-Jun Lee
+  - Steven Euijong Whang
+  - Dongyeop Kang
+  published: '2026-09-29'
+  arxiv: '2609.37267'
+- id: '2503.15515'
+  title: Towards Computer-Using Personal Agents
+  year: 2025
+  venue: arXiv preprint
+  type: survey
+  section: surveys
+  tags:
+  - survey
+  - computer-use
+  - privacy
+  - CUPA
+  summary: 'Position report proposing Computer-Using Personal Agents (CUPAs): CUAs with an external personal-data
+    repository so users retain control while automating tasks that need personal context.'
+  urls:
+    paper: https://arxiv.org/abs/2503.15515
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Piero A. Bonatti
+  - John Domingue
+  - Anna Lisa Gentile
+  - Andreas Harth
+  - Olaf Hartig
+  - Aidan Hogan
+  - Katja Hose
+  - Ernesto Jimenez-Ruiz
+  - Deborah L. McGuinness
+  - Chang Sun
+  - Ruben Verborgh
+  - Jesse Wright
+  published: '2025-01-31'
+  arxiv: '2503.15515'
+- id: '2409.11192'
+  title: 'Towards Ethical Personal AI Applications: Practical Considerations for AI Assistants with Long-Term
+    Memory'
+  year: 2024
+  venue: arXiv preprint
+  type: survey
+  section: surveys
+  tags:
+  - survey
+  - ethics
+  - memory
+  - privacy
+  summary: Practical ethics checklist for personal AI assistants with long-term memory, covering retention,
+    consent, and deployment risks.
+  urls:
+    paper: https://arxiv.org/abs/2409.11192
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Eunhae Lee
+  published: '2024-09-17'
+  arxiv: '2409.11192'
+- id: meta-muse
+  title: Muse (Meta)
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - proactivity
+  - memory
+  - delegation
+  - security
+  - connectors
+  summary: 'Meta''s personal AI agent (announced 8 Sep 2026): it works in the background, uses connectors,
+    remembers what matters, and can suggest actions unprompted; it runs in a dedicated Muse Secure VM,
+    with a separate Sentinel controlling egress and asking for approval before consequential actions.
+    Limited testing; not available in all locations.'
+  urls:
+    official: https://ai.meta.com/muse/
+    blog: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
+    design: https://muse.ai/blog/how-we-designed-muse
+    safety: https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse
+  added_date: '2026-12-03'
+  source: official
+  notes: Primary industrial reference for a consumer personal agent with isolation, approvals, memory,
+    and proactivity.
+- id: grok-bot
+  title: Grok Bot (xAI)
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - computer-use
+  - proactivity
+  - memory
+  - delegation
+  - teams
+  summary: xAI agent platform with a persistent cloud computer (browser, filesystem, terminal), memory,
+    initiative, and approval gates. Official product pages frame it as AI teammates for individuals and
+    teams (Slack/Teams; one machine per person); docs also describe personal-assistant workflows such
+    as calendar, email, and reservations.
+  urls:
+    official: https://x.ai/bot
+    docs: https://docs.grok.com/grok-bot/overview
+  added_date: '2026-12-03'
+  source: official
+  notes: Include with the official teammate framing; it has strong PA ingredients but is not marketed
+    only as a single-user life assistant.
+- id: chatgpt-memory-tasks
+  title: ChatGPT Memory and Scheduled Tasks (OpenAI)
+  year: 2025
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - memory
+  - proactivity
+  - personalization
+  summary: ChatGPT can remember preferences and details from chats and, where enabled, connected sources,
+    with user-visible memory controls. Pulse (preview launched 25 Sep 2025) delivered daily proactive
+    updates from memory, history, and optional Gmail/Calendar; OpenAI announced on 17 Jun 2026 that Pulse
+    would be sunset as proactive updates moved into Scheduled Tasks.
+  urls:
+    memory: https://help.openai.com/en/articles/8590148-memory-in-chatgpt
+    pulse: https://openai.com/index/introducing-chatgpt-pulse/
+    tasks: https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
+    release-notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+  added_date: '2026-12-03'
+  source: official
+- id: claude-cowork
+  title: Claude Cowork and computer use (Anthropic)
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - computer-use
+  - delegation
+  - harness
+  summary: Anthropic's Cowork can operate the user's computer—clicking, typing, opening apps, and working
+    with local files—when computer use is enabled, with per-app permission prompts. Official materials
+    present it as putting Claude to work on your computer rather than as a fully proactive life agent.
+  urls:
+    official: https://claude.com/product/cowork
+    help: https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork
+    blog: https://claude.com/resources/articles/dispatch-and-computer-use
+  added_date: '2026-12-03'
+  source: official
+- id: siri-ai
+  title: Siri AI and Apple Intelligence (Apple)
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - personalization
+  - on-device
+  - privacy
+  summary: Apple announced Siri AI in June 2026, and a September 2026 newsroom post presents it as a more
+    capable personal assistant that uses Apple Intelligence and personal context (such as messages, email,
+    and photos) and can act across apps. On-device and Private Cloud Compute framing is part of the official
+    Apple Intelligence story.
+  urls:
+    official: https://www.apple.com/apple-intelligence/
+    announce: https://www.apple.com/newsroom/2026/06/apple-introduces-siri-ai-a-profoundly-more-capable-and-personal-assistant/
+    available: https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/
+  added_date: '2026-12-03'
+  source: official
+- id: copilot-autopilot
+  title: Microsoft Copilot Autopilot
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - memory
+  - proactivity
+  - work-assistant
+  summary: 'Microsoft''s Autopilot, introduced with the redesigned Copilot in September 2026, is described
+    as a trusted personal teammate: a persistent cloud-hosted agent with its own workspace and memory
+    (conversation, personal, and workspace memories that users can review or correct).'
+  urls:
+    blog: https://blogs.microsoft.com/blog/2026/09/25/introducing-the-new-copilot-with-home-code-and-autopilot/
+    announcement: https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/autopilot-meet-your-trusted-personal-teammate/4572611
+    docs: https://learn.microsoft.com/en-us/copilot/autopilot/faq
+    memory: https://learn.microsoft.com/en-us/copilot/autopilot/memory
+  added_date: '2026-12-03'
+  source: official
+- id: google-gemini
+  title: 'Google Gemini Apps: Memory and Tasks'
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - memory
+  - personalization
+  - tasks
+  summary: Official Gemini Apps help documents describe Memory (personalization from past chats and remembered
+    details, with user controls) and Tasks (workflows that can store task memory about preferences, people,
+    and project context). This draft uses those official help pages; unofficial chronologies also mention
+    a 'Spark' always-on agent that was not independently confirmed on a Google blog here.
+  urls:
+    memory: https://support.google.com/gemini/answer/16598625?hl=en
+    past-chats: https://support.google.com/gemini/answer/16598469?hl=en
+    task-memory: https://support.google.com/gemini/answer/18920874?hl=en
+    tasks: https://support.google.com/gemini/answer/17094507?hl=en
+    release-notes: https://gemini.google/release-notes/
+  added_date: '2026-12-03'
+  source: official
+- id: openclaw
+  title: OpenClaw
+  year: 2026
+  venue: Open-source system
+  type: product
+  section: products
+  tags:
+  - product
+  - open-source
+  - self-hosted
+  - memory
+  - messaging
+  summary: Open-source, self-hosted personal AI assistant that runs on the user's Mac, Windows, or Linux
+    machine, talks over chat apps such as WhatsApp, Telegram, Discord, Slack, and iMessage, and keeps
+    sessions, memory, and credentials on the user's hardware.
+  urls:
+    official: https://openclaw.ai/
+    docs: https://docs.openclaw.ai/
+    code: https://github.com/openclaw/openclaw/
+  added_date: '2026-12-03'
+  source: official
+- id: pi-inflection
+  title: Pi (Inflection AI)
+  year: 2023
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - companion
+  - memory
+  - personalization
+  summary: Inflection's 'personal AI' for conversation, planning, reminders, and voice, with user-facing
+    memory controls. Closer to a companion/coach than a tool-using life agent; included because it is
+    a mature personal-AI product with persistent memory.
+  urls:
+    official: https://hey.pi.ai/
+    memory: https://help.pi.ai/en/articles/15425697-pi-s-memory
+  added_date: '2026-12-03'
+  source: official
+- id: rabbit-r1
+  title: rabbit r1 and rabbit OS3
+  year: 2024
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - hardware
+  - memory
+  - skills
+  summary: Pocket AI device officially described as a personal assistant you talk to with a button; rabbit's
+    OS3 launch presents an agentic operating system with persistent memory, skills, and connected computers.
+    Included as a hardware personal-assistant product; capability claims should be read from official
+    pages rather than third-party reviews.
+  urls:
+    official: https://www.rabbit.tech/rabbit-r1
+    os3: https://www.rabbit.tech/newsroom/rabbitos-3-launch
+  added_date: '2026-12-03'
+  source: official
+- id: '2310.08560'
+  title: 'MemGPT: Towards LLMs as Operating Systems'
+  year: 2023
+  venue: arXiv preprint
+  type: paper
+  section: products
+  tags:
+  - system
+  - memory
+  - os-metaphor
+  - letta
+  summary: Foundational systems paper treating an LLM as an OS with hierarchical memory management (MemGPT);
+    the associated product now lives at Letta (memgpt.ai redirects there).
+  urls:
+    project: https://research.memgpt.ai
+    official: https://www.letta.com/
+    paper: https://arxiv.org/abs/2310.08560
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Charles Packer
+  - Sarah Wooders
+  - Kevin Lin
+  - Vivian Fang
+  - Shishir G. Patil
+  - Ion Stoica
+  - Joseph E. Gonzalez
+  published: '2023-10-12'
+  arxiv: '2310.08560'
+- id: '2504.19413'
+  title: 'Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory'
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: products
+  tags:
+  - system
+  - memory
+  - production
+  summary: Mem0 describes a production-oriented long-term memory layer for AI agents, a widely used non-parametric
+    memory substrate for personal assistants.
+  urls:
+    paper: https://arxiv.org/abs/2504.19413
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Prateek Chhikara
+  - Dev Khant
+  - Saket Aryan
+  - Taranjeet Singh
+  - Deshraj Yadav
+  published: '2025-04-28'
+  arxiv: '2504.19413'
+- id: '2610.08699'
+  title: 'nanoMuse: An Open-Source Personal Agent for Every Device You Own'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: products
+  tags:
+  - system
+  - open-source
+  - on-device
+  - personal-agent
+  summary: Open-source personal-agent system aimed at running on everyday devices; use the GitHub repository
+    (the nanomuse.cn homepage did not respond during link checking).
+  urls:
+    code: https://github.com/nano-muse/nanoMuse
+    paper: https://arxiv.org/abs/2610.08699
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Guangyi Liu
+  - Yong Liu
+  - Jiangning Zhang
+  published: '2026-10-06'
+  arxiv: '2610.08699'
+- id: '2605.27141'
+  title: 'VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - proactivity
+  - memory
+  - long-horizon
+  summary: 'End-to-end P&P benchmark: temporally ordered per-user task sequences with preferences scattered
+    across fragmented interactions, plus proactive information-seeking and a pluggable memory interface.'
+  urls:
+    paper: https://arxiv.org/abs/2605.27141
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuxin Chen
+  - Yi Zhang
+  - Zhengzhou Cai
+  - Yaorui Shi
+  - Zhiyuan Yao
+  - Chenhang Cui
+  - Jingnan Zheng
+  - Yaqi Huo
+  - Xi Su
+  - Qi Gu
+  - Xunliang Cai
+  - Xiang Wang
+  - An Zhang
+  - Tat-Seng Chua
+  published: '2026-05-26'
+  arxiv: '2605.27141'
+- id: '2509.26490'
+  title: 'VitaBench: Benchmarking LLM Agents with Versatile Interactive Tasks in Real-world Applications'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - life-services
+  - tool-use
+  summary: 'VitaBench 1.0: interactive agents in realistic life-service applications (e.g., delivery,
+    in-store, travel); the substrate later extended by VitaBench 2.0 toward personalization and proactivity.'
+  urls:
+    project: https://vitabench.github.io/
+    paper: https://arxiv.org/abs/2509.26490
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Wei He
+  - Yueqing Sun
+  - Hongyan Hao
+  - Xueyuan Hao
+  - Zhikang Xia
+  - Qi Gu
+  - Chengcheng Han
+  - Dengchang Zhao
+  - Hui Su
+  - Kefeng Zhang
+  - Man Gao
+  - Xi Su
+  - Xiaodong Cai
+  - Xunliang Cai
+  - Yu Yang
+  - Yunke Zhao
+  published: '2025-09-30'
+  arxiv: '2509.26490'
+- id: '2611.40844'
+  title: 'JARVIS-Bench: Benchmarking Personal Intelligence Agents on Long-Horizon Real-User Daily Traces'
+  year: 2026
+  venue: NeurIPS 2026
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - proactivity
+  - real-user-traces
+  - emotion
+  summary: Personal intelligence benchmark built from long-horizon real-user daily traces, covering preference
+    learning, need anticipation, and proactive help (NeurIPS 2026).
+  urls:
+    project: https://agentmemoryworld.github.io/jarvis-bench/
+    code: https://github.com/AgentMemoryWorld/JARVIS-Bench
+    paper: https://arxiv.org/abs/2611.40844
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Weizhi Zhang
+  - Wei-Chieh Huang
+  - Yueqing Liang
+  - Liwei Jiang
+  - Zhengxiang Wang
+  - Liangwei Yang
+  - Zechen Li
+  - Yuchen Wu
+  - Haozhen Zhang
+  - Yu Wang
+  - Yuanchen Bei
+  - Yue Zhou
+  - Siqi Zhu
+  - Henry Peng Zou
+  - Jiahong Liu
+  - Xinni Zhang
+  - Paul Martin
+  - Joseph Marvin Imperial
+  - Yuyang Luo
+  - Xiongxiao Xu
+  - Baixiang Huang
+  - Shanglin Wu
+  - Lucas Resck
+  - Yibo Wang
+  - Yuqing Liu
+  - Langzhou He
+  - Chengze Li
+  - Yuxin Tian
+  - Kening Zheng
+  - Enze Ma
+  - Boi Huynh
+  - Zheng Hui
+  - Rui Yang
+  - Tao Feng
+  - Jie Yang
+  - Shanghao Li
+  - Haoran Wang
+  - Wooseong Yang
+  - Hanrong Zhang
+  - Huanhuan Ma
+  - Daye Yoon
+  - Yaozu Wu
+  - Shikan Lian
+  - Xiaoqian Ruan
+  - Fangxin Wang
+  - Hyeonjeong Park
+  - Hins Hu
+  - Wenzhe Fan
+  - Chen Wang
+  - Yifan Wang
+  - Jintao Huang
+  - Yijun Wang
+  - Haixin Wang
+  - Yating Wu
+  - Cheng Qian
+  - Yifan Gu
+  - Dongyuan Li
+  - Song Wang
+  - Aylin Caliskan
+  - Jindong Wang
+  - Xiao Luo
+  - Yankai Chen
+  - Kai Shu
+  - Xue Liu
+  - Yuexing Hao
+  - Xiaomin Li
+  - Philip S. Yu
+  published: '2026-11-30'
+  arxiv: '2611.40844'
+- id: '2608.10875'
+  title: 'VibeLifeBench: Can Your Life Agent Be Proactive and Persistent in a Living World?'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - persistence
+  - living-world
+  summary: Asks whether a life agent stays proactive and persistent in a world that keeps changing while
+    the agent is not being prompted, over week-scale rather than minute-scale tasks.
+  urls:
+    paper: https://arxiv.org/abs/2608.10875
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xiaohongshu Dots Studio
+  - Evolvent AI
+  published: '2026-08-11'
+  arxiv: '2608.10875'
+- id: '2611.12393'
+  title: 'AutoBuddy: Evaluating Proactive, Always-On Agents on Task Discovery and Execution in a Simulated
+    Workplace'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - always-on
+  - task-discovery
+  summary: Evaluates always-on workplace agents that must discover work in a simulated workspace and execute
+    it without being handed a task statement.
+  urls:
+    paper: https://arxiv.org/abs/2611.12393
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Shiqi Chen
+  - Daniel Madrigal Diaz
+  - Wei-Ning Chen
+  - Gbola Afonja
+  - Fangkai Yang
+  - Rujia Wang
+  - Chetan Bansal
+  - Victor Rühle
+  - Saravan Rajmohan
+  - Dongge Han
+  published: '2026-11-09'
+  arxiv: '2611.12393'
+- id: '2503.00771'
+  title: Evaluating Personalized Tool-Augmented LLMs from the Perspectives of Personalization and Proactivity
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - proactivity
+  - tool-use
+  summary: 'ETAPP evaluates personalized tool-augmented LLMs along two explicit axes: personalization
+    and proactivity.'
+  urls:
+    code: https://github.com/hypasd-art/ETAPP
+    paper: https://arxiv.org/abs/2503.00771
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yupu Hao
+  - Pengfei Cao
+  - Zhuoran Jin
+  - Huanxuan Liao
+  - Yubo Chen
+  - Kang Liu
+  - Jun Zhao
+  published: '2025-03-02'
+  arxiv: '2503.00771'
+- id: '2605.14678'
+  title: '$π$-Bench: Evaluating Proactive Personal Assistant Agents in Long-Horizon Workflows'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - personal-assistant
+  - long-horizon
+  summary: 'π-Bench: long-horizon personal-assistant workflows that require recognizing hidden intent
+    and offering proactive help.'
+  urls:
+    paper: https://arxiv.org/abs/2605.14678
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Haoran Zhang
+  - Luxin Xu
+  - Zhilin Wang
+  - Runquan Gui
+  - Shunkai Zhang
+  - Haodi Lei
+  - Zihao He
+  - Bingsu He
+  - Chicheng Qin
+  - Tong Zhu
+  - Xiaoye Qu
+  - Yang Yang
+  - Yu Cheng
+  - Yafu Li
+  published: '2026-05-14'
+  arxiv: '2605.14678'
+- id: '2605.28108'
+  title: 'Ask Now, Use Later: Benchmarking the Proactivity Gap in Long-Lived LLM Agents'
+  year: 2026
+  venue: EMNLP 2026 Main Conference
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - information-seeking
+  - long-lived
+  summary: 'ATRBench (''Ask Now, Use Later'') measures the proactivity gap: whether long-lived agents
+    ask for information that only pays off in later tasks.'
+  urls:
+    paper: https://arxiv.org/abs/2605.28108
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Bin Wu
+  - Guanyun Zou
+  - Bingbing Wang
+  - Huan Zhao
+  - Chuan Shi
+  published: '2026-05-27'
+  arxiv: '2605.28108'
+- id: '2611.13015'
+  title: 'From Questions to Decisions: Benchmarking How LLM Agents Acquire Decision-Relevant Information
+    from Human Beings'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - information-seeking
+  - decisions
+  summary: Ask2Decide tests whether agents ask humans for missing facts that would actually change the
+    optimal plan, rather than asking indiscriminately. Setting is general planning, but the question is
+    central to personal assistants.
+  urls:
+    paper: https://arxiv.org/abs/2611.13015
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuhan Tang
+  - Ke Fan
+  - Xinkai Zou
+  - Baichuan Mo
+  - Kangxin Cui
+  - Ao Qu
+  - Ou Zheng
+  - Jiangbo Yu
+  - Xuan Jiang
+  - Haris N. Koutsopoulos
+  - Jinhua Zhao
+  - Yuan Zhou
+  published: '2026-11-09'
+  arxiv: '2611.13015'
+  notes: 'Borderline: domains include operational planning, not only personal life.'
+- id: '2611.07508'
+  title: 'DelegateEval: Evaluating Platforms for Personal External Service Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - delegation
+  - external-services
+  - platforms
+  summary: DelegateEval evaluates platforms for personal agents that call external services on a user's
+    behalf.
+  urls:
+    paper: https://arxiv.org/abs/2611.07508
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jichao Li
+  - Jinrong Lu
+  - Manjiang Yu
+  - Zhixuan Liu
+  published: '2026-11-05'
+  arxiv: '2611.07508'
+- id: '2606.02470'
+  title: 'MCP-Persona: Benchmarking LLM Agents on Real-World Personal Applications via Environment Simulation'
+  year: 2026
+  venue: ICML 2026 Camera Ready
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personal-apps
+  - MCP
+  - environment
+  summary: MCP-Persona evaluates LLM agents on simulated real-world personal applications via MCP-style
+    environment interfaces.
+  urls:
+    code: https://github.com/wwh0411/MCP-Persona
+    paper: https://arxiv.org/abs/2606.02470
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Wenhao Wang
+  - Peizhi Niu
+  - Gongyi Zou
+  - Xiyuan Yang
+  - Jingxing Wang
+  - Haoting Shi
+  - Yaxin Du
+  - Jingyi Chai
+  - Xianghe Pang
+  - Shuo Tang
+  - Yanfeng Wang
+  - Siheng Chen
+  published: '2026-06-01'
+  arxiv: '2606.02470'
+- id: '2607.27354'
+  title: 'PAUSE: A User-Centric Benchmark for Personal AI Assistants in Unified Service Environments'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personal-assistant
+  - services
+  summary: PAUSE is a user-centric benchmark for personal AI assistants in unified service environments.
+  urls:
+    paper: https://arxiv.org/abs/2607.27354
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Haoyu Chen
+  - Xirui Shi
+  - Yuyao Wang
+  - Jerry Chen
+  - Di Niu
+  published: '2026-07-29'
+  arxiv: '2607.27354'
+- id: '2507.21071'
+  title: 'FingerTip 20K: A Benchmark for Proactive and Personalized Mobile LLM Agents'
+  year: 2025
+  venue: ICLR 2026 Poster
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - mobile
+  - proactivity
+  - personalization
+  - GUI
+  summary: FingerTip 20K benchmarks proactive intent prediction and personalized execution for mobile
+    LLM agents.
+  urls:
+    code: https://github.com/tsinghua-fib-lab/FingerTip-20K
+    paper: https://arxiv.org/abs/2507.21071
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Qinglong Yang
+  - Haoming Li
+  - Haotian Zhao
+  - Xiaokai Yan
+  - Jingtao Ding
+  - Fengli Xu
+  - Yong Li
+  published: '2025-06-09'
+  arxiv: '2507.21071'
+- id: '2510.00177'
+  title: 'PrefDisco: Benchmarking Proactive Personalized Reasoning'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - proactivity
+  - cold-start
+  summary: 'PrefDisco tests proactive personalized reasoning: asking questions to discover preferences
+    in the cold start, then using them.'
+  urls:
+    paper: https://arxiv.org/abs/2510.00177
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Shuyue Stella Li
+  - Avinandan Bose
+  - Faeze Brahman
+  - Simon Shaolei Du
+  - Pang Wei Koh
+  - Maryam Fazel
+  - Yulia Tsvetkov
+  published: '2025-09-30'
+  arxiv: '2510.00177'
+- id: '2510.17132'
+  title: Do LLMs Recognize Your Latent Preferences? A Benchmark for Latent Information Discovery in Personalized
+    Interaction
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - latent-preferences
+  summary: Evaluates whether models can discover latent, unstated preferences over multi-turn personalized
+    interaction.
+  urls:
+    paper: https://arxiv.org/abs/2510.17132
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Ioannis Tsaknakis
+  - Bingqing Song
+  - Shuyu Gan
+  - Dongyeop Kang
+  - Alfredo Garcia
+  - Gaowen Liu
+  - Charles Fleming
+  - Mingyi Hong
+  published: '2025-10-20'
+  arxiv: '2510.17132'
+- id: '2509.21730'
+  title: 'ProPerSim: Developing Proactive and Personalized AI Assistants through User-Assistant Simulation'
+  year: 2025
+  venue: ICLR 2026
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - simulation
+  - proactivity
+  - personalization
+  summary: ProPerSim uses user–assistant simulation in household scenarios to develop assistants that
+    are both proactive and personalized.
+  urls:
+    paper: https://arxiv.org/abs/2509.21730
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jiho Kim
+  - Junseong Choi
+  - Woosog Chay
+  - Daeun Kyung
+  - Yeonsu Kwon
+  - Yohan Jo
+  - Edward Choi
+  published: '2025-09-26'
+  arxiv: '2509.21730'
+- id: '2608.04003'
+  title: 'PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personal-agent
+  - self-improvement
+  - persistence
+  summary: PAST-Bench probes foundations of recursive self-improvement in personal agents, including controls
+    that isolate the effect of persistence.
+  urls:
+    code: https://github.com/Gen-Verse/PAST-Bench
+    paper: https://arxiv.org/abs/2608.04003
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Shuhan Xue
+  - Zixin Ding
+  - Yichen Shen
+  - Yinjie Wang
+  - Zhenfei Yin
+  - Yingcheng Wu
+  - Yuxin Chen
+  - Mengdi Wang
+  - Ling Yang
+  published: '2026-08-04'
+  arxiv: '2608.04003'
+- id: '2504.14225'
+  title: 'Know Me, Respond to Me: Benchmarking LLMs for Dynamic User Profiling and Personalized Responses
+    at Scale'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - persona
+  - memory
+  summary: 'PersonaMem (from ''Know Me, Respond to Me''): large-scale dynamic user-profiling and personalized-response
+    benchmark over long interaction histories, including preference evolution.'
+  urls:
+    code: https://github.com/bowen-upenn/PersonaMem
+    data: https://huggingface.co/datasets/bowen-upenn/PersonaMem-v1
+    paper: https://arxiv.org/abs/2504.14225
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Bowen Jiang
+  - Zhuoqun Hao
+  - Young-Min Cho
+  - Bryan Li
+  - Yuan Yuan
+  - Sihao Chen
+  - Lyle Ungar
+  - Camillo J. Taylor
+  - Dan Roth
+  published: '2025-04-19'
+  arxiv: '2504.14225'
+- id: '2512.06688'
+  title: 'PersonaMem-v2: Towards Personalized Intelligence via Learning Implicit User Personas and Agentic
+    Memory'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - memory
+  - implicit-persona
+  summary: PersonaMem-v2 targets implicit user personas and agentic memory, including compact memory that
+    is updated incrementally rather than by stuffing full histories.
+  urls:
+    data: https://huggingface.co/datasets/bowen-upenn/PersonaMem-v2
+    paper: https://arxiv.org/abs/2512.06688
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Bowen Jiang
+  - Yuan Yuan
+  - Maohao Shen
+  - Zhuoqun Hao
+  - Zhangchen Xu
+  - Zichen Chen
+  - Ziyi Liu
+  - Anvesh Rao Vijjini
+  - Jiashu He
+  - Hanchao Yu
+  - Radha Poovendran
+  - Gregory Wornell
+  - Lyle Ungar
+  - Dan Roth
+  - Sihao Chen
+  - Camillo Jose Taylor
+  published: '2025-12-07'
+  arxiv: '2512.06688'
+- id: '2608.21381'
+  title: 'PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation,
+    and Agentic Tasks'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - omni-platform
+  - agentic-tasks
+  summary: PersonaMem-v3 extends personal intelligence evaluation across platforms, combining user understanding,
+    recommendation, and agentic tasks.
+  urls:
+    paper: https://arxiv.org/abs/2608.21381
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Bowen Jiang
+  - Yuan Yuan
+  - Zhuoqun Hao
+  - Yuchen Liu
+  - Maohao Shen
+  - Sihao Chen
+  - Gregory Wornell
+  - Chris Callison-Burch
+  - Lyle Ungar
+  - Dan Roth
+  - Iordanis Fostiropoulos
+  - Qi Guo
+  - Xiangjun Fan
+  - Camillo J. Taylor
+  - Hanchao Yu
+  published: '2026-07-16'
+  arxiv: '2608.21381'
+- id: '2502.09597'
+  title: Do LLMs Recognize Your Preferences? Evaluating Personalized Preference Following in LLMs
+  year: 2025
+  venue: ICLR 2025 Oral
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - preference-following
+  summary: PrefEval measures whether LLMs actually follow user preferences in subsequent responses, a
+    basic personalization test still widely used as a baseline.
+  urls:
+    project: https://prefeval.github.io/
+    paper: https://arxiv.org/abs/2502.09597
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Siyan Zhao
+  - Mingyi Hong
+  - Yang Liu
+  - Devamanyu Hazarika
+  - Kaixiang Lin
+  published: '2025-02-13'
+  arxiv: '2502.09597'
+- id: '2402.17753'
+  title: Evaluating Very Long-Term Conversational Memory of LLM Agents
+  year: 2024
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - long-term-conversation
+  - canonical
+  summary: 'LoCoMo: canonical benchmark for very long-term conversational memory of LLM agents.'
+  urls:
+    project: https://snap-research.github.io/locomo/
+    paper: https://arxiv.org/abs/2402.17753
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Adyasha Maharana
+  - Dong-Ho Lee
+  - Sergey Tulyakov
+  - Mohit Bansal
+  - Francesco Barbieri
+  - Yuwei Fang
+  published: '2024-02-27'
+  arxiv: '2402.17753'
+- id: '2410.10813'
+  title: 'LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory'
+  year: 2024
+  venue: ICLR 2025
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - chat-assistant
+  - canonical
+  summary: LongMemEval benchmarks chat assistants on long-term interactive memory, including updates and
+    abstention, and has become a standard memory-assistant testbed.
+  urls:
+    code: https://github.com/xiaowu0162/LongMemEval
+    paper: https://arxiv.org/abs/2410.10813
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Di Wu
+  - Hongwei Wang
+  - Wenhao Yu
+  - Yuwei Zhang
+  - Kai-Wei Chang
+  - Dong Yu
+  published: '2024-10-14'
+  arxiv: '2410.10813'
+- id: '2603.23231'
+  title: 'PERMA: Benchmarking Personalized Memory Agents via Event-Driven Preference and Realistic Task
+    Environments'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  - event-driven
+  summary: PERMA benchmarks personalized memory agents with event-driven preference changes and more realistic
+    task environments.
+  urls:
+    code: https://github.com/MINE-USTC/PERMA
+    paper: https://arxiv.org/abs/2603.23231
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Shuochen Liu
+  - Junyi Zhu
+  - Long Shu
+  - Junda Lin
+  - Yuhao Chen
+  - Haotian Zhang
+  - Chao Zhang
+  - Derong Xu
+  - Jia Li
+  - Bo Tang
+  - Zhiyu Li
+  - Feiyu Xiong
+  - Enhong Chen
+  - Tong Xu
+  published: '2026-03-24'
+  arxiv: '2603.23231'
+- id: '2507.05257'
+  title: Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - incremental
+  - forgetting
+  summary: MemoryAgentBench evaluates agent memory through incremental multi-turn interactions, covering
+    retrieval, learning, long-range understanding, and forgetting.
+  urls:
+    paper: https://arxiv.org/abs/2507.05257
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuanzhe Hu
+  - Yu Wang
+  - Julian McAuley
+  published: '2025-07-07'
+  arxiv: '2507.05257'
+- id: '2511.03506'
+  title: 'HaluMem: Evaluating Hallucinations in Memory Systems of Agents'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - hallucination
+  - safety
+  summary: HaluMem evaluates hallucinations in agent memory systems across extraction, updating, and question
+    answering (fabrication, conflict, omission).
+  urls:
+    paper: https://arxiv.org/abs/2511.03506
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Ding Chen
+  - Simin Niu
+  - Kehang Li
+  - Peng Liu
+  - Xiangping Zheng
+  - Bo Tang
+  - Xinchi Li
+  - Feiyu Xiong
+  - Zhiyu Li
+  published: '2025-11-05'
+  arxiv: '2511.03506'
+- id: '2510.27246'
+  title: 'Beyond a Million Tokens: Benchmarking and Enhancing Long-Term Memory in LLMs'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - long-context
+  - BEAM
+  summary: BEAM ('Beyond a Million Tokens') benchmarks long-term memory over coherent, very long conversational
+    histories and studies methods for going beyond simple recall.
+  urls:
+    paper: https://arxiv.org/abs/2510.27246
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Mohammad Tavakoli
+  - Alireza Salemi
+  - Carrie Ye
+  - Mohamed Abdalla
+  - Hamed Zamani
+  - J Ross Mitchell
+  published: '2025-10-31'
+  arxiv: '2510.27246'
+- id: '2511.14937'
+  title: 'CIMemories: A Compositional Benchmark for Contextual Integrity of Persistent Memory in LLMs'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - privacy
+  - contextual-integrity
+  summary: CIMemories tests whether persistent memory is disclosed only in context-appropriate ways, a
+    privacy/governance benchmark rather than a pure recall test.
+  urls:
+    paper: https://arxiv.org/abs/2511.14937
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Niloofar Mireshghallah
+  - Neal Mangaokar
+  - Narine Kokhlikyan
+  - Arman Zharmagambetov
+  - Manzil Zaheer
+  - Saeed Mahloujifar
+  - Kamalika Chaudhuri
+  published: '2025-11-18'
+  arxiv: '2511.14937'
+- id: '2511.20857'
+  title: 'Evo-Memory: Benchmarking LLM Agent Test-time Learning with Self-Evolving Memory'
+  year: 2025
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - test-time-learning
+  - evolution
+  summary: Evo-Memory benchmarks self-evolving memory and test-time learning, rather than only static
+    conversational recall.
+  urls:
+    paper: https://arxiv.org/abs/2511.20857
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Tianxin Wei
+  - Noveen Sachdeva
+  - Benjamin Coleman
+  - Zhankui He
+  - Yuanchen Bei
+  - Xuying Ning
+  - Mengting Ai
+  - Yunzhe Li
+  - Jingrui He
+  - Ed H. Chi
+  - Chi Wang
+  - Shuo Chen
+  - Fernando Pereira
+  - Wang-Cheng Kang
+  - Derek Zhiyuan Cheng
+  published: '2025-11-25'
+  arxiv: '2511.20857'
+- id: '2511.13410'
+  title: 'Mem-PAL: Towards Memory-based Personalized Dialogue Assistants for Long-term User-Agent Interaction'
+  year: 2025
+  venue: AAAI 2026 (Oral)
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  - dialogue
+  summary: Mem-PAL (PAL-Bench) targets memory-based personalized dialogue assistants over long-term user–agent
+    interaction.
+  urls:
+    paper: https://arxiv.org/abs/2511.13410
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zhaopei Huang
+  - Qifeng Dai
+  - Guozheng Wu
+  - Xiaopeng Wu
+  - Kehan Chen
+  - Chuan Yu
+  - Xubin Li
+  - Tiezheng Ge
+  - Wenxuan Wang
+  - Qin Jin
+  published: '2025-11-17'
+  arxiv: '2511.13410'
+- id: '2603.25973'
+  title: 'MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - cross-domain
+  - lifelong
+  summary: MemoryCD benchmarks long-context user memory for lifelong, cross-domain personalization.
+  urls:
+    paper: https://arxiv.org/abs/2603.25973
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Weizhi Zhang
+  - Xiaokai Wei
+  - Wei-Chieh Huang
+  - Zheng Hui
+  - Chen Wang
+  - Michelle Gong
+  - Philip S. Yu
+  published: '2026-03-26'
+  arxiv: '2603.25973'
+- id: '2602.01313'
+  title: Evaluating Long-Horizon Memory for Multi-Party Collaborative Dialogues
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - multi-party
+  - collaborative
+  summary: EverMemBench evaluates long-horizon memory in multi-party collaborative dialogues, where information
+    is produced by several participants and revised over time.
+  urls:
+    code: https://github.com/EverMind-AI/EverMemBench
+    paper: https://arxiv.org/abs/2602.01313
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Chuanrui Hu
+  - Tong Li
+  - Xingze Gao
+  - Hongda Chen
+  - Yi Bai
+  - Dannong Xu
+  - Tianwei Lin
+  - Xiaohong Li
+  - Yunyun Han
+  - Jian Pei
+  - Yafeng Deng
+  published: '2026-02-01'
+  arxiv: '2602.01313'
+- id: '2603.01990'
+  title: 'According to Me: Long-Term Personalized Referential Memory QA'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - multimodal
+  - referential
+  summary: ATM-Bench ('According to Me') evaluates long-term personalized referential memory QA over multi-source
+    personal data, including implicit references and updates.
+  urls:
+    code: https://github.com/JingbiaoMei/ATM-Bench
+    paper: https://arxiv.org/abs/2603.01990
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jingbiao Mei
+  - Jinghong Chen
+  - Guangyu Yang
+  - Xinyu Hou
+  - Margaret Li
+  - Bill Byrne
+  published: '2026-03-02'
+  arxiv: '2603.01990'
+- id: '2502.20616'
+  title: 'PersonaBench: Evaluating AI Models on Understanding Personal Information through Accessing (Synthetic)
+    Private User Data'
+  year: 2025
+  venue: ACL 2025
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - private-data
+  - RAG
+  summary: PersonaBench (ACL 2025 Findings) evaluates whether models can understand personal information
+    by accessing synthetic private user data.
+  urls:
+    paper: https://arxiv.org/abs/2502.20616
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Juntao Tan
+  - Liangwei Yang
+  - Zuxin Liu
+  - Zhiwei Liu
+  - Rithesh Murthy
+  - Tulika Manoj Awalgaonkar
+  - Jianguo Zhang
+  - Weiran Yao
+  - Ming Zhu
+  - Shirley Kokane
+  - Silvio Savarese
+  - Huan Wang
+  - Caiming Xiong
+  - Shelby Heinecke
+  published: '2025-02-28'
+  arxiv: '2502.20616'
+- id: '2612.01503'
+  title: 'DC-Bench: Does Agent Memory Keep What Decisions Depend On?'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - decision-critical
+  summary: DC-Bench asks whether agent memory keeps the historical information that actually changes the
+    correct next action, not merely whether facts can be recalled.
+  urls:
+    project: https://dc-bench-memory.github.io/
+    paper: https://arxiv.org/abs/2612.01503
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Leon Oks
+  - Kelvin Li
+  - Wei Lin
+  - Dhruv Pendharkar
+  - Leonid Karlinsky
+  - Trevor Darrell
+  - Roei Herzig
+  published: '2026-12-01'
+  arxiv: '2612.01503'
+- id: '2611.41580'
+  title: 'OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - multimodal
+  - long-term
+  summary: OmniMemBench scales evaluation of long-term omni-modal agent memory over image, audio, and
+    video interleaved with multi-session dialogue.
+  urls:
+    code: https://github.com/jshmshijh/OmniMemBench
+    data: https://huggingface.co/datasets/jshmsjh/OmniMemBench
+    paper: https://arxiv.org/abs/2611.41580
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Junhan Shi
+  - Qiyi Wang
+  - Zhenning Shi
+  - Xiongwei Wu
+  - Ming Ma
+  - Baoqi Pei
+  - Yong Jiang
+  - Qing Li
+  - Weigao Sun
+  - Yiran Zhong
+  - Steven Hoi
+  published: '2026-11-30'
+  arxiv: '2611.41580'
+- id: '2611.37136'
+  title: Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - evolving-environment
+  - mobile
+  summary: R²-MobileMemory separates early persistent memories from the current app state in year-scale
+    bilingual phone worlds, testing whether agents should recall or recheck.
+  urls:
+    paper: https://arxiv.org/abs/2611.37136
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Qiyi Wang
+  - Weigao Sun
+  - Junpeng Zhao
+  - Keda Li
+  - Junhan Shi
+  - Xiao Lin
+  - Yiran Zhong
+  - Zifeng Cheng
+  - Zhiwei Jiang
+  - Qing Gu
+  - Steven Hoi
+  published: '2026-11-27'
+  arxiv: '2611.37136'
+- id: '2611.19752'
+  title: 'StaleBench: Isolating Stale Retrieval in Agent Memory, and Pricing the Fix'
+  year: 2026
+  venue: Findings of EACL 2027
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - staleness
+  - retrieval
+  summary: 'StaleBench isolates stale retrieval: when an entity has multiple versions, similarity search
+    need not prefer the current value, and standard retrieval metrics can rank memory policies backwards
+    (EACL 2027 Findings).'
+  urls:
+    code: https://github.com/thenexuslab/stalebench-release
+    paper: https://arxiv.org/abs/2611.19752
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - S M Mahbub Murshed
+  published: '2026-11-15'
+  arxiv: '2611.19752'
+- id: '2611.20144'
+  title: 'HEAMS: Holistic Evaluation of Agent Memory Systems'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - privacy
+  - sovereignty
+  - safety
+  summary: HEAMS evaluates agent memory not only on task accuracy but on safety, privacy, and user sovereignty
+    (correction, deletion, retention, poisoning).
+  urls:
+    code: https://github.com/milatechtransfer/heams
+    paper: https://arxiv.org/abs/2611.20144
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Chirag Goel
+  - Jacob Lavoie
+  - Amirhossein Naghshzan
+  - Jordan Bannister
+  - Marzia Nouri
+  - Mehar Bhatia
+  - Matt Harris
+  - Siva Reddy
+  - Arsène Fansi Tchango
+  - Gaétan Marceau Caron
+  published: '2026-11-15'
+  arxiv: '2611.20144'
+- id: '2602.04482'
+  title: 'ProAgentBench: Evaluating LLM Agents for Proactive Assistance with Real-World Data'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - real-world-data
+  summary: ProAgentBench evaluates LLM agents for proactive assistance using real-world data rather than
+    purely synthetic prompts.
+  urls:
+    paper: https://arxiv.org/abs/2602.04482
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuanbo Tang
+  - Huaze Tang
+  - Tingyu Cao
+  - Lam Nguyen
+  - Anping Zhang
+  - Xinwen Cao
+  - Chunkang Liu
+  - Wenbo Ding
+  - Yang Li
+  published: '2026-02-04'
+  arxiv: '2602.04482'
+- id: '2611.17806'
+  title: Can Agents Keep Up with Time? An Empirical Analysis of Temporal Adaptation After a Conversational
+    Hiatus
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: context
+  tags:
+  - benchmark
+  - time
+  - session-rekindling
+  - proactivity
+  summary: Session-rekindling evaluation of whether agents notice the passage of time after a conversational
+    hiatus and adapt advice, rather than preparing the user for an event that has already passed.
+  urls:
+    code: https://github.com/Adoreu2/session-rekindling-benchmark
+    paper: https://arxiv.org/abs/2611.17806
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Hongguan Su
+  - Ming Wang
+  - Shun Zhang
+  - Yifan Wang
+  - Rong Yin
+  - Zhiming Ma
+  - Mengzheng Yang
+  - Peng Chen
+  published: '2026-11-13'
+  arxiv: '2611.17806'
+- id: '2605.25535'
+  title: 'Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-horizon Agents'
+  year: 2026
+  venue: NeurIPS 2026
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  - learning
+  summary: PerMemBench ('Personalize-then-Store') benchmarks and learns personalized memory construction
+    for long-horizon agents.
+  urls:
+    code: https://github.com/yeonjun-in/PerMemBench
+    paper: https://arxiv.org/abs/2605.25535
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yeonjun In
+  - Wonjoong Kim
+  - Sangwu Park
+  - Kanghoon Yoon
+  - Chanyoung Park
+  published: '2026-05-25'
+  arxiv: '2605.25535'
+- id: '2601.16621'
+  title: How Does Personalized Memory Shape LLM Behavior? Benchmarking Rational Preference Utilization
+    in Personalized Assistants
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - preference-utilization
+  summary: RPEval studies how personalized memory shapes behavior, focusing on rational preference utilization
+    rather than recall alone.
+  urls:
+    code: https://github.com/XueyangFeng/RPEval
+    paper: https://arxiv.org/abs/2601.16621
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xueyang Feng
+  - Weinan Gan
+  - Xu Chen
+  - Quanyu Dai
+  - Yong Liu
+  published: '2026-01-23'
+  arxiv: '2601.16621'
+- id: '2601.13722'
+  title: 'OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational
+    Agents'
+  year: 2026
+  venue: EMNLP 2026
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - over-personalization
+  summary: 'OP-Bench benchmarks over-personalization in memory-augmented conversational agents: using
+    a preference when it should not apply.'
+  urls:
+    paper: https://arxiv.org/abs/2601.13722
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yulin Hu
+  - Zimo Long
+  - Jiahe Guo
+  - Xingyu Sui
+  - Xing Fu
+  - Weixiang Zhao
+  - Yanyan Zhao
+  - Bing Qin
+  published: '2026-01-20'
+  arxiv: '2601.13722'
+- id: '2604.20006'
+  title: 'From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents'
+  year: 2026
+  venue: ACL 2026 Findings
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - forgetting
+  summary: 'Moves long-term memory evaluation from recall to forgetting: what a personalized agent should
+    stop using.'
+  urls:
+    paper: https://arxiv.org/abs/2604.20006
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Md Nayem Uddin
+  - Kumar Shubham
+  - Eduardo Blanco
+  - Chitta Baral
+  - Gengyu Wang
+  published: '2026-04-21'
+  arxiv: '2604.20006'
+- id: '2609.05767'
+  title: Will My Assistant Remember My Allergy? What Personal LLM Assistants Forget When Conversation
+    Memory Is Compressed
+  year: 2026
+  venue: ACM HumanSys 2026
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - forgetting
+  - safety
+  summary: Studies what personal LLM assistants forget or fail to apply in later conversations, using
+    everyday constraints such as allergies as a motivating case.
+  urls:
+    paper: https://arxiv.org/abs/2609.05767
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Lichen Zhu
+  - Yueqian Lin
+  - Yiheng Wang
+  - Yudong Liu
+  - Hai "Helen" Li
+  - Yiran Chen
+  published: '2026-09-04'
+  arxiv: '2609.05767'
+- id: '2506.01262'
+  title: 'Exploring the Potential of LLMs as Personalized Assistants: Dataset, Evaluation, and Analysis'
+  year: 2025
+  venue: ACL 2025
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - assistant
+  summary: 'HiCUPID: dataset and evaluation for LLMs as personalized assistants, an early comprehensive
+    personalization-assistant bench.'
+  urls:
+    code: https://github.com/12kimih/HiCUPID
+    paper: https://arxiv.org/abs/2506.01262
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jisoo Mok
+  - Ik-hwan Kim
+  - Sangkwon Park
+  - Sungroh Yoon
+  published: '2025-06-02'
+  arxiv: '2506.01262'
+- id: '2604.01221'
+  title: 'HippoCamp: Benchmarking Contextual Agents on Personal Computers'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personal-computer
+  - context
+  - files
+  summary: HippoCamp benchmarks contextual agents on personal computers, including personal files and
+    desktop context.
+  urls:
+    project: https://hippocamp-ai.github.io/
+    paper: https://arxiv.org/abs/2604.01221
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zhe Yang
+  - Shulin Tian
+  - Kairui Hu
+  - Shuai Liu
+  - Hoang-Nhat Nguyen
+  - Yichi Zhang
+  - Zujin Guo
+  - Mengying Yu
+  - Zinan Zhang
+  - Jingkang Yang
+  - Chen Change Loy
+  - Ziwei Liu
+  published: '2026-04-01'
+  arxiv: '2604.01221'
+- id: personalagenteval
+  title: PersonalAgentEval
+  year: 2026
+  venue: Project / leaderboard
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - leaderboard
+  - personal-agent
+  - industry
+  summary: Public personal-agent evaluation site and chronology (MatrAIx) with a leaderboard at personalagenteval.com.
+    No arXiv paper was found under this name during curation; treat numbers on the site as primary and
+    cite the live pages.
+  urls:
+    official: https://personalagenteval.com/
+    blog: https://personalagenteval.com/blog/
+  added_date: '2026-12-03'
+  source: official
+- id: '2607.08768'
+  title: 'UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - real-world-tasks
+  summary: UniClawBench is a broader proactive-agent benchmark on real-world tasks; included as a related
+    proactive evaluation resource rather than a strictly personal-life bench.
+  urls:
+    project: https://uniclawbench.github.io/
+    code: https://github.com/HKU-MMLab/UniClawBench
+    paper: https://arxiv.org/abs/2607.08768
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zhekai Chen
+  - Chengqi Duan
+  - Kaiyue Sun
+  - Bohao Li
+  - Yuqing Wang
+  - Manyuan Zhang
+  - Xihui Liu
+  published: '2026-07-09'
+  arxiv: '2607.08768'
+  notes: 'Borderline: proactive agents, not always person-grounded.'
+- id: '2611.25855'
+  title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - beliefs
+  - evolving-preferences
+  - personalization
+  summary: Treats memory as the assistant's beliefs about the user (with evidence, scope, and validity)
+    rather than raw traces, targeting evolving preferences that are rarely fully stated.
+  urls:
+    paper: https://arxiv.org/abs/2611.25855
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yifan Lu
+  - Gaoyang Guo
+  - Wen Chen
+  - Ziyun Zou
+  - Jian Wu
+  - Han Zhu
+  - Imran Razzak
+  published: '2026-11-19'
+  arxiv: '2611.25855'
+- id: '2611.25705'
+  title: 'STARK: Moving towards Personalized Agents That Truly Learn and Remember'
+  year: 2026
+  venue: IAAI-2027 (Emerging Applications Track)
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - graphs
+  - insights
+  - personalization
+  summary: STARK uses a dual graph of episodes and insights so agents remember not only what happened
+    but how events shaped user behavior, and can transfer structure across users (IAAI-2027).
+  urls:
+    paper: https://arxiv.org/abs/2611.25705
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Aryan Jain
+  - Abhishek Jha
+  - Anish Nediyanchath
+  - Promod Yenigalla
+  published: '2026-11-19'
+  arxiv: '2611.25705'
+- id: '2611.33005'
+  title: 'Leto: Utility-Centric Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - utility
+  - personalization
+  summary: Leto argues that memory should be valued by whether it improves the next answer, not only by
+    fidelity to the past, using request-time replay and outcome-driven selection.
+  urls:
+    paper: https://arxiv.org/abs/2611.33005
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Shuguang Chen
+  - Salman Paracha
+  published: '2026-11-24'
+  arxiv: '2611.33005'
+- id: '2611.15315'
+  title: 'MIGRO: A Decoupled and Portable Long-Term Memory System for Language Models'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - portability
+  - model-decoupled
+  summary: MIGRO stores long-term memory as model-decoupled persistent state (precise storage, approximate
+    organization, query-time selection) so experience can be handed across models.
+  urls:
+    code: https://github.com/zOUMINGXI/MIGRO
+    paper: https://arxiv.org/abs/2611.15315
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Mingxi Zou
+  - Yinghui Xu
+  - Jiaxiang Chen
+  - Langzhang Liang
+  - Wei Zhu
+  - Peng Ye
+  - Runkai Zhao
+  - Ruoxi Jiang
+  - Sijin Chen
+  - Song Wang
+  - Zhuo Wang
+  - Lizhen Qu
+  - Zenglin Xu
+  published: '2026-11-11'
+  arxiv: '2611.15315'
+- id: '2611.17068'
+  title: Discovering Effective Agent Memory Designs through Program Evolution
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - program-evolution
+  - search
+  summary: MAPE uses program evolution to search over agent memory designs, rather than hand-crafting
+    a single memory module, and reports transferable patterns such as keeping raw dialogue as evidence.
+  urls:
+    code: https://github.com/ash-ding/MAPE
+    paper: https://arxiv.org/abs/2611.17068
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xinheng Ding
+  - Seyyed Saeid Cheshmi
+  - Ziyang Zhang
+  - Tairan Chen
+  - Wenya Xie
+  - Yu Hou
+  - Rui Zhang
+  - Zirui Liu
+  published: '2026-11-12'
+  arxiv: '2611.17068'
+- id: '2611.35707'
+  title: 'TIMA: Test-Time Internalization for Agentic Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - parametric
+  - test-time
+  - internalization
+  summary: TIMA studies test-time internalization and refinement of reusable latent memory, addressing
+    memories that are either fleeting context or frozen pretrained modules.
+  urls:
+    paper: https://arxiv.org/abs/2611.35707
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xiaohang Sui
+  - Yongjian Fu
+  - Yizhe Zhao
+  - Sheng Yue
+  - Ju Ren
+  published: '2026-11-26'
+  arxiv: '2611.35707'
+- id: '2611.41270'
+  title: 'WMem: Learning to Remember by Modeling Memory Dynamics with World Models'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - world-model
+  - update
+  summary: WMem models memory dynamics with world models so updates are less likely to silently delete
+    useful information.
+  urls:
+    paper: https://arxiv.org/abs/2611.41270
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Huizu Lin
+  - Tao Huang
+  - Peixi Wu
+  - Chengkai Huang
+  - Zijie Liu
+  - Xiangyu Yu
+  - Jitong Song
+  - Yansong Peng
+  - Hebei Li
+  - Lina Yao
+  - Xiaoyan Sun
+  published: '2026-11-30'
+  arxiv: '2611.41270'
+- id: '2611.40860'
+  title: 'GistPilot: Gist-Trace-Guided Adaptive Memory Access for Personalized LLMs'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  - gist
+  - KV
+  summary: GistPilot compresses user history into a fixed-length gist-trace KV prefix that guides whether
+    and how to access external memory.
+  urls:
+    paper: https://arxiv.org/abs/2611.40860
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zeyu Zhang
+  - Shuai Nie
+  - Xinyuan Zhang
+  - Chen Jiao
+  - Jie Ding
+  - Xinyue Li
+  - Liuji Chen
+  - Chenxun Deng
+  - Jiaming Xu
+  - Peng Zhou
+  - Junwen Zhang
+  - Qiang Liu
+  published: '2026-11-30'
+  arxiv: '2611.40860'
+- id: '2611.41123'
+  title: 'PRISM: A Personalized Dual-Memory Self-Evolving Framework'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  - dual-memory
+  - evolution
+  summary: 'PRISM jointly models user memory and agent memory with a structured memory graph that evolves
+    with user needs. (Name collision: a different 2026 paper also uses the short name PRISM for proactivity.)'
+  urls:
+    paper: https://arxiv.org/abs/2611.41123
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Qijia Zhuang
+  - Xueming Han
+  - Jiaheng Liu
+  - Yuyao Zhang
+  - Fanyu Meng
+  - Junlan Feng
+  - Yuxiang Ren
+  published: '2026-11-30'
+  arxiv: '2611.41123'
+- id: '2611.10683'
+  title: 'TransMem: Transition-Aware Retrieval for Evolving Personal Memory'
+  year: 2026
+  venue: NeurIPS 2026
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - evolving-preferences
+  - retrieval
+  summary: TransMem is transition-aware retrieval for evolving personal memory (NeurIPS 2026), targeting
+    preference and fact changes rather than static similarity.
+  urls:
+    paper: https://arxiv.org/abs/2611.10683
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Shigeng Chen
+  - Linhao Luo
+  - Changlong Shi
+  - Zhangchi Qiu
+  - Shirui Pan
+  published: '2026-11-07'
+  arxiv: '2611.10683'
+- id: '2611.21998'
+  title: 'KV-LTM: Persistent Per-Session KV Caches as Long-Term Memory for Personal Assistants'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - KV-cache
+  - personal-assistant
+  - systems
+  summary: KV-LTM stores per-session text together with a reader KV cache as a long-term memory layer
+    for personal assistants, avoiding repeated prefill while keeping the source text as the record.
+  urls:
+    paper: https://arxiv.org/abs/2611.21998
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Ziv Kfir
+  - Ido Kfir
+  published: '2026-11-16'
+  arxiv: '2611.21998'
+- id: '2611.22113'
+  title: 'RegimeCouncil: Paired-Evidence Routing For Memory Conflict Governance In LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - conflict
+  - staleness
+  - routing
+  summary: RegimeCouncil routes memory conflicts between local and global advisors using paired evidence,
+    instead of always suppressing one fact or globally distrusting memory after a stale hit.
+  urls:
+    paper: https://arxiv.org/abs/2611.22113
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Qingcan Kang
+  - Mingyang Liu
+  - Shixiong Kai
+  - Tao Zhong
+  - Mingxuan Yuan
+  published: '2026-11-17'
+  arxiv: '2611.22113'
+- id: '2611.22102'
+  title: 'EvoDisco: Strategy Discovery for Evolving Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - evolution
+  - operators
+  summary: EvoDisco treats memory evolution as a learned policy over operators (Abstract, Refine, Bridge,
+    Reframe) rather than a fixed rewrite schedule.
+  urls:
+    paper: https://arxiv.org/abs/2611.22102
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Mingyang Liu
+  - Qingcan Kang
+  - Shixiong Kai
+  - Kaichao Liang
+  - Xiaojin Fu
+  - Tao Zhong
+  - Linqi Song
+  published: '2026-11-17'
+  arxiv: '2611.22102'
+- id: '2611.17338'
+  title: When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - forgetting
+  - risk
+  summary: 'Analyzes hard-deletion risk: mistakenly dropping a query-critical fact is far more damaging
+    than keeping an extra one, so forgetting should be cost-sensitive.'
+  urls:
+    paper: https://arxiv.org/abs/2611.17338
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Samarth Vinayaka
+  published: '2026-08-30'
+  arxiv: '2611.17338'
+- id: '2611.34624'
+  title: 'HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - harness
+  - optimization
+  summary: HoMe iteratively optimizes the harness of an assistant memory system (build, maintain, retrieve,
+    answer) from session-level traces, rather than only swapping retrieval algorithms.
+  urls:
+    code: https://github.com/agentscope-ai/ReMe
+    project: https://reme.agentscope.io/en/plugins/home
+    paper: https://arxiv.org/abs/2611.34624
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yifei Xu
+  - Li Yu
+  - Zhaoyang Liu
+  - Ce Wang
+  - Sen Huang
+  - Yanyan Shen
+  - Yun Lin
+  - Linpeng Huang
+  - Hong Mei
+  published: '2026-11-25'
+  arxiv: '2611.34624'
+- id: '2611.17808'
+  title: 'CarryOn: Learning What to Keep in Context for Long-Horizon LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - context-management
+  - long-horizon
+  summary: CarryOn separates compact execution state from cited fine-grained evidence and learns what
+    to keep in context for long-horizon agents, without an extra context-manager LLM call.
+  urls:
+    paper: https://arxiv.org/abs/2611.17808
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Lihuan Li
+  - Ruiyi Yang
+  - Jiru Wang
+  - Yifan Duan
+  - Xiachong Lin
+  - Hao Xue
+  - Yang Song
+  - Flora Salim
+  published: '2026-11-13'
+  arxiv: '2611.17808'
+- id: '2611.14320'
+  title: 'Don''t Just Trust Your Memory: Evidence-Linked Memory Reduces Memory-Induced Degradation in
+    LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - reliability
+  - evidence
+  summary: WikiTrace links stored insights back to success/failure summaries and raw traces so agents
+    can audit memory instead of trusting lessons blindly.
+  urls:
+    code: https://github.com/yukyeongleee/wikitrace
+    paper: https://arxiv.org/abs/2611.14320
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yukyeong Lee
+  - Yumin Choi
+  - Jinheon Baek
+  - Sung Ju Hwang
+  published: '2026-11-10'
+  arxiv: '2611.14320'
+- id: '2611.15600'
+  title: 'MemCredit: From Relevance to Utility for Decision-Time Memory in Long-Horizon Web Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - utility
+  - web-agent
+  summary: MemCredit estimates the marginal decision-time utility of a memory, then retrieves by predicted
+    utility under a token budget rather than by semantic similarity alone. Evaluated in long-horizon web
+    agents.
+  urls:
+    paper: https://arxiv.org/abs/2611.15600
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Quanjiang Guo
+  - Sijie Wang
+  - Qianyang Zhu
+  - Ben Zhang
+  - Jinchuan Zhang
+  - Ke Yan
+  - Zhao Kang
+  published: '2026-11-11'
+  arxiv: '2611.15600'
+- id: '2611.15729'
+  title: 'DISCERN: Preserve at Write, Resolve at Read for Persistent LLM-Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - disambiguation
+  - enterprise
+  - governance
+  summary: DISCERN argues that persistent memory fails on disambiguation, tense, and abstention more than
+    on raw recall, and advocates preserve-at-write, resolve-at-read. Setting is enterprise sales-agent
+    memory; the diagnosis transfers to personal memory.
+  urls:
+    paper: https://arxiv.org/abs/2611.15729
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Chirag Ahuja
+  - Vladislav Tanov
+  - Ramcharan Kakarla
+  - Jonathan Taws
+  published: '2026-11-11'
+  arxiv: '2611.15729'
+- id: '2502.05589'
+  title: On Memory Construction and Retrieval for Personalized Conversational Agents
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - construction
+  - retrieval
+  - dialogue
+  summary: Studies how to construct and retrieve memory for personalized conversational agents, an influential
+    2025 method paper on the memory pipeline itself.
+  urls:
+    paper: https://arxiv.org/abs/2502.05589
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zhuoshi Pan
+  - Qianhui Wu
+  - Huiqiang Jiang
+  - Xufang Luo
+  - Hao Cheng
+  - Dongsheng Li
+  - Yuqing Yang
+  - Chin-Yew Lin
+  - H. Vicky Zhao
+  - Lili Qiu
+  - Jianfeng Gao
+  published: '2025-02-08'
+  arxiv: '2502.05589'
+- id: '2503.08026'
+  title: 'In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue
+    Agents'
+  year: 2025
+  venue: ACL 2025
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - reflection
+  - dialogue
+  - personalization
+  summary: Reflective Memory Management (RMM) for long-term personalized dialogue agents, combining prospective
+    and retrospective memory updates.
+  urls:
+    paper: https://arxiv.org/abs/2503.08026
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zhen Tan
+  - Jun Yan
+  - I-Hung Hsu
+  - Rujun Han
+  - Zifeng Wang
+  - Long T. Le
+  - Yiwen Song
+  - Yanfei Chen
+  - Hamid Palangi
+  - George Lee
+  - Anand Iyer
+  - Tianlong Chen
+  - Huan Liu
+  - Chen-Yu Lee
+  - Tomas Pfister
+  published: '2025-03-11'
+  arxiv: '2503.08026'
+- id: '2511.13593'
+  title: 'O-Mem: Omni Memory System for Personalized, Long Horizon, Self-Evolving Agents'
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - omni-memory
+  - self-evolving
+  - personalization
+  summary: O-Mem is an omni memory system for personalized, long-horizon, self-evolving agents.
+  urls:
+    paper: https://arxiv.org/abs/2511.13593
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Piaohong Wang
+  - Motong Tian
+  - Jiaxian Li
+  - Yuan Liang
+  - Yuqing Wang
+  - Qianben Chen
+  - Tiannan Wang
+  - Zhicong Lu
+  - Jiawei Ma
+  - Yuchen Eleanor Jiang
+  - Wangchunshu Zhou
+  published: '2025-11-17'
+  arxiv: '2511.13593'
+- id: '2606.16707'
+  title: 'User as Code: Executable Memory for Personalized Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - executable
+  - personalization
+  summary: User as Code stores personalized agent memory as executable programs rather than only retrieved
+    text.
+  urls:
+    paper: https://arxiv.org/abs/2606.16707
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Bojie Li
+  published: '2026-06-15'
+  arxiv: '2606.16707'
+- id: '2606.21144'
+  title: 'AdaMem: Learning What to Remember with Adaptive Memory Policies for Personalized Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - adaptive-policy
+  - what-to-remember
+  summary: AdaMem learns an adaptive policy for what to remember in personalized agents, instead of using
+    a fixed write rule.
+  urls:
+    code: https://github.com/galaxyChen/AdaMem
+    paper: https://arxiv.org/abs/2606.21144
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xingyu Chen
+  - Rui Wang
+  - Zhaopeng Tu
+  - Liefeng Bo
+  published: '2026-06-19'
+  arxiv: '2606.21144'
+- id: '2510.09720'
+  title: Preference-Aware Memory Update for Long-Term LLM Agents
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - preference-update
+  - long-term
+  summary: Preference-aware memory update for long-term LLM agents, so writes and revisions track preference
+    change rather than treating all new text equally.
+  urls:
+    paper: https://arxiv.org/abs/2510.09720
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Haoran Sun
+  - Zekun Zhang
+  - Shaoning Zeng
+  published: '2025-10-10'
+  arxiv: '2510.09720'
+- id: '2611.22179'
+  title: 'RAG in a Trenchcoat: When Minimal Memory Is Enough for Agentic Systems, and When It Isn''t'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - minimalism
+  - evaluation
+  - NeurIPS
+  summary: Shows a deliberately minimal RAG memory (BRIDGE) can match heavier stacks on several memory
+    benches, and argues current benches often measure retrieval rather than whether memory helps the agent
+    do the task (NeurIPS 2026).
+  urls:
+    paper: https://arxiv.org/abs/2611.22179
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jingyu Liu
+  - Zongze Li
+  - Zach Xu
+  - Zhanhui Zhou
+  - Tahseen Rabbani
+  - Dawn Song
+  - Ce Zhang
+  published: '2026-11-17'
+  arxiv: '2611.22179'
+- id: '2611.26361'
+  title: How Much Should an Agent Remember? Deployment Lessons from Self-Distilled Memory for LLM Agents
+  year: 2026
+  venue: IAAI 2027 (Oral)
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - dosage
+  - self-distillation
+  - deployment
+  summary: 'Deployment lesson: how much an agent should remember is a property of the model, not only
+    of the memory module; self-distilled lessons and guidelines can help or hurt depending on dose (IAAI
+    2027 Oral).'
+  urls:
+    paper: https://arxiv.org/abs/2611.26361
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - K. R. Jayaram
+  - Vatche Isahagian
+  - Aswath Vaithinathan Aravindan
+  - Vinod Muthusamy
+  - Punleuk Oum
+  - Gaodan Fang
+  - Michal Ulewicz
+  - Gegi Thomas
+  - Evelyn Duesterwald
+  published: '2026-11-19'
+  arxiv: '2611.26361'
+- id: '2612.01725'
+  title: Emotion-Disentangled Memory Management Framework for LLM Agents
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - emotion
+  - personalization
+  summary: EMMA disentangles emotion from general context and manages it differently, aiming to improve
+    long-term personalized dialogue without flattening affect into ordinary tokens.
+  urls:
+    paper: https://arxiv.org/abs/2612.01725
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Peng Liu
+  - Jihao Zhao
+  - Zhen Tao
+  - Yansong Zhang
+  - Cuiping Li
+  - Suyun Zhao
+  - Zhiyu Li
+  - Hong Chen
+  published: '2026-12-01'
+  arxiv: '2612.01725'
+- id: '2601.07468'
+  title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: context
+  tags:
+  - memory
+  - time
+  - semantics
+  summary: Argues that personal-agent memory should be organized by event time and temporal semantics,
+    not only by dialogue-turn time.
+  urls:
+    paper: https://arxiv.org/abs/2601.07468
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Miao Su
+  - Yucan Guo
+  - Zhongni Hou
+  - Long Bai
+  - Zixuan Li
+  - Yufei Zhang
+  - Guojun Yin
+  - Wei Lin
+  - Xiaolong Jin
+  - Jiafeng Guo
+  - Xueqi Cheng
+  published: '2026-01-12'
+  arxiv: '2601.07468'
+- id: '2611.36908'
+  title: 'AutoPersona: Continuous Personalization Injection for Long-Horizon Tasks'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - long-horizon
+  - preference-injection
+  summary: AutoPersona continuously injects personalization into long-horizon multi-stage tasks, arguing
+    that retrieving memory once is not enough for preferences to stay in force along a tool-using chain.
+  urls:
+    paper: https://arxiv.org/abs/2611.36908
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Qijia Zhuang
+  - Zihan Shen
+  - Rui Liu
+  - Yuxiang Ren
+  published: '2026-11-27'
+  arxiv: '2611.36908'
+- id: '2611.29062'
+  title: 'HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - harness
+  - code-generation
+  summary: HyperHarness learns to generate a personalized, executable retrieval-and-answering harness
+    from a user's history, instead of one shared memory workflow or per-user online search.
+  urls:
+    paper: https://arxiv.org/abs/2611.29062
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zhaoxuan Tan
+  - Jiachen Zhao
+  - Jingbo Yang
+  - Zheyuan Liu
+  - Chuhan Wang
+  - Pei Zhou
+  - Mengting Wan
+  - Meng Jiang
+  published: '2026-11-21'
+  arxiv: '2611.29062'
+- id: '2611.17007'
+  title: 'Skill Adapter: Personalized Modification and Online Routing of General-Purpose Skills'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - skills
+  - adapters
+  - routing
+  summary: Skill Adapter personalizes general-purpose skills with evolving adapters distilled from user
+    requirements and execution feedback, routed online to the current subtask.
+  urls:
+    paper: https://arxiv.org/abs/2611.17007
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Qijia Zhuang
+  - Yanyin Gou
+  - Wenbin Ma
+  - Yuxiang Ren
+  published: '2026-11-12'
+  arxiv: '2611.17007'
+- id: '2611.07820'
+  title: 'Axis-LoRA: Probing and Adapting Embedding Models for Personal-Memory Retrieval'
+  year: 2026
+  venue: EMNLP 2026 Main
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - embeddings
+  - LoRA
+  summary: Axis-LoRA probes and adapts embedding models for personalization, a lightweight parameter-level
+    route to user-specific retrieval.
+  urls:
+    code: https://github.com/dohoonkim-ai/axis-lora
+    paper: https://arxiv.org/abs/2611.07820
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Dohoon Kim
+  - Junho Park
+  - Hyunwoong Bae
+  - Seyoon Kim
+  - Taesup Moon
+  published: '2026-11-05'
+  arxiv: '2611.07820'
+- id: '2611.39784'
+  title: 'Sleep-Time Training: From Deployment Experience to Persistent Agent Improvement'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - post-deployment
+  - sleep-time
+  - learning
+  summary: Sleep-Time Training internalizes corrections, latent preferences, and effective strategies
+    from deployment experience into the policy so a persistent personal assistant can keep improving after
+    release.
+  urls:
+    paper: https://arxiv.org/abs/2611.39784
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Runze Liu
+  - Haoran He
+  - Jiashun Liu
+  - Yuqian Fu
+  - Zijie Geng
+  - Wang You
+  - Chen Hu
+  - Daxin Jiang
+  - Ling Pan
+  published: '2026-11-29'
+  arxiv: '2611.39784'
+- id: '2611.13457'
+  title: 'Deep Personalization: Continuous Context Observation for Local Proactive Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - proactivity
+  - local-agent
+  - observation
+  summary: 'Deep Personalization / Coco: a local proactive desktop assistant that continuously observes
+    activity, maintains a long-term user model, and learns when to intervene from implicit feedback; also
+    releases OSWorld-Persona.'
+  urls:
+    paper: https://arxiv.org/abs/2611.13457
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yijia Shao
+  - Song Bian
+  - Junxian Guo
+  - Jindong Jiang
+  - Zhen Dong
+  - Huizi Mao
+  - Diyi Yang
+  - Song Han
+  published: '2026-11-10'
+  arxiv: '2611.13457'
+- id: '2611.14017'
+  title: 'Personalized Memory Rubrics: Learning What to Remember per User via Rubric-Guided Credit Assignment'
+  year: 2026
+  venue: WSDM 2027 Main Conference
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - memory
+  - credit-assignment
+  - RL
+  summary: Learns per-user memory rubrics for what to add, edit, or discard, using rubric-guided credit
+    assignment rather than only terminal QA reward (WSDM 2027).
+  urls:
+    paper: https://arxiv.org/abs/2611.14017
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yupeng Han
+  - Kai Zhang
+  - Shuochen Liu
+  - Ze Liu
+  - Xianquan Wang
+  - Zhihong Pan
+  - Xiangyu Zhao
+  - Qi Liu
+  - Enhong Chen
+  published: '2026-11-10'
+  arxiv: '2611.14017'
+- id: '2609.02265'
+  title: 'CAPTURE: Disentangling Preference Drift from Memory Poisoning in Personalized LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - preference-drift
+  - poisoning
+  - safety
+  summary: CAPTURE disentangles legitimate preference drift from memory poisoning in personalized LLM
+    agents, a core update-vs-attack problem.
+  urls:
+    paper: https://arxiv.org/abs/2609.02265
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - S M Asif Hossain
+  - Ruksat Khan Shayoni
+  - Md Kishor Morol
+  published: '2026-09-02'
+  arxiv: '2609.02265'
+- id: '2611.09919'
+  title: Personalized Alignment of Language Models with Human Value Profiles
+  year: 2026
+  venue: EMNLP 2026 Main
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - values
+  - alignment
+  summary: Personalizes alignment with Schwartz-style human value profiles rather than personas or demographics,
+    first identifying which values a query implicates (EMNLP 2026 Main).
+  urls:
+    paper: https://arxiv.org/abs/2611.09919
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Rashon Poole
+  - Farnaz Jahanbakhsh
+  published: '2026-09-01'
+  arxiv: '2611.09919'
+- id: '2511.02208'
+  title: Training Proactive and Personalized LLM Agents
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - proactivity
+  - training
+  summary: Training recipe for agents that are jointly proactive and personalized, an explicit P&P training
+    paper rather than an evaluation-only study.
+  urls:
+    paper: https://arxiv.org/abs/2511.02208
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Weiwei Sun
+  - Xuhui Zhou
+  - Weihua Du
+  - Xingyao Wang
+  - Sean Welleck
+  - Graham Neubig
+  - Maarten Sap
+  - Yiming Yang
+  published: '2025-11-04'
+  arxiv: '2511.02208'
+- id: '2605.23382'
+  title: 'From Correctness to Preference: A Framework for Personalized Agentic Reinforcement Learning'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - RL
+  - preferences
+  summary: A framework for personalized agentic RL that moves the training objective from task correctness
+    toward user preference.
+  urls:
+    paper: https://arxiv.org/abs/2605.23382
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Ranxu zhang
+  - zeyang li
+  - Jiacheng Huang
+  - Rui Zhang
+  - Xiaozhou Xu
+  - sun zhe
+  - Yanyong Zhang
+  - Chao Wang
+  published: '2026-05-22'
+  arxiv: '2605.23382'
+- id: '2606.05828'
+  title: 'Statistical Priors for Implicit Preferences: Decoupling Skill Selection as a Local Harness in
+    Personal Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - implicit-preferences
+  - harness
+  - skills
+  summary: Uses statistical priors over implicit preferences and treats skill selection as a local harness
+    problem for personal agents.
+  urls:
+    paper: https://arxiv.org/abs/2606.05828
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zeyu Gan
+  - Huayi Tang
+  - Yong Liu
+  published: '2026-06-04'
+  arxiv: '2606.05828'
+- id: '2406.05925'
+  title: Hello Again! LLM-powered Personalized Agent for Long-term Dialogue
+  year: 2024
+  venue: NAACL 2025
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - long-term-dialogue
+  - canonical
+  summary: 'LD-Agent (''Hello Again!''): an early LLM-powered personalized agent for long-term dialogue,
+    a canonical 2024 system in this line.'
+  urls:
+    code: https://github.com/leolee99/LD-Agent
+    paper: https://arxiv.org/abs/2406.05925
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Hao Li
+  - Chenghao Yang
+  - An Zhang
+  - Yang Deng
+  - Xiang Wang
+  - Tat-Seng Chua
+  published: '2024-06-09'
+  arxiv: '2406.05925'
+- id: '2506.06254'
+  title: 'PersonaAgent: Bridging Memory and Action for Personalized LLM Agents'
+  year: 2025
+  venue: ACL 2026
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - memory
+  - action
+  summary: PersonaAgent bridges memory and action for personalized LLM agents, arguing that a stored persona
+    must actually change what the agent does (ACL 2026).
+  urls:
+    paper: https://arxiv.org/abs/2506.06254
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Weizhi Zhang
+  - Xinyang Zhang
+  - Chenwei Zhang
+  - Liangwei Yang
+  - Jingbo Shang
+  - Zhepei Wei
+  - Henry Peng Zou
+  - Zijie Huang
+  - Zhengyang Wang
+  - Yifan Gao
+  - Xiaoman Pan
+  - Lian Xiong
+  - Jingguo Liu
+  - Philip S. Yu
+  - Xian Li
+  published: '2025-06-06'
+  arxiv: '2506.06254'
+- id: '2304.11406'
+  title: 'LaMP: When Large Language Models Meet Personalization'
+  year: 2023
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - canonical
+  - benchmark
+  - LaMP
+  summary: LaMP is a canonical personalization benchmark and problem formulation for LLMs (not agentic
+    tool use), still a standard citation for personalized generation.
+  urls:
+    paper: https://arxiv.org/abs/2304.11406
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Alireza Salemi
+  - Sheshera Mysore
+  - Michael Bendersky
+  - Hamed Zamani
+  published: '2023-04-22'
+  arxiv: '2304.11406'
+- id: '2611.19700'
+  title: Where Should LLM Agents Adapt at Test Time? In Context, in Weights, or Both
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - test-time-adaptation
+  - weights-vs-context
+  summary: Compares test-time adaptation in context, in weights, or both, for agents that repeatedly inhabit
+    the same environment (repo, database, or app suite). Relevant to personal assistants, though the environments
+    are not only personal lives.
+  urls:
+    paper: https://arxiv.org/abs/2611.19700
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Parsa Mirtaheri
+  - Mohammadreza Armandpour
+  - Keivan Alizadeh
+  - Iman Mirzadeh
+  - Parshin Shojaee
+  - Aryo Lotfi
+  - David Harrison
+  - Mehrdad Farajtabar
+  published: '2026-11-15'
+  arxiv: '2611.19700'
+  notes: Borderline general adaptation; included because personal agents face the same context-vs-weights
+    question.
+- id: '2602.16173'
+  title: Learning Personalized Agents from Human Feedback
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - human-feedback
+  - learning
+  summary: Learns personalized agents from human feedback, targeting idiosyncratic, evolving preferences
+    that static profiles and offline preference models miss.
+  urls:
+    paper: https://arxiv.org/abs/2602.16173
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Kaiqu Liang
+  - Julia Kruk
+  - Shengyi Qian
+  - Xianjun Yang
+  - Shengjie Bi
+  - Yuanshun Yao
+  - Shaoliang Nie
+  - Mingyang Zhang
+  - Lijuan Liu
+  - Jaime Fernández Fisac
+  - Shuyan Zhou
+  - Saghar Hosseini
+  published: '2026-02-18'
+  arxiv: '2602.16173'
+- id: '2510.22765'
+  title: 'Jarvis: Towards Personalized AI Assistant via Personal KV-Cache Retrieval'
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - KV-cache
+  - multimodal
+  summary: Jarvis personalizes a VLM assistant via personal KV-cache retrieval rather than only prompt-stuffed
+    profiles.
+  urls:
+    paper: https://arxiv.org/abs/2510.22765
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Binxiao Xu
+  - Junyu Feng
+  - Shaolin Lu
+  - Yulin Luo
+  - Shilin Yan
+  - Hao Liang
+  - Ming Lu
+  - Wentao Zhang
+  published: '2025-10-26'
+  arxiv: '2510.22765'
+- id: '2410.12361'
+  title: 'Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance'
+  year: 2024
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - canonical
+  - active-assistance
+  summary: Influential 2024 paper that frames the shift from reactive LLM agents to agents that offer
+    assistance without an explicit request.
+  urls:
+    paper: https://arxiv.org/abs/2410.12361
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yaxi Lu
+  - Shenzhi Yang
+  - Cheng Qian
+  - Guirong Chen
+  - Qinyu Luo
+  - Yesai Wu
+  - Huadong Wang
+  - Xin Cong
+  - Zhong Zhang
+  - Yankai Lin
+  - Weiwen Liu
+  - Yasheng Wang
+  - Zhiyuan Liu
+  - Fangming Liu
+  - Maosong Sun
+  published: '2024-10-16'
+  arxiv: '2410.12361'
+- id: '2611.30895'
+  title: 'Speak When You See It: Proactive Task Assistants Should Wait for Evidence, Not the Clock'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - evidence
+  - timing
+  - evaluation
+  summary: Shows that some embodied proactive-assistance benches reward knowing *when* to speak more than
+    *seeing* evidence, and trains models to wait for observational evidence rather than the clock.
+  urls:
+    paper: https://arxiv.org/abs/2611.30895
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Bohe Chen
+  published: '2026-11-23'
+  arxiv: '2611.30895'
+- id: '2611.28947'
+  title: 'Don''t Sleep, Keep Watch: Proactive Perception for Computer-Use Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - perception
+  - computer-use
+  summary: NightWatch adds a continuous, time-grounded perception layer to computer-use agents so they
+    keep watching the interface instead of acting on a stale screenshot. Setting is CUA, not a full life
+    assistant.
+  urls:
+    paper: https://arxiv.org/abs/2611.28947
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jiaqi Su
+  - Jie-Jing Shao
+  - Yichen Liu
+  - Long-Kai Huang
+  - Haiyan Yin
+  published: '2026-11-21'
+  arxiv: '2611.28947'
+- id: '2612.00191'
+  title: 'Scaling Proactive Compute: When Agents Anticipate the Task'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - compute
+  - anticipation
+  summary: 'Studies proactive compute: doing useful work from environmental context before a task arrives,
+    and how budget forcing scales that work.'
+  urls:
+    project: https://proactive-compute.stanford.edu/
+    paper: https://arxiv.org/abs/2612.00191
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Shayan Talaei
+  - Gino Chiaranaipanich
+  - Amirreza Zeinali
+  - Amir Youssefi
+  - Azalia Mirhoseini
+  - Amin Saberi
+  published: '2026-11-30'
+  arxiv: '2612.00191'
+- id: '2611.09792'
+  title: 'Knowing When to Intervene: Causal Evaluation of AI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - intervention
+  - causal-eval
+  summary: Causal evaluation of *when to intervene on an agent run* (audit, stop, or escalate) rather
+    than when to interrupt a user. Included because intervention timing is shared machinery; it is not
+    a user-facing reminder paper.
+  urls:
+    paper: https://arxiv.org/abs/2611.09792
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Ayush Sawarni
+  - Wenqian Xing
+  - Tijana Zrnic
+  - Ramesh Johari
+  - Vasilis Syrgkanis
+  published: '2026-11-06'
+  arxiv: '2611.09792'
+- id: '2605.25971'
+  title: 'Anticipate and Learn: Unleashing Idle-Time Compute in Proactive Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - idle-time
+  - learning
+  summary: 'Anticipate and Learn: uses idle-time compute in proactive agents to anticipate needs and improve
+    over time.'
+  urls:
+    code: https://github.com/AgentACE-AI/ProAct
+    paper: https://arxiv.org/abs/2605.25971
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Haoyi Hu
+  - Qirong Lyu
+  - Xianghan Kong
+  - Weiwen Liu
+  - Jianghao Lin
+  - Zixuan Guo
+  - Yan Xu
+  - Yasheng Wang
+  - Weinan Zhang
+  - Yong Yu
+  published: '2026-05-25'
+  arxiv: '2605.25971'
+- id: '2605.30152'
+  title: Do Proactive Agents Need an LLM to Decide When to Act?
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - timing
+  - controllers
+  summary: Asks whether deciding *when* to act requires a large LLM, or whether a lighter controller can
+    trigger a stronger model only when needed.
+  urls:
+    paper: https://arxiv.org/abs/2605.30152
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xiaoze Liu
+  - Ruowang Zhang
+  - Amir H. Abdi
+  - Michel Galley
+  - Zhikai Chen
+  - Siheng Xiong
+  - Xiaoqian Wang
+  - Jing Gao
+  published: '2026-05-28'
+  arxiv: '2605.30152'
+- id: '2609.32255'
+  title: Clarify the User or Verify the World? Uncertainty Routing for Proactive Agents
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - uncertainty
+  - clarification
+  - world-check
+  summary: 'Routes uncertainty for proactive agents: clarify with the user versus verify against the world,
+    instead of always asking or always acting.'
+  urls:
+    paper: https://arxiv.org/abs/2609.32255
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zhaofeng Li
+  - Xuan Zhang
+  - Xiaokui Xiao
+  - Yang Deng
+  published: '2026-09-26'
+  arxiv: '2609.32255'
+- id: '2501.00383'
+  title: Proactive Conversational Agents with Inner Thoughts
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - inner-thoughts
+  - dialogue
+  summary: Proactive conversational agents with an inner-thought process for deciding whether and how
+    to take the initiative.
+  urls:
+    paper: https://arxiv.org/abs/2501.00383
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xingyu Bruce Liu
+  - Shitao Fang
+  - Weiyan Shi
+  - Chien-Sheng Wu
+  - Takeo Igarashi
+  - Xiang Anthony Chen
+  published: '2024-12-31'
+  arxiv: '2501.00383'
+- id: '2005.01322'
+  title: 'Building Proactive Voice Assistants: When and How (not) to Interact'
+  year: 2020
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - HCI
+  - canonical
+  - voice
+  summary: 'Canonical HCI paper on building proactive voice assistants: when and how (not) to interact,
+    still a useful prior for interruption cost and initiative.'
+  urls:
+    paper: https://arxiv.org/abs/2005.01322
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - O. Miksik
+  - I. Munasinghe
+  - J. Asensio-Cubero
+  - S. Reddy Bethi
+  - S-T. Huang
+  - S. Zylfo
+  - X. Liu
+  - T. Nica
+  - A. Mitrocsak
+  - S. Mezza
+  - R. Beard
+  - R. Shi
+  - R. Ng
+  - P. Mediano
+  - Z. Fountas
+  - S-H. Lee
+  - J. Medvesek
+  - H. Zhuang
+  - Y. Rogers
+  - P. Swietojanski
+  published: '2020-05-04'
+  arxiv: '2005.01322'
+- id: '2601.09926'
+  title: 'PROPER Agents: Proactivity Driven Personalized Agents for Advancing Knowledge Gap Navigation'
+  year: 2026
+  venue: ACL 2026
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - personalization
+  - knowledge-gaps
+  summary: PROPER Agents model user knowledge gaps to drive proactive, personalized assistance rather
+    than mistimed clarification or ungrounded extrapolation (ACL 2026).
+  urls:
+    code: https://github.com/i-kiran/ProPer-Agent
+    paper: https://arxiv.org/abs/2601.09926
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Kirandeep Kaur
+  - Vinayak Gupta
+  - Aditya Gupta
+  - Chirag Shah
+  published: '2026-01-14'
+  arxiv: '2601.09926'
+- id: '2602.01532'
+  title: 'PRISM: Festina Lente Proactivity -- Risk-Sensitive, Uncertainty-Aware Deliberation for Proactive
+    Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - risk
+  - uncertainty
+  - deliberation
+  summary: 'A different PRISM (Festina Lente): risk-sensitive, uncertainty-aware deliberation for when
+    a proactive agent should slow down rather than act.'
+  urls:
+    project: https://prism-festinalente.github.io/
+    paper: https://arxiv.org/abs/2602.01532
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuxuan Fu
+  - Xiaoyu Tan
+  - Teqi Hao
+  - Chen Zhan
+  - Xihe Qiu
+  published: '2026-02-02'
+  arxiv: '2602.01532'
+- id: '2611.16492'
+  title: 'Time and Space: A Dual-Axis, Evidence-Grounded Context Substrate for Personal Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: context
+  tags:
+  - context
+  - time
+  - space
+  - evidence
+  - personal-agent
+  summary: 'Proposes a dual-axis, evidence-grounded context substrate for personal agents: a time axis
+    for events, validity, and write time, and a space axis as an entity–relation graph anchored to immutable
+    sources, covering query, insight, triage, and proactive reminders.'
+  urls:
+    paper: https://arxiv.org/abs/2611.16492
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Haitao Cheng
+  - Jerry Hu
+  - Longdong Mao
+  - Dong Huang
+  - Dongming Li
+  - Lijuan Zhang
+  - Mengting Zhang
+  published: '2026-11-12'
+  arxiv: '2611.16492'
+- id: '2611.08644'
+  title: 'Decision Context: Persistent Behavioral Learning for AI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: context
+  tags:
+  - context
+  - behavioral-learning
+  - persistence
+  summary: 'Decision Context: persistent behavioral learning so an agent keeps the decision-relevant context
+    that later choices depend on (NeurIPS 2026 workshop on personalized, aligned, long-term agents).'
+  urls:
+    paper: https://arxiv.org/abs/2611.08644
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Nima Vahdat
+  - Pashootan Vaezipoor
+  published: '2026-11-05'
+  arxiv: '2611.08644'
+- id: '2611.09730'
+  title: 'What to Delegate, What to Preserve: Human Preferences for Agentic AI Across Everyday Life and
+    Work'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - authority
+  - human-preferences
+  - everyday
+  summary: Studies what people want to delegate to agentic AI versus preserve for themselves across everyday
+    life domains.
+  urls:
+    paper: https://arxiv.org/abs/2611.09730
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Sarah Wheeler
+  - Veronica Rammouz
+  - Yaoyao Qian
+  - Zexuan Liu
+  - Mengyi Wei
+  - Anthony Rios
+  - Tianzhi He
+  - Kyrie Zhou
+  published: '2026-11-06'
+  arxiv: '2611.09730'
+- id: '2611.15515'
+  title: 'Incentive-Responsive Agents: A Principal-Agent Framework, Metric Suite, and Runtime Architecture
+    for Long-Lived Personal AI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - incentives
+  - runtime
+  - personal-agent
+  summary: 'Incentive-Responsive Agents: runtime contracts over compute, memory budget, and tool permissions
+    for long-term personal agents, arguing that incentives written only in the prompt and not consumed
+    by the policy do not work.'
+  urls:
+    paper: https://arxiv.org/abs/2611.15515
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jipu Su
+  published: '2026-11-11'
+  arxiv: '2611.15515'
+- id: '2611.17639'
+  title: What LLM Agents See and What Users Say
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - authority
+  - tool-observations
+  - irreversible-actions
+  summary: Uses presupposition theory to study whether an agent trusts its tools or the user before irreversible
+    acts (cancel a booking, delete a folder) when the two conflict.
+  urls:
+    paper: https://arxiv.org/abs/2611.17639
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yue Zhao
+  - Angela Huyue Zhang
+  - S. Alex Yang
+  - Hua Wei
+  - Xiyang Hu
+  published: '2026-11-13'
+  arxiv: '2611.17639'
+- id: '2611.07554'
+  title: 'The Memory Trap: Language Agents Overgeneralize from Benign Interactions'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - memory
+  - overgeneralization
+  summary: 'The Memory Trap: language agents overgeneralize from benign interactions, turning ordinary
+    history into harmful or over-broad regularities.'
+  urls:
+    paper: https://arxiv.org/abs/2611.07554
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Kaiqu Liang
+  - Jaime Fernández Fisac
+  - Thomas L. Griffiths
+  - Andrew Lampinen
+  published: '2026-11-05'
+  arxiv: '2611.07554'
+- id: '2611.22697'
+  title: 'Remembered as Brief: Stored Preferences SilentlyRemove Decision-Critical Information'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - preferences
+  - over-generalization
+  - omission
+  summary: Shows that a stored preference for brevity can silently strip decision-critical information
+    and induce the assistant to make value-laden choices the user did not actually authorize.
+  urls:
+    paper: https://arxiv.org/abs/2611.22697
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Joshua Adrian Cahyono
+  published: '2026-11-17'
+  arxiv: '2611.22697'
+- id: '2611.21650'
+  title: 'From Preference Data to Personalization: Tracing Sycophancy in Large Language Models'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - sycophancy
+  - personalization
+  summary: Traces how preference data and inference-time personalization can increase inappropriate agreement
+    (sycophancy), especially when a matching user profile is placed immediately before the query.
+  urls:
+    paper: https://arxiv.org/abs/2611.21650
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Himaghna Bhattacharjee
+  - Yasha Sheynin
+  - Shivam Singhal
+  - Arjun Subramonian
+  - Ankur Samanta
+  - Julian Michael
+  - Smitha Milli
+  - Maximilian Nickel
+  - Claudia Shi
+  published: '2026-10-15'
+  arxiv: '2611.21650'
+- id: '2510.09905'
+  title: 'The Personalization Trap: How User Memory Alters Emotional Reasoning in LLMs'
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - memory
+  - emotion
+  - personalization
+  summary: 'The Personalization Trap: user memory can alter emotional reasoning, a warning about unintended
+    effects of persistent personal state.'
+  urls:
+    paper: https://arxiv.org/abs/2510.09905
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xi Fang
+  - Weijie Xu
+  - Yuchong Zhang
+  - Stephanie Eckman
+  - Scott Nickleach
+  - Chandan K. Reddy
+  published: '2025-10-10'
+  arxiv: '2510.09905'
+- id: '2601.17887'
+  title: 'When Personalization Legitimizes Risks: Uncovering Safety Vulnerabilities in Personalized Dialogue
+    Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - personalization
+  - dialogue
+  summary: Shows how personalization can legitimize risky behavior in dialogue agents, with an associated
+    safety benchmark (PS-Bench).
+  urls:
+    code: https://github.com/MuyuenLP/PS-Bench
+    paper: https://arxiv.org/abs/2601.17887
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Jiahe Guo
+  - Xiangran Guo
+  - Yulin Hu
+  - Zimo Long
+  - Xingyu Sui
+  - Xuda Zhi
+  - Yongbo Huang
+  - Hao He
+  - Weixiang Zhao
+  - Yanyan Zhao
+  - Bing Qin
+  published: '2026-01-25'
+  arxiv: '2601.17887'
+- id: '2602.08412'
+  title: 'From Assistant to Double Agent: Formalizing and Benchmarking Attacks on OpenClaw for Personalized
+    Local AI Agent'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - openclaw
+  - attacks
+  - personal-agent
+  summary: Formalizes and benchmarks attacks that turn a personalized, long-lived assistant (OpenClaw-style)
+    into a 'double agent'.
+  urls:
+    code: https://github.com/AstorYH/PASB
+    paper: https://arxiv.org/abs/2602.08412
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuhang Wang
+  - Feiming Xu
+  - Zheng Lin
+  - Guangyu He
+  - Yuzhe Huang
+  - Haichang Gao
+  - Zhenxing Niu
+  - Shiguo Lian
+  - Zhaoxiang Liu
+  published: '2026-02-09'
+  arxiv: '2602.08412'
+- id: '2607.05189'
+  title: 'When Claws Remember but Do Not Tell: Stealthy Memory Injection in Persistent Personal Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - memory-injection
+  - persistent-agent
+  summary: Stealthy memory injection in persistent personal agents that remember injected content but
+    do not tell the user.
+  urls:
+    paper: https://arxiv.org/abs/2607.05189
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yechao Zhang
+  - Shiqian Zhao
+  - Jiawen Zhang
+  - Jie Zhang
+  - Gelei Deng
+  - Xiaogeng Liu
+  - Chaowei Xiao
+  - Tianwei Zhang
+  published: '2026-07-06'
+  arxiv: '2607.05189'
+- id: '2610.13886'
+  title: 'X-AgentRed: Red-Teaming Personal Agents in Evolving Multi-Service Ecosystems'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - red-team
+  - multi-service
+  summary: X-AgentRed red-teams personal agents in evolving multi-service ecosystems.
+  urls:
+    project: https://yeonsungjung.github.io/projects/x-agentred/
+    paper: https://arxiv.org/abs/2610.13886
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yeonsung Jung
+  - Zhiyuan Wang
+  - Zifan Wang
+  - Vítor Albiero
+  - Benjamin Newman
+  - Edoardo Debenedetti
+  - Ivan Evtimov
+  - Ninareh Mehrabi
+  published: '2026-10-09'
+  arxiv: '2610.13886'
+- id: '2505.18882'
+  title: 'Personalized Safety in LLMs: A Benchmark and A Planning-Based Agent Approach'
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - personalization
+  - benchmark
+  summary: 'Personalized safety in LLMs: a benchmark and a planning-based agent approach for user-specific
+    safety constraints.'
+  urls:
+    paper: https://arxiv.org/abs/2505.18882
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Yuchen Wu
+  - Edward Sun
+  - Kaijie Zhu
+  - Jianxun Lian
+  - Jose Hernandez-Orallo
+  - Aylin Caliskan
+  - Jindong Wang
+  published: '2025-05-24'
+  arxiv: '2505.18882'
+- id: '2512.05065'
+  title: Personalizing Agent Privacy Decisions via Logical Entailment
+  year: 2025
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - privacy
+  - contextual-integrity
+  summary: Personalizes agent privacy decisions via logical entailment, connecting preference-specific
+    sharing rules to contextual integrity.
+  urls:
+    paper: https://arxiv.org/abs/2512.05065
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - James Flemings
+  - Ren Yi
+  - Octavian Suciu
+  - Kassem Fawaz
+  - Murali Annavaram
+  - Marco Gruteser
+  published: '2025-12-04'
+  arxiv: '2512.05065'
+- id: '2605.06731'
+  title: 'When Routine Chats Turn Toxic: Unintended Long-Term State Poisoning in Personalized Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - poisoning
+  - long-term-state
+  summary: Shows how routine chats can slowly poison the long-term state of personalized agents without
+    an obviously toxic turn.
+  urls:
+    paper: https://arxiv.org/abs/2605.06731
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Xiaoyu Xu
+  - Minxin Du
+  - Qipeng Xie
+  - Haobin Ke
+  - Qingqing Ye
+  - Haibo Hu
+  published: '2026-05-07'
+  arxiv: '2605.06731'
+- id: '2612.02238'
+  title: Robust LLM-based User Simulation With Trained Latent-State Dynamics
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: data-environment
+  tags:
+  - user-simulation
+  - evaluation
+  - environment
+  summary: Trains identifiable latent-state dynamics for LLM user simulators to improve off-policy robustness
+    when new agents are evaluated—an environment component for personalization and dialogue evaluation.
+  urls:
+    paper: https://arxiv.org/abs/2612.02238
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Martin Mladenov
+  - Jihwan Jeong
+  - Hubert Pham
+  - Anushya Subbiah
+  - Craig Boutilier
+  published: '2026-12-01'
+  arxiv: '2612.02238'
+- id: '2409.20163'
+  title: 'MemSim: A Bayesian Simulator for Evaluating Memory of LLM-based Personal Assistants'
+  year: 2024
+  venue: arXiv preprint
+  type: paper
+  section: data-environment
+  tags:
+  - simulation
+  - memory
+  - evaluation
+  summary: MemSim is a Bayesian simulator for evaluating memory of LLM-based personal assistants, a reusable
+    environment/tool for memory research.
+  urls:
+    code: https://github.com/nuster1128/MemSim
+    paper: https://arxiv.org/abs/2409.20163
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Zeyu Zhang
+  - Quanyu Dai
+  - Luyu Chen
+  - Zeren Jiang
+  - Rui Li
+  - Jieming Zhu
+  - Xu Chen
+  - Yi Xie
+  - Zhenhua Dong
+  - Ji-Rong Wen
+  published: '2024-09-30'
+  arxiv: '2409.20163'
+- id: '2604.00842'
+  title: 'Proactive Agent Research Environment: Simulating Active Users to Evaluate Proactive Assistants'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: data-environment
+  tags:
+  - environment
+  - proactivity
+  - user-simulation
+  summary: 'Proactive Agent Research Environment: simulates active users in order to evaluate proactive
+    assistants, rather than using a static request queue.'
+  urls:
+    paper: https://arxiv.org/abs/2604.00842
+  added_date: '2026-12-03'
+  source: arxiv
+  authors:
+  - Deepak Nathani
+  - Cheng Zhang
+  - Chang Huan
+  - Jiaming Shan
+  - Yinfei Yang
+  - Alkesh Patel
+  - Zhe Gan
+  - William Yang Wang
+  - Michael Saxon
+  - Xin Eric Wang
+  published: '2026-04-01'
+  arxiv: '2604.00842'
+- id: awesome-personalized-rag-agent
+  title: Awesome-Personalized-RAG-Agent
+  year: 2025
+  venue: GitHub list
+  type: resource
+  section: resources
+  tags:
+  - resource
+  - awesome-list
+  - personalization
+  - RAG
+  summary: 'Official companion list to ''A Survey of Personalization: From RAG to Agent''. Broader than
+    personal agents; strong on personalized RAG.'
+  urls:
+    official: https://github.com/Applied-Machine-Learning-Lab/Awesome-Personalized-RAG-Agent
+  added_date: '2026-12-03'
+  source: official
+- id: awesome-proactive-ai
+  title: Awesome Proactive AI
+  year: 2026
+  venue: GitHub list
+  type: resource
+  section: resources
+  tags:
+  - resource
+  - awesome-list
+  - proactivity
+  summary: Curated list of work on proactive AI (initiative, timing, human factors). Broader than personal
+    agents. The repository is LowEntropyAI/awesome-proactive-ai (the awesome-proactive-agent URL redirects
+    there).
+  urls:
+    official: https://github.com/LowEntropyAI/awesome-proactive-ai
+  added_date: '2026-12-03'
+  source: official
+- id: awesome-muse
+  title: awesome-muse
+  year: 2026
+  venue: GitHub list
+  type: resource
+  section: resources
+  tags:
+  - resource
+  - awesome-list
+  - muse
+  - product
+  summary: Community list of guides, use cases, tools, and news for Meta Muse specifically, not a research
+    taxonomy of personal agents.
+  urls:
+    official: https://github.com/cszach/awesome-muse
+  added_date: '2026-12-03'
+  source: official
+- id: personal-llm-agents-survey-repo
+  title: Personal LLM Agents Survey repository
+  year: 2024
+  venue: GitHub list
+  type: resource
+  section: resources
+  tags:
+  - resource
+  - survey
+  - systems
+  summary: Companion repository for Li et al.'s 2024 Personal LLM Agents survey.
+  urls:
+    official: https://github.com/MobileLLM/Personal_LLM_Agents_Survey
+  added_date: '2026-12-03'
+  source: official
