@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-03'
+last_updated: '2026-12-04'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -258,8 +258,41 @@ entries:
     pulse: https://openai.com/index/introducing-chatgpt-pulse/
     tasks: https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt
     release-notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+    dots: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
   added_date: '2026-12-03'
   source: official
+  notes: As of 2 Dec 2026, OpenAI's official proactive-assistant product in ChatGPT is Dots (see catalog
+    id chatgpt-dots); Memory and Scheduled Tasks remain as documented on official help pages.
+- id: chatgpt-dots
+  title: ChatGPT Dots (OpenAI)
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - proactivity
+  - personalization
+  - delegation
+  - harness
+  summary: OpenAI's dots, with availability expanded on 2 Dec 2026, are proactive personal assistants
+    in ChatGPT that can keep working between conversations, take on ongoing responsibilities, learn what
+    matters to the user, and find ways to help before being asked. Official release notes also describe
+    an Activity view for what the dot is doing, has done, and is watching in the background; when the
+    dot uses its cloud computer, the user can follow along in the conversation; and with approval it can
+    sign in to supported websites using logins in ChatGPT Password Manager, a connected 1Password vault,
+    or the device password manager on iOS and Android.
+  urls:
+    official: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+    release-notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+    app: https://chatgpt.com/dots
+  added_date: '2026-12-04'
+  source: official
+  notes: Official 2 Dec 2026 post says dots are now available globally on Plus, Pro, Business Standard,
+    and Business Premium, and are enabled by default on ChatGPT Enterprise. The same day's ChatGPT release
+    notes say dots are available to Plus users aged 18+ in supported regions, and that Pro users aged
+    18+ can now also use dots in the EEA, the UK, and Switzerland. Distinct from Memory and from Scheduled
+    Tasks (the latter replaced Pulse).
 - id: claude-cowork
   title: Claude Cowork and computer use (Anthropic)
   year: 2026
@@ -274,12 +307,21 @@ entries:
   summary: Anthropic's Cowork can operate the user's computer—clicking, typing, opening apps, and working
     with local files—when computer use is enabled, with per-app permission prompts. Official materials
     present it as putting Claude to work on your computer rather than as a fully proactive life agent.
+    Unified Claude, which brings chat and Cowork together in one conversation, is generally available
+    on Team plans; the setting turns on by default on 1 Dec 2026 unless an admin selects Keep disabled,
+    and the separate Chat and Cowork interface is scheduled to be deprecated on 1 Feb 2027 (these dates
+    do not apply to organizations with zero data retention).
   urls:
     official: https://claude.com/product/cowork
     help: https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork
     blog: https://claude.com/resources/articles/dispatch-and-computer-use
+    changelog: https://claude.com/changelog/unified-claude-team-plans
   added_date: '2026-12-03'
   source: official
+  notes: 'Official changelog: Unified Claude, which brings chat and Claude Cowork together in one conversation,
+    is generally available on Team plans; the setting turns on by default on 1 Dec 2026 unless an admin
+    selects Keep disabled; the separate Chat and Cowork interface is scheduled to be deprecated on 1 Feb
+    2027. These dates do not apply to organizations with zero data retention.'
 - id: siri-ai
   title: Siri AI and Apple Intelligence (Apple)
   year: 2026
@@ -1109,6 +1151,36 @@ entries:
   - Camillo Jose Taylor
   published: '2025-12-07'
   arxiv: '2512.06688'
+- id: '2612.05380'
+  title: 'EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  summary: Benchmark of 1,309 instances, with conversation histories up to 193K tokens, for unstated implicit
+    associations between a current request and a target memory, organized into constraint-oriented and
+    optimization-oriented types, with stage-wise metrics for retention, delivery, and utilization.
+  urls:
+    paper: https://arxiv.org/abs/2612.05380
+  added_date: '2026-12-04'
+  source: arxiv
+  authors:
+  - Ruofan Hu
+  - Weijie Chen
+  - Rongsheng Zhang
+  - Yidan Lin
+  - Shengyang Xu
+  - Tangjie Lv
+  - Tao Jin
+  - Zhou Zhao
+  published: '2026-12-03'
+  arxiv: '2612.05380'
+  notes: The abstract states that code and the benchmark are at https://github.com/Collab-Gen/EchoMem;
+    that URL returned HTTP 404 on 2026-12-04.
 - id: '2608.21381'
   title: 'PersonaMem-v3: Toward Omni-Platform Personal Intelligence for Holistic User Understanding, Recommendation,
     and Agentic Tasks'
@@ -1609,6 +1681,33 @@ entries:
   - Steven Hoi
   published: '2026-11-30'
   arxiv: '2611.41580'
+- id: '2605.28806'
+  title: Personal Visual Memory from Explicit and Implicit Evidence
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  summary: Introduces a benchmark for personal visual memory that targets explicit user-associated entities
+    and implicit user facts carried in images but rarely stated in text, and proposes VisualMem, a hybrid
+    visual-text architecture that keeps a structured personal visual memory module instead of collapsing
+    images into captions.
+  urls:
+    paper: https://arxiv.org/abs/2605.28806
+  added_date: '2026-12-04'
+  source: arxiv
+  authors:
+  - Viet Nguyen
+  - Thao Nguyen
+  - Vishal M. Patel
+  - Yuheng Li
+  published: '2026-05-27'
+  arxiv: '2605.28806'
+  notes: v1 submitted 27 May 2026; v2 dated 2 Dec 2026 (appeared as a replace-cross on 4 Dec 2026). No
+    official code URL was listed on the abs page.
 - id: '2611.37136'
   title: Recall or Recheck? Evaluating Memory-Augmented Agents in Evolving Mobile Environments
   year: 2026
@@ -1941,6 +2040,42 @@ entries:
   - Ziwei Liu
   published: '2026-04-01'
   arxiv: '2604.01221'
+- id: '2612.04217'
+  title: Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - computer-use
+  - context
+  - harness
+  summary: Benchmark of 207 personal-assistant tasks in which the request leaves the relevant computer
+    state unstated as common ground; the agent must use that situation to decide what to do, when to act,
+    and whether to use the shell or the screen.
+  urls:
+    paper: https://arxiv.org/abs/2612.04217
+    code: https://github.com/fbj2333/ShellOrScreen
+  added_date: '2026-12-04'
+  source: arxiv
+  authors:
+  - Kangjia Zhao
+  - Chenglong Li
+  - Xingwei Qu
+  - Wei Chow
+  - Haozhan Shen
+  - Yuhao Xia
+  - Jiajun Li
+  - Lingdong Kong
+  - Songhua Liu
+  - Tiancheng Zhao
+  - Chen Zhi
+  - Jianwei Yin
+  published: '2026-12-02'
+  arxiv: '2612.04217'
+  notes: Official code URL verified HTTP 200 on 2026-12-04; the GitHub repo description matches the paper
+    title.
 - id: personalagenteval
   title: PersonalAgentEval
   year: 2026
@@ -2016,6 +2151,33 @@ entries:
   - Imran Razzak
   published: '2026-11-19'
   arxiv: '2611.25855'
+- id: '2612.05422'
+  title: 'GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  - evolving-preferences
+  summary: Boundary-first preference memory for personalized LLM agents that distinguishes explicit preferences
+    extracted from dialogue from implicit ones consolidated from existing memories, encodes applicability,
+    exclusions, conflicts, and updates as typed graph relations, and filters preferences before activation.
+  urls:
+    paper: https://arxiv.org/abs/2612.05422
+  added_date: '2026-12-04'
+  source: arxiv
+  authors:
+  - Tao Yu
+  - Deliang Wen
+  - Ke Sun
+  - Yu Wang
+  published: '2026-12-03'
+  arxiv: '2612.05422'
+  notes: Exploratory retrieval study on three CUPID cases with model-based judgments; the paper itself
+    does not claim this independently validates the graph constraints or end-to-end personalization. No
+    official code URL was listed on the abs page.
 - id: '2611.25705'
   title: 'STARK: Moving towards Personalized Agents That Truly Learn and Remember'
   year: 2026
@@ -2735,6 +2897,57 @@ entries:
   - Hong Chen
   published: '2026-12-01'
   arxiv: '2612.01725'
+- id: '2612.01733'
+  title: 'Opinion-Target Memory: Connecting Opinions Across Long-Term Personal Experiences'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: Organizes long-term personal memory around stance-neutral opinion targets so experiences about
+    the same matter stay linked across events and possibly diverging opinions, and introduces CloneMem
+    Plus to score answer completeness and delivered-evidence coverage on revised CloneMem questions.
+  urls:
+    paper: https://arxiv.org/abs/2612.01733
+  added_date: '2026-12-04'
+  source: arxiv
+  authors:
+  - Xiaoyu Xu
+  - Zeju Li
+  - Qiang Xu
+  published: '2026-12-01'
+  arxiv: '2612.01733'
+  notes: No official code URL was listed on the abs page.
+- id: '2611.41402'
+  title: Always-On, But Worth It? How Older Adults Use a Wearable AI Memory Agent in Daily Life
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - proactivity
+  - privacy
+  summary: Ten-day technology-probe deployment of Memoro 2, an always-on audio AI memory agent with on-demand
+    recall, proactive reminders, and end-of-day summaries, with 10 older adults (ages 60-86) in their
+    own contexts; useful adoption depended on in-the-moment control, and the record often functioned as
+    a shared social tool.
+  urls:
+    paper: https://arxiv.org/abs/2611.41402
+  added_date: '2026-12-04'
+  source: arxiv
+  authors:
+  - Wazeer Zulfikar
+  - Sally Ahmed
+  - Manasi Vaidya
+  - Samarth KJ
+  - Pattie Maes
+  published: '2026-11-30'
+  arxiv: '2611.41402'
+  notes: HCI / cs.HC empirical study; included as in-the-wild evidence for an always-on personal memory
+    agent. No official code URL was listed on the abs page.
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026

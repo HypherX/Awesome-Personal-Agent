@@ -2,7 +2,7 @@
 
 This note is the scholarly backbone of the list. The README is the public catalog; this file records *why* the definition and taxonomy look the way they do, what is in or out, how this list differs from related surveys, and how a later survey paper can be organized. It also specifies a daily-update protocol so the catalog can grow without becoming a link dump.
 
-Last updated: 2026-12-03 (Asia/Shanghai).
+Last updated: 2026-12-04 (Asia/Shanghai).
 
 ## 1. Definition
 
@@ -35,7 +35,7 @@ The definition is intentionally readable against deployed systems, not only pape
 | --- | --- | --- | --- |
 | **Meta Muse** | “Personal AI agent”; works in the background; remembers what matters; connectors; asks permission before consequential actions; isolated **Muse Secure VM** plus a **Sentinel** for egress. Announced 8 Sep 2026; limited testing. | Closest industrial match: memory + proactivity + authority + isolation. | Availability is limited; do not treat marketing as a measured capability result. |
 | **Grok Bot (xAI)** | Product pages frame **AI teammates** with a persistent cloud computer, initiative, memory, and approval gates; “one machine per person.” Docs also describe personal-assistant workflows (calendar, mail, reservations). | Strong PA *ingredients* (persistent machine, memory, initiative, authority). | Official framing is teammate / team as well as personal use. Included with that qualification. |
-| **ChatGPT** | Memory with user controls; Pulse (25 Sep 2025 preview) did daily proactive research from memory, history, and optional Gmail/Calendar; **Pulse sunset announced 17 Jun 2026**, with proactive updates moved into **Scheduled Tasks**. | Memory + a form of proactivity, now via scheduled/monitoring tasks. | Pulse is historical; cite the retirement when discussing it. |
+| **ChatGPT** | Memory with user controls; Pulse (25 Sep 2025 preview) did daily proactive research from memory, history, and optional Gmail/Calendar; **Pulse sunset announced 17 Jun 2026**, with proactive updates moved into **Scheduled Tasks**. As of **2 Dec 2026**, the official proactive assistant in ChatGPT is **Dots** ([OpenAI post](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)): proactive personal assistants that can keep working between conversations. Memory and Scheduled Tasks remain as documented on official help pages. | Memory plus proactivity. The current official proactive assistant is Dots; Memory and Scheduled Tasks remain documented. | Pulse is historical; cite the retirement when discussing it. Dots is distinct from Memory and from Scheduled Tasks (the latter replaced Pulse). |
 | **Claude Cowork** | Computer use on the user's machine (apps, files), with per-app permission. | Personal *computer-use* harness, not a full life agent. | Official materials emphasize “put Claude to work on your computer,” not always-on life assistance. |
 | **Apple Siri AI** | June and September 2026 newsroom posts: a more capable personal assistant using Apple Intelligence and personal context (messages, email, photos), acting across apps. | On-device personal context plus cross-app action. | Independent third-party evaluations were not reviewed here. |
 | **Microsoft Copilot Autopilot** | “Trusted personal teammate”: persistent cloud agent with conversation / personal / workspace memory that users can review. | Persistent personal (work) agent with memory. | Work-assistant framing; not a general life OS. |
