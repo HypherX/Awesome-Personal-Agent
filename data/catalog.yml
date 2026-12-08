@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-07'
+last_updated: '2026-12-08'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -213,9 +213,15 @@ entries:
     a paid plan is required after 12 months; terms apply), as a way to talk to and hand work off to the
     same Muse that remembers what matters, including when away from a phone, computer, or AI glasses.
     An official Brazil post dated 3 Dec 2026 says Muse is available in Brazil as of that day, in Portuguese,
-    on iOS, Android, and muse.ai, and via WhatsApp, with more than 20 local partner connectors. Those
-    posts are official notes for the US Charm sale and for availability in Brazil, not a worldwide-availability
-    claim.'
+    on iOS, Android, and muse.ai, and via WhatsApp, with more than 20 local partner connectors. An official
+    EU post dated 7 Dec 2026 ("Meet Muse: Your Personal AI Agent, Now in the EU") says Muse is available
+    in the EU as of that day, to anyone aged 18 and over, on iOS, Android, and muse.ai, and is coming
+    to Meta''s AI glasses in the months ahead. It is free to use for most of what people need, with optional
+    subscription plans for more usage. In the EU, Muse launches with popular global connectors alongside
+    local connector partners across markets, and people can chat with the same Muse in the app or on WhatsApp.
+    Muse asks before taking actions like sending an email or making a purchase, and it can''t see passwords
+    or card details. Those posts are official notes for the US Charm sale and for availability in Brazil
+    and the EU, not a worldwide-availability claim.'
   urls:
     official: https://ai.meta.com/muse/
     blog: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
@@ -223,16 +229,19 @@ entries:
     safety: https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse
     charm: https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/
     brazil: https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/
+    eu: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
   added_date: '2026-12-03'
   source: official
-  notes: Primary industrial reference for a consumer personal agent with isolation, approvals, memory,
+  notes: 'Primary industrial reference for a consumer personal agent with isolation, approvals, memory,
     and proactivity. Updated 2026-12-07 from the official Charm post (3 Dec 2026) and the official Brazil
-    post (3 Dec 2026). Charm battery life is quoted with the page caveat that it depends on device settings,
-    usage, battery age, Bluetooth usage, and wireless conditions. The 12-month Verizon service is US-only
-    in coverage areas; a paid plan is required after 12 months and terms apply. The Brazil post is an
-    official availability note for Brazil, not a worldwide-availability claim. The earlier closing line
-    'Limited testing; not available in all locations' was replaced because it contradicts the 3 Dec Charm
-    sale (US) and Brazil availability posts.
+    post (3 Dec 2026). Updated 2026-12-08 from the official EU newsroom post dated 7 Dec 2026, "Meet Muse:
+    Your Personal AI Agent, Now in the EU". Charm battery life is quoted with the page caveat that it
+    depends on device settings, usage, battery age, Bluetooth usage, and wireless conditions. The 12-month
+    Verizon service is US-only in coverage areas; a paid plan is required after 12 months and terms apply.
+    The Brazil post is an official availability note for Brazil, not a worldwide-availability claim. The
+    EU post is an official availability note for the EU, not a worldwide-availability claim. The earlier
+    closing line ''Limited testing; not available in all locations'' was replaced because it contradicts
+    the 3 Dec Charm sale (US) and Brazil availability posts.'
 - id: grok-bot
   title: Grok Bot (xAI)
   year: 2026
@@ -2143,6 +2152,71 @@ entries:
   published: '2026-07-09'
   arxiv: '2607.08768'
   notes: 'Borderline: proactive agents, not always person-grounded.'
+- id: '2612.09085'
+  title: 'LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon
+    Real-World Life Traces'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - proactivity
+  - memory
+  - multimodal
+  summary: 'Benchmarks personalization, memory, proactive assistance, and multimodal grounding over long-horizon
+    real-world life traces: LifeAtlas has 180k+ multimodal records (photos, audio transcripts, locations,
+    assistant chats) from 150+ users over up to three months, and LifeTrail has 1,300+ multiple-choice
+    questions across 16 tasks.'
+  urls:
+    project: https://wangzixuan-looki.github.io/lifetrail.github.io
+    paper: https://arxiv.org/abs/2612.09085
+  added_date: '2026-12-08'
+  source: arxiv
+  authors:
+  - Zixuan Wang
+  - Dayu Yue
+  - Yilin Gui
+  - Yufeng Zhou
+  - Bocong Liu
+  - Miao Liu
+  published: '2026-12-05'
+  arxiv: '2612.09085'
+- id: '2612.05205'
+  title: 'CamAct: From Personal Visual Memories to Actions'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - multimodal
+  summary: 'Benchmark for agents that act on a user''s personal photo album: 400 tasks in communication,
+    organization, and planning across 20 users and 15,606 photos. CAMACT-CLAR, a harness that tracks candidate
+    photos, changing user requirements, and tool action receipts, reports a 69.25% pass rate.'
+  urls:
+    project: https://hhankyangg.github.io/camact-page/
+    code: https://github.com/Hhankyangg/camact
+    data: https://huggingface.co/datasets/Ryanjxy/CamAct-Benchmark
+    paper: https://arxiv.org/abs/2612.05205
+  added_date: '2026-12-08'
+  source: arxiv
+  authors:
+  - Sihan Yang
+  - Junhao Wang
+  - Binxiao Xu
+  - Ning Ding
+  - Zhiyuan Feng
+  - Chengqi Duan
+  - Zhekai Chen
+  - Bohan Zeng
+  - Yuheng Li
+  - Wentao Zhang
+  - Yehui Tang
+  published: '2026-12-03'
+  arxiv: '2612.05205'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -2997,6 +3071,32 @@ entries:
   published: '2026-12-04'
   arxiv: '2612.06943'
   notes: No official code or project URL was listed on the arXiv HTML as of 2026-12-07.
+- id: '2612.09750'
+  title: 'Equip, Don''t Replace: Query-Time Memory Organisation with Retrieval as a Tool'
+  year: 2026
+  venue: NeurIPS 2026 Workshop on Personalized, Aligned, Long-Term Memory for AI Systems (PALM)
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: For a personal assistant answering questions whose evidence is scattered across a user's photographs,
+    videos, and emails, REMMI equips an agent with an optimized retriever as a tool and organizes relevant
+    memory into events at question time, rather than replacing retrieval with agent search. On ATM-Bench
+    Hard (n=31), multi-evidence answer-quality rises from 32.8 to 49.8.
+  urls:
+    code: https://github.com/Lancel0tz/REMMI
+    paper: https://arxiv.org/abs/2612.09750
+  added_date: '2026-12-08'
+  source: arxiv
+  authors:
+  - Kuanyan Zhu
+  - Jingbiao Mei
+  - Bill Byrne
+  published: '2026-12-06'
+  arxiv: '2612.09750'
+  notes: arXiv comments say accepted at the NeurIPS 2026 Workshop PALM. ATM-Bench is the existing catalog
+    entry 2603.01990.
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
@@ -3537,6 +3637,33 @@ entries:
   notes: Submitted 7 Sep 2026 and announced on arXiv on 7 Dec 2026 (id 2612.06323). Official code and
     dataset URLs were taken from the arXiv HTML and returned HTTP 200 on 2026-12-07. Do not treat PersonaMem-v3,
     which the paper also links, as this paper's own release.
+- id: '2612.10557'
+  title: 'Setting, Topic, Target, and Goal: Modeling Contextual Applicability for Preference Memory Retrieval
+    in LLM Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - memory
+  - context
+  summary: Models when a stored user preference should be applied, restricted, omitted, or resolved by
+    clarification, using four applicability conditions—setting, topic, target, and goal—as an interface
+    between preference-memory retrieval and response generation. On 756 CUPID instances, scene-guided
+    retrieval reports precision 60.24% and F1 56.78%.
+  urls:
+    paper: https://arxiv.org/abs/2612.10557
+  added_date: '2026-12-08'
+  source: arxiv
+  authors:
+  - Tao Yu
+  - Deliang Wen
+  - Ke Sun
+  - Yu Wang
+  published: '2026-12-07'
+  arxiv: '2612.10557'
+  notes: No official code or project URL was listed on the arXiv abstract/HTML checked on 2026-12-08.
 - id: '2410.12361'
   title: 'Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance'
   year: 2024
@@ -3865,6 +3992,33 @@ entries:
   - Xihe Qiu
   published: '2026-02-02'
   arxiv: '2602.01532'
+- id: '2612.08826'
+  title: 'PIPA: Profile-Inferred Personalization Adaptation for Proactive Agent'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - personalization
+  summary: Represents each user with compact interaction skills and a probabilistic belief over how that
+    user responds to assistance, then chooses among remaining silent, asking, suggesting, or acting. Swapping
+    in another user's profile drops proactive-timing AUROC from 0.891 to 0.492; attached to five harnesses
+    on π-Bench it improves all 30 comparisons (mean +3.55 PROC and +3.79 COMP).
+  urls:
+    paper: https://arxiv.org/abs/2612.08826
+  added_date: '2026-12-08'
+  source: arxiv
+  authors:
+  - Lam Nguyen
+  - Huaze Tang
+  - Yuanbo Tang
+  - Keer Hu
+  - Yang Li
+  - Wenbo Ding
+  published: '2026-12-05'
+  arxiv: '2612.08826'
+  notes: No official code or project URL was listed on the arXiv abstract/HTML checked on 2026-12-08.
 - id: '2611.16492'
   title: 'Time and Space: A Dual-Axis, Evidence-Grounded Context Substrate for Personal Agents'
   year: 2026
