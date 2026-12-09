@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-08'
+last_updated: '2026-12-09'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -309,18 +309,25 @@ entries:
     an Activity view for what the dot is doing, has done, and is watching in the background; when the
     dot uses its cloud computer, the user can follow along in the conversation; and with approval it can
     sign in to supported websites using logins in ChatGPT Password Manager, a connected 1Password vault,
-    or the device password manager on iOS and Android.
+    or the device password manager on iOS and Android. As of 8 Dec 2026, you can give your dot its own
+    email address and send it tasks from your inbox (forward a thread or attachment, or CC it and tell
+    it how to help) without connecting your inbox or giving it access to the rest of your inbox; it can
+    email you back and send updates, it only responds to emails and instructions from you, and the feature
+    is rolling out globally to ChatGPT Pro and Business, coming soon to Plus, and off by default on
+    Enterprise during the preview (admins can turn it on).
   urls:
     official: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
     release-notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
     app: https://chatgpt.com/dots
+    email: https://help.openai.com/en/articles/20001732-set-up-and-use-your-dots-email
   added_date: '2026-12-04'
   source: official
   notes: Official 2 Dec 2026 post says dots are now available globally on Plus, Pro, Business Standard,
     and Business Premium, and are enabled by default on ChatGPT Enterprise. The same day's ChatGPT release
     notes say dots are available to Plus users aged 18+ in supported regions, and that Pro users aged
     18+ can now also use dots in the EEA, the UK, and Switzerland. Distinct from Memory and from Scheduled
-    Tasks (the latter replaced Pulse).
+    Tasks (the latter replaced Pulse). This email update was recorded on 2026-12-09 from the official
+    8 Dec 2026 release notes.
 - id: claude-cowork
   title: Claude Cowork and computer use (Anthropic)
   year: 2026
@@ -4019,6 +4026,37 @@ entries:
   published: '2026-12-05'
   arxiv: '2612.08826'
   notes: No official code or project URL was listed on the arXiv abstract/HTML checked on 2026-12-08.
+- id: '2612.12824'
+  title: 'Interruption Is Negative Help: A Saved-Effort Currency for Proactive Personalized Assistance'
+  year: 2026
+  venue: KDD 2027
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - personalization
+  summary: Frames proactive personalized assistance from the user's side, counting help and interruption
+    in one currency, saved effort (the steps the user no longer has to take). SAVE, a decision layer
+    on top of any step predictor, chooses how many predicted steps to execute and learns saved effort
+    from ordinary usage logs. In frozen replays on three real-world datasets, SAVE-H gains up to 13.6
+    saved steps per 100 decision points over the strongest external policy.
+  urls:
+    paper: https://arxiv.org/abs/2612.12824
+    code: https://github.com/ethanmock/SAVE-proactive-assistance
+  added_date: '2026-12-09'
+  source: arxiv
+  authors:
+  - Yixin Su
+  - Zhiyuan Ma
+  - Bing Tian Dai
+  - Yuhua Li
+  - Yueguo Chen
+  - Rui Zhang
+  published: '2026-12-08'
+  arxiv: '2612.12824'
+  notes: arXiv comments say this is an extended author version of a paper accepted to KDD 2027. No official
+    code or project URL was listed on the arXiv abstract page checked on 2026-12-09. The HTML full text
+    says code is available at the linked repository.
 - id: '2611.16492'
   title: 'Time and Space: A Dual-Axis, Evidence-Grounded Context Substrate for Personal Agents'
   year: 2026
