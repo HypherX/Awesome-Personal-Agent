@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-09'
+last_updated: '2026-12-10'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -2224,6 +2224,40 @@ entries:
   - Yehui Tang
   published: '2026-12-03'
   arxiv: '2612.05205'
+- id: '2612.15482'
+  title: Learning to Reason over Long-Horizon Personal Visual Data
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - multimodal
+  - personalization
+  summary: Builds a user-need-driven benchmark for question answering over long personal photo histories
+    (167,286 images from 213 people, 17,040 independently validated QA pairs) and trains camroll-agent,
+    which searches a hierarchy of summaries, captions, and source images, with a modality-aware GRPO objective
+    that teaches when to escalate from textual memory to visual inspection.
+  urls:
+    paper: https://arxiv.org/abs/2612.15482
+    project: https://thaoshibe.github.io/multimodal-personal-agent/
+  added_date: '2026-12-10'
+  source: arxiv
+  authors:
+  - Thao Nguyen
+  - Viet Nguyen
+  - Krishna Kumar Singh
+  - Eli Shechtman
+  - Alexei A. Efros
+  - Yong Jae Lee
+  - Yuheng Li
+  published: '2026-12-09'
+  arxiv: '2612.15482'
+  notes: Primary category cs.CV; found via Hugging Face Daily Papers (10 Dec 2026). Extends the earlier
+    camroll camera-roll VQA benchmark (arXiv:2606.05275, 50 users, 31,476 images, 2,500 QA pairs). Companion
+    paper to 2612.15489 on the same project page. No official code URL was listed on the arXiv abstract
+    page checked on 2026-12-10.
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3104,6 +3138,69 @@ entries:
   arxiv: '2612.09750'
   notes: arXiv comments say accepted at the NeurIPS 2026 Workshop PALM. ATM-Bench is the existing catalog
     entry 2603.01990.
+- id: '2612.15489'
+  title: Learning to Write Contextualized Visual Memories for Personal AI Agents
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - multimodal
+  - personalization
+  summary: pix2mem-agent is a memory-writing agent trained with RL and a dual reward (contextual informativeness
+    and visual fidelity) to explore a user's long-term photo history and rewrite isolated image captions
+    into contextualized visual memories; with a fixed downstream reader, learned memories improve personal
+    camera-roll QA scores by 12.3% while reducing task-agent token usage.
+  urls:
+    paper: https://arxiv.org/abs/2612.15489
+    project: https://thaoshibe.github.io/multimodal-personal-agent/
+  added_date: '2026-12-10'
+  source: arxiv
+  authors:
+  - Thao Nguyen
+  - Viet Nguyen
+  - Krishna Kumar Singh
+  - Eli Shechtman
+  - Alexei A. Efros
+  - Yong Jae Lee
+  - Yuheng Li
+  published: '2026-12-09'
+  arxiv: '2612.15489'
+  notes: Primary category cs.CV; found via Hugging Face Daily Papers (10 Dec 2026). Companion paper to
+    2612.15482 on the same project page. No official code URL was listed on the arXiv abstract page checked
+    on 2026-12-10.
+- id: '2612.14993'
+  title: 'OPSDM: On-policy self-distillation for personalized agent memory via dual-perspective supervision'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: Trains personalized-agent memory construction with chunk-wise on-policy self-distillation instead
+    of sparse trajectory-level RL rewards; a dual-perspective privileged teacher uses forward consistency
+    analysis (update vs. create) and backward utility forecasting (retain details future user queries
+    need) to give dense token-level supervision, with online student replay to handle evolving memory
+    states. Evaluated on PersonaMem and PERMA.
+  urls:
+    paper: https://arxiv.org/abs/2612.14993
+  added_date: '2026-12-10'
+  source: arxiv
+  authors:
+  - Shuochen Liu
+  - Na Luo
+  - Yuhao Chen
+  - Junda Lin
+  - Derong Xu
+  - Haotian Zhang
+  - Xiangyu Zhao
+  - Li Zeng
+  - Tong Xu
+  published: '2026-12-09'
+  arxiv: '2612.14993'
+  notes: No official code or project URL was listed on the arXiv abstract page checked on 2026-12-10.
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
