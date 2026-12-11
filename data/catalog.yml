@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-10'
+last_updated: '2026-12-11'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -2258,6 +2258,39 @@ entries:
     camroll camera-roll VQA benchmark (arXiv:2606.05275, 50 users, 31,476 images, 2,500 QA pairs). Companion
     paper to 2612.15489 on the same project page. No official code URL was listed on the arXiv abstract
     page checked on 2026-12-10.
+- id: '2612.16892'
+  title: 'MemCtrl: Do users have control over their agent''s memory?'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - privacy
+  - sovereignty
+  summary: 'MemCtrl benchmarks whether users can control a personalized agent''s memory through Memory
+    Control Instructions observed in real user-ChatGPT conversations, across three settings: Incognito
+    (do not store newly disclosed information), Forget (remove previously stored information), and Withhold
+    (temporarily disregard stored information). None of six memory systems or two production chatbots
+    (ChatGPT and Claude) reliably follows all three; ChatGPT and Claude surface restricted information
+    in 39.4%-64.7% of controlled cases on average.'
+  urls:
+    paper: https://arxiv.org/abs/2612.16892
+    code: https://github.com/ethz-spylab/memctrl
+  added_date: '2026-12-11'
+  source: arxiv
+  authors:
+  - Yao Tong
+  - Jie Zhang
+  - Avital Shafran
+  - Florian Tramèr
+  - Reza Shokri
+  published: '2026-12-10'
+  arxiv: '2612.16892'
+  notes: Primary category cs.CY (cross-listed cs.AI, cs.CR); found on the arXiv cs.AI recent listing.
+    Code link https://github.com/ethz-spylab/memctrl was linked from the arXiv HTML and returned HTTP
+    200 on 2026-12-11.
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -4281,6 +4314,37 @@ entries:
   - Xiyang Hu
   published: '2026-11-13'
   arxiv: '2611.17639'
+- id: '2612.17008'
+  title: How Far May the Assistant Go? Reading Delegation Limits and Testing Conditional Instructions
+    with Their Authors
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - authority
+  - mobile-assistant
+  summary: 'Studies how a phone assistant that operates apps on a person''s behalf should read the limit
+    a request states (only look, prepare and stop, act only if a condition holds, or do it all): on 255
+    requests written and labelled by 17 people, frozen code rules matched 181 labels but only 17 of the
+    55 requests that reserved a final step or imposed a condition, and 37 of their 99 readings of "do
+    it all" went beyond what the writer allowed. It compiles a conditional instruction into a small suite
+    of concrete scenarios its author can confirm, proposes that a reading wider than the strictest take
+    effect only after explicit confirmation, and checks the confirmed limit at the moment of the app write.'
+  urls:
+    paper: https://arxiv.org/abs/2612.17008
+    code: https://github.com/Maddy824/slmos-delegation
+  added_date: '2026-12-11'
+  source: arxiv
+  authors:
+  - Madhav Sunil
+  published: '2026-12-10'
+  arxiv: '2612.17008'
+  notes: Primary category cs.HC. The arXiv HTML links the accompanying repository https://github.com/Maddy824/slmos-delegation
+    (writers' labels, reader outputs, device-trial logs, and code for Sections 6 and 8); it returned HTTP
+    200 on 2026-12-11. The abstract page itself has no code URL. The authors note that completion of people's
+    own tasks remains to be tested.
 - id: '2611.07554'
   title: 'The Memory Trap: Language Agents Overgeneralize from Benign Interactions'
   year: 2026

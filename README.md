@@ -1,12 +1,12 @@
 # Awesome Personal Agent
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![entries](https://img.shields.io/badge/entries-169-blue) ![License](https://img.shields.io/badge/License-CC0_1.0-lightgrey) ![Updated](https://img.shields.io/badge/Updated-2026--12--10-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![entries](https://img.shields.io/badge/entries-171-blue) ![License](https://img.shields.io/badge/License-CC0_1.0-lightgrey) ![Updated](https://img.shields.io/badge/Updated-2026--12--11-green)
 
 A curated, survey-grade list of **personal agents** — long-lived AI assistants grounded in a *particular person's* life, preferences, memory, and authority — with an emphasis on **personalization and proactivity (P&P)**.
 
 > **中文简介。** 本仓库是面向高质量综述的 Personal Agent（个人智能体）精选目录：先给出可操作的定义与分类，再收录经过核对的论文、基准与产品。关注以特定自然人为中心的长生命周期助手，尤其是个性化与主动性，并覆盖记忆、授权、时空上下文与安全治理。它不是通用 tool-use / 编程 agent / RAG 的链接合集。分类依据与收录标准见 [TAXONOMY.md](TAXONOMY.md)；结构化条目在 [`data/catalog.yml`](data/catalog.yml)，本 README 由 [`scripts/render_readme.py`](scripts/render_readme.py) 生成。
 
-Maintained as a backbone for a survey on personalization and proactivity for LLM agents. Last updated **2026-12-10 (Asia/Shanghai)**. 169 curated entries (benchmark 56, paper 92, product 11, resource 4, survey 6). Every included HTTP(S) link was fetched during curation; 404s were dropped or flagged.
+Maintained as a backbone for a survey on personalization and proactivity for LLM agents. Last updated **2026-12-11 (Asia/Shanghai)**. 171 curated entries (benchmark 57, paper 93, product 11, resource 4, survey 6). Every included HTTP(S) link was fetched during curation; 404s were dropped or flagged.
 
 ## What a personal agent is
 
@@ -70,12 +70,12 @@ flowchart TB
 
 - [Surveys (6)](#surveys)
 - [Products and Systems (14)](#products-and-systems)
-- [Benchmarks and Evaluation (55)](#benchmarks-and-evaluation)
+- [Benchmarks and Evaluation (56)](#benchmarks-and-evaluation)
 - [Memory (35)](#memory)
 - [Personalization (20)](#personalization)
 - [Proactivity (14)](#proactivity)
 - [Context, World, and Time (4)](#context-world-and-time)
-- [Delegation and Authority (3)](#delegation-and-authority)
+- [Delegation and Authority (4)](#delegation-and-authority)
 - [Safety, Privacy, and Governance (11)](#safety-privacy-and-governance)
 - [Data, Environments, and Simulation (3)](#data-environments-and-simulation)
 - [Resources (4)](#resources)
@@ -135,6 +135,7 @@ flowchart TB
 - **Learning to Reason over Long-Horizon Personal Visual Data** (2026, arXiv preprint) — Builds a user-need-driven benchmark for question answering over long personal photo histories (167,286 images from 213 people, 17,040 independently validated QA pairs) and trains camroll-agent, which searches a hierarchy of summaries, captions, and source images, with a modality-aware GRPO objective that teaches when to escalate from textual memory to visual inspection. [[paper](https://arxiv.org/abs/2612.15482)] [[project](https://thaoshibe.github.io/multimodal-personal-agent/)]  `#benchmark` `#memory` `#multimodal` `#personalization`
 - **LifeTrail: Benchmarking Multimodal Memory, Personalization, and Proactive Assistance over Long-Horizon Real-World Life Traces** (2026, arXiv preprint) — Benchmarks personalization, memory, proactive assistance, and multimodal grounding over long-horizon real-world life traces: LifeAtlas has 180k+ multimodal records (photos, audio transcripts, locations, assistant chats) from 150+ users over up to three months, and LifeTrail has 1,300+ multiple-choice questions across 16 tasks. [[paper](https://arxiv.org/abs/2612.09085)] [[project](https://wangzixuan-looki.github.io/lifetrail.github.io)]  `#benchmark` `#personalization` `#proactivity` `#memory` `#multimodal`
 - **MCP-Persona: Benchmarking LLM Agents on Real-World Personal Applications via Environment Simulation** (2026, ICML 2026 Camera Ready) — MCP-Persona evaluates LLM agents on simulated real-world personal applications via MCP-style environment interfaces. [[paper](https://arxiv.org/abs/2606.02470)] [[code](https://github.com/wwh0411/MCP-Persona)]  `#benchmark` `#personal-apps` `#MCP` `#environment`
+- **MemCtrl: Do users have control over their agent's memory?** (2026, arXiv preprint) — MemCtrl benchmarks whether users can control a personalized agent's memory through Memory Control Instructions observed in real user-ChatGPT conversations, across three settings: Incognito (do not store newly disclosed information), Forget (remove previously stored information), and Withhold (temporarily disregard stored information). None of six memory systems or two production chatbots (ChatGPT and Claude) reliably follows all three; ChatGPT and Claude surface restricted information in 39.4%-64.7% of controlled cases on average. [[paper](https://arxiv.org/abs/2612.16892)] [[code](https://github.com/ethz-spylab/memctrl)]  `#benchmark` `#memory` `#privacy` `#sovereignty`
 - **MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization** (2026, arXiv preprint) — MemoryCD benchmarks long-context user memory for lifelong, cross-domain personalization. [[paper](https://arxiv.org/abs/2603.25973)]  `#benchmark` `#memory` `#cross-domain` `#lifelong`
 - **OP-Bench: Benchmarking Over-Personalization for Memory-Augmented Personalized Conversational Agents** (2026, EMNLP 2026) — OP-Bench benchmarks over-personalization in memory-augmented conversational agents: using a preference when it should not apply. [[paper](https://arxiv.org/abs/2601.13722)]  `#benchmark` `#personalization` `#over-personalization`
 - **OmniMemBench: Towards Scalable Evaluation of Long-Term Omni-Modal Agent Memory** (2026, arXiv preprint) — OmniMemBench scales evaluation of long-term omni-modal agent memory over image, audio, and video interleaved with multi-session dialogue. [[paper](https://arxiv.org/abs/2611.41580)] [[code](https://github.com/jshmshijh/OmniMemBench)] [[data](https://huggingface.co/datasets/jshmsjh/OmniMemBench)]  `#benchmark` `#memory` `#multimodal` `#long-term`
@@ -270,6 +271,7 @@ flowchart TB
 
 *What the agent may do with the user's authority, how incentives and permissions are actually consumed at runtime, and how conflicts between tool observations and user statements should be handled.*
 
+- **How Far May the Assistant Go? Reading Delegation Limits and Testing Conditional Instructions with Their Authors** (2026, arXiv preprint) — Studies how a phone assistant that operates apps on a person's behalf should read the limit a request states (only look, prepare and stop, act only if a condition holds, or do it all): on 255 requests written and labelled by 17 people, frozen code rules matched 181 labels but only 17 of the 55 requests that reserved a final step or imposed a condition, and 37 of their 99 readings of "do it all" went beyond what the writer allowed. It compiles a conditional instruction into a small suite of concrete scenarios its author can confirm, proposes that a reading wider than the strictest take effect only after explicit confirmation, and checks the confirmed limit at the moment of the app write. [[paper](https://arxiv.org/abs/2612.17008)] [[code](https://github.com/Maddy824/slmos-delegation)]  `#delegation` `#authority` `#mobile-assistant`
 - **Incentive-Responsive Agents: A Principal-Agent Framework, Metric Suite, and Runtime Architecture for Long-Lived Personal AI Agents** (2026, arXiv preprint) — Incentive-Responsive Agents: runtime contracts over compute, memory budget, and tool permissions for long-term personal agents, arguing that incentives written only in the prompt and not consumed by the policy do not work. [[paper](https://arxiv.org/abs/2611.15515)]  `#delegation` `#incentives` `#runtime` `#personal-agent`
 - **What LLM Agents See and What Users Say** (2026, arXiv preprint) — Uses presupposition theory to study whether an agent trusts its tools or the user before irreversible acts (cancel a booking, delete a folder) when the two conflict. [[paper](https://arxiv.org/abs/2611.17639)]  `#delegation` `#authority` `#tool-observations` `#irreversible-actions`
 - **What to Delegate, What to Preserve: Human Preferences for Agentic AI Across Everyday Life and Work** (2026, arXiv preprint) — Studies what people want to delegate to agentic AI versus preserve for themselves across everyday life domains. [[paper](https://arxiv.org/abs/2611.09730)]  `#delegation` `#authority` `#human-preferences` `#everyday`
