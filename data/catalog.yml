@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-11'
+last_updated: '2026-12-14'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -357,6 +357,38 @@ entries:
     is generally available on Team plans; the setting turns on by default on 1 Dec 2026 unless an admin
     selects Keep disabled; the separate Chat and Cowork interface is scheduled to be deprecated on 1 Feb
     2027. These dates do not apply to organizations with zero data retention.'
+- id: claude-duet
+  title: Claude Duet (Anthropic)
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - proactivity
+  - memory
+  - delegation
+  - work-assistant
+  summary: "Anthropic's Claude Duet is a proactive agent that comes to the user first and picks up tasks
+    before being asked: it sends a morning brief, checks connected tools such as email and calendar,
+    keeps working while the user is away, and uses memory, skills, and connectors from the user's Claude
+    account. It is designed to check with the user before important actions such as sending a sensitive
+    message or making a payment, though official pages note it will not always ask first, for example
+    when it runs a task the user scheduled. An official changelog dated 10 Dec 2026 says Claude Duet
+    is out of research preview, with no waitlist, on iOS, Android, Mac, and the web for Pro, Max, Ultra,
+    and Team subscribers, except in the EEA, the UK, and Switzerland, where support is still being added;
+    on Team plans it turns on 17 Dec 2026, and owners can turn it on sooner or keep it off."
+  urls:
+    official: https://claude.com/product/claude-duet
+    changelog: https://claude.com/changelog/claude-duet-out-of-research-preview
+    announcement: https://claude.com/resources/articles/claude-duet
+    help: https://support.claude.com/en/articles/17631495-get-started-with-claude-duet
+  added_date: '2026-12-14'
+  source: official
+  notes: 'Included as an official proactive assistant product, with a work-assistant framing similar to
+    Microsoft Copilot Autopilot: official materials describe it as built for professionals and small
+    business owners. The introducing article says a research preview opened earlier; this entry records
+    the 10 Dec 2026 move out of research preview and does not assert the preview start date.'
 - id: siri-ai
   title: Siri AI and Apple Intelligence (Apple)
   year: 2026
