@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-14'
+last_updated: '2026-12-15'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -442,18 +442,30 @@ entries:
   - memory
   - personalization
   - tasks
-  summary: Official Gemini Apps help documents describe Memory (personalization from past chats and remembered
+  - proactivity
+  - delegation
+  summary: 'Official Gemini Apps help documents describe Memory (personalization from past chats and remembered
     details, with user controls) and Tasks (workflows that can store task memory about preferences, people,
     and project context). This draft uses those official help pages; unofficial chronologies also mention
-    a 'Spark' always-on agent that was not independently confirmed on a Google blog here.
+    a ''Spark'' always-on agent that was not independently confirmed on a Google blog here. On 14 Dec 2026
+    Google introduced the new Gemini agent, described as a personal, proactive assistant in one continuous
+    conversation (Agent tab), starting in the U.S., Canada, Australia, and South Korea. It gives a morning
+    rundown from inbox and calendar and otherwise stays quiet unless something is worth a nudge (for example
+    an unpaid invoice, a double-booking, or an urgent email), and it asks for voice or 1-tap approval before
+    important actions such as sending messages or completing purchases. The same day, Gemini Live gained
+    agentic capabilities globally: it can work on tasks while the user talks and keep working after the
+    user hangs up.'
   urls:
     memory: https://support.google.com/gemini/answer/16598625?hl=en
     past-chats: https://support.google.com/gemini/answer/16598469?hl=en
     task-memory: https://support.google.com/gemini/answer/18920874?hl=en
     tasks: https://support.google.com/gemini/answer/17094507?hl=en
     release-notes: https://gemini.google/release-notes/
+    agent: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+    live: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
   added_date: '2026-12-03'
   source: official
+  notes: Updated 2026-12-15 from the official Google blog posts dated 14 Dec 2026.
 - id: openclaw
   title: OpenClaw
   year: 2026
@@ -2323,6 +2335,32 @@ entries:
   notes: Primary category cs.CY (cross-listed cs.AI, cs.CR); found on the arXiv cs.AI recent listing.
     Code link https://github.com/ethz-spylab/memctrl was linked from the arXiv HTML and returned HTTP
     200 on 2026-12-11.
+- id: '2607.29433'
+  title: 'In Sight, But Out of Mind: Do Memory Agents Act on What They Know About Users?'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  - preference-utilization
+  summary: 'Pairs Know and Act tests on the same user preference and defines a memory utilization rate:
+    the share of recalled preferences that the assistant also applies, including preferences stated directly,
+    mentioned in passing, or implied by behavior. Across 16 systems and 1,000 preferences, the best memory
+    agent applies only about two-thirds; an oracle test finds that, given an explicit statement of the
+    preference, the model applies nearly nine in ten, so model capability is rarely the bottleneck.'
+  urls:
+    paper: https://arxiv.org/abs/2607.29433
+  added_date: '2026-12-15'
+  source: arxiv
+  authors:
+  - Zhaoxin Feng
+  - Jianfei Ma
+  - Emmanuele Chersoni
+  published: '2026-07-31'
+  arxiv: '2607.29433'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
