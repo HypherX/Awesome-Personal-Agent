@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-15'
+last_updated: '2026-12-16'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -314,7 +314,12 @@ entries:
     it how to help) without connecting your inbox or giving it access to the rest of your inbox; it can
     email you back and send updates, it only responds to emails and instructions from you, and the feature
     is rolling out globally to ChatGPT Pro and Business, coming soon to Plus, and off by default on
-    Enterprise during the preview (admins can turn it on).
+    Enterprise during the preview (admins can turn it on). On 15 Dec 2026, OpenAI's release notes say
+    email for dots is rolling out on ChatGPT Plus, and that on Plus, Pro, and Business a user can ask
+    the dot to email other people on the user's behalf from the dot's own address, read the replies,
+    and compare results; recipients can reply, but only the user can give the dot instructions, and
+    if the user has already approved what to send and to whom, the dot can send without asking again.
+    On Enterprise, the dot still receives email only from the user.
   urls:
     official: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
     release-notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
@@ -327,7 +332,8 @@ entries:
     notes say dots are available to Plus users aged 18+ in supported regions, and that Pro users aged
     18+ can now also use dots in the EEA, the UK, and Switzerland. Distinct from Memory and from Scheduled
     Tasks (the latter replaced Pulse). This email update was recorded on 2026-12-09 from the official
-    8 Dec 2026 release notes.
+    8 Dec 2026 release notes. Updated 2026-12-16 from the official ChatGPT release notes dated 15 Dec
+    2026.
 - id: claude-cowork
   title: Claude Cowork and computer use (Anthropic)
   year: 2026
@@ -454,7 +460,10 @@ entries:
     an unpaid invoice, a double-booking, or an urgent email), and it asks for voice or 1-tap approval before
     important actions such as sending messages or completing purchases. The same day, Gemini Live gained
     agentic capabilities globally: it can work on tasks while the user talks and keep working after the
-    user hangs up.'
+    user hangs up. On 15 Dec 2026, Gemini release notes say the Gemini app for Mac connects directly
+    to Apple Mail, Notes, Reminders, Calendar, and Messages, for example pulling promised follow-ups
+    from recent texts and emails into Reminders, and that computer use in the Gemini app for Mac is
+    expanding to free users.'
   urls:
     memory: https://support.google.com/gemini/answer/16598625?hl=en
     past-chats: https://support.google.com/gemini/answer/16598469?hl=en
@@ -465,7 +474,8 @@ entries:
     live: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
   added_date: '2026-12-03'
   source: official
-  notes: Updated 2026-12-15 from the official Google blog posts dated 14 Dec 2026.
+  notes: Updated 2026-12-15 from the official Google blog posts dated 14 Dec 2026. Updated 2026-12-16
+    from the official Gemini release notes dated 15 Dec 2026.
 - id: openclaw
   title: OpenClaw
   year: 2026
@@ -526,6 +536,33 @@ entries:
     os3: https://www.rabbit.tech/newsroom/rabbitos-3-launch
   added_date: '2026-12-03'
   source: official
+- id: naver-bird
+  title: Bird (NAVER)
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - personalization
+  - proactivity
+  - delegation
+  summary: NAVER launched Bird (버드), which it describes as a personal AI agent app that looks after a
+    user's daily life and carries out tasks, on 16 Dec 2026, available on Google Play and the Apple App
+    Store and rolled out gradually by friend invitation to NAVER members aged 19+ who complete identity
+    verification. It connects through NAVER's own APIs to services such as shopping, booking, Maps, Calendar,
+    and Mail, learns the user's tastes with use and makes more active suggestions; for example, when a
+    hair-salon visit that recurs every two months is coming up, it proposes a booking first, looks up
+    available times at the usual shop if the user agrees, and after the user approves the booking helps
+    add it to the calendar. It acts only within the scope the user approved and does not carry out final
+    steps such as payment, booking confirmation, login, or identity verification without the user's final
+    approval.
+  urls:
+    official: https://www.navercorp.com/media/pressReleasesDetail?seq=10035002
+  added_date: '2026-12-16'
+  source: official
+  notes: Written from NAVER's official Korean press release dated 2026-12-16. Invite-only gradual rollout
+    at launch.
 - id: '2310.08560'
   title: 'MemGPT: Towards LLMs as Operating Systems'
   year: 2023
@@ -2361,6 +2398,35 @@ entries:
   - Emmanuele Chersoni
   published: '2026-07-31'
   arxiv: '2607.29433'
+- id: '2612.20095'
+  title: 'PrefGUI: Evaluating Preference-Conditioned Selective Information Use in Mobile GUI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - mobile
+  - GUI
+  summary: PrefGUI-Bench tests whether a mobile GUI agent, once on the right screens, uses the information
+    there according to the user's preferences, which are carried only implicitly in on-device user logs.
+    Each of 1,800+ tasks across 661 personas ends in one outbound message, scored for precision over preference-aligned
+    content and recall of the substance to report; across seven mobile-capable models the best precision
+    is 49.9% and recall 18.8%, even though knowing where to type is largely solved.
+  urls:
+    paper: https://arxiv.org/abs/2612.20095
+  added_date: '2026-12-16'
+  source: arxiv
+  authors:
+  - Hannuo Zhang
+  - Zhixiang Chi
+  - Seyed Mehdi Ayyoubzadeh
+  - Yuanhao Yu
+  - Yang Wang
+  - Xinxin Zuo
+  published: '2026-12-12'
+  arxiv: '2612.20095'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3871,6 +3937,60 @@ entries:
   published: '2026-12-07'
   arxiv: '2612.10557'
   notes: No official code or project URL was listed on the arXiv abstract/HTML checked on 2026-12-08.
+- id: '2612.20390'
+  title: How Does It Know Me? Interpreting and Negotiating Longitudinal Personalization
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - HCI
+  summary: A twelve-day deployment study of Octopus, a longitudinal assistant that turns everyday recordings
+    and goals elicited in profile-building dialogue into short personalized suggestion cards. Exit interviews
+    with twelve participants show they struggle to explain why an expected result did not appear, recognize
+    concerns in the system's representation of them while contesting its scope, emphasis, or rationale,
+    and in one case saw accepting a card change a profile priority without specifying what was endorsed.
+    The authors argue that longitudinal personalization is itself an interaction object that people negotiate.
+  urls:
+    paper: https://arxiv.org/abs/2612.20390
+  added_date: '2026-12-16'
+  source: arxiv
+  authors:
+  - Zhigang Ni
+  - Season Ji
+  - Weinan Shi
+  - Chun Yu
+  published: '2026-12-13'
+  arxiv: '2612.20390'
+  notes: HCI / cs.HC deployment study; included as evidence on how people interpret and negotiate a longitudinal
+    assistant's model of them.
+- id: '2612.19334'
+  title: 'When the Base Model Disbelieves the User: The Authenticity Gap in LLM Personalization'
+  year: 2026
+  venue: AAAI 2027
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  summary: 'Shows that standard per-user DPO underperforms SFT on four of six personalization tasks, and
+    traces this to an Authenticity Gap: the base model, used both as initialization and as the frozen
+    DPO reference, assigns higher likelihood to generic responses than to a user''s authentic ones, so
+    training can improve reward by suppressing generic text without moving toward that user. DPO-Soup
+    uses a weight-space interpolation between the base model and a model tuned on pooled data from other
+    users in both roles; with a fixed coefficient it beats plain DPO on 9 of 12 task-metric evaluations
+    and SFT on 7 of 12.'
+  urls:
+    paper: https://arxiv.org/abs/2612.19334
+  added_date: '2026-12-16'
+  source: arxiv
+  authors:
+  - Amir Eskandari
+  - Farhana Zulkernine
+  published: '2026-12-11'
+  arxiv: '2612.19334'
+  notes: arXiv comment says this is an extended version of a paper accepted at AAAI 2027 (Main Technical
+    Track).
 - id: '2410.12361'
   title: 'Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance'
   year: 2024
@@ -4257,6 +4377,35 @@ entries:
   notes: arXiv comments say this is an extended author version of a paper accepted to KDD 2027. No official
     code or project URL was listed on the arXiv abstract page checked on 2026-12-09. The HTML full text
     says code is available at the linked repository.
+- id: '2612.21785'
+  title: Mining Sparse Intent Prototypes from Desktop Activity for Proactive Agent Intervention
+  year: 2026
+  venue: AAAI 2027
+  type: paper
+  section: proactivity
+  tags:
+  - proactivity
+  - computer-use
+  summary: SIMPL learns a small dictionary of nameable intent prototypes from unlabeled desktop activity
+    and represents the current desktop context as a mixture over them, so a proactive agent can decide
+    when to intervene and what help to offer. On ProAgentBench, injecting high-weight prototypes and an
+    activity-calibrated help score into one LLM call raises When-to-Assist accuracy from 67.3% to 88.4%,
+    ahead of six protocol-matched memory baselines; What-to-Assist still trails instance memories.
+  urls:
+    paper: https://arxiv.org/abs/2612.21785
+    code: https://github.com/vizn-ava/SIMPL
+  added_date: '2026-12-16'
+  source: arxiv
+  authors:
+  - Tingyu Cao
+  - Yuanbo Tang
+  - Yan Tang
+  - Keer Hu
+  - Huaze Tang
+  - Yang Li
+  published: '2026-12-14'
+  arxiv: '2612.21785'
+  notes: arXiv comment says accepted at AAAI-27 (Main Technical Track) and links the code.
 - id: '2611.16492'
   title: 'Time and Space: A Dual-Axis, Evidence-Grounded Context Substrate for Personal Agents'
   year: 2026
