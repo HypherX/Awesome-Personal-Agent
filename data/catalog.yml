@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-16'
+last_updated: '2026-12-17'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -2427,6 +2427,70 @@ entries:
   - Xinxin Zuo
   published: '2026-12-12'
   arxiv: '2612.20095'
+- id: '2612.26010'
+  title: 'LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - personalization
+  - proactivity
+  - delegation
+  - memory
+  summary: LifeArcBench benchmarks personal agents that run everyday errands for one user over months
+    in the Chinese everyday-services ecosystem, with transactional service ledgers, seven read-only connectors,
+    and household long-term memory; 10 personas yield 600 consecutive episodes over 825 days. Across 12
+    models the best success rate is 78.00%, and the main bottleneck is proactive cross-domain query planning,
+    followed by multi-constraint accounting.
+  urls:
+    paper: https://arxiv.org/abs/2612.26010
+  added_date: '2026-12-17'
+  source: arxiv
+  authors:
+  - Ruichao Mao
+  - Teng Guo
+  - Zhihao Liao
+  - Hanxiu Chen
+  - Zhou Fang
+  - Hao Wang
+  - Binghui Dong
+  - Kui Liu
+  - Zhubin Gu
+  - Xingmin Zhu
+  published: '2026-12-16'
+  arxiv: '2612.26010'
+- id: '2612.26541'
+  title: 'ProSeek-Bench: Do Mobile Agents Know What to Seek and When to Proact?'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - mobile
+  summary: ProSeek-Bench evaluates implicit-need recognition, evidence acquisition, and intervention timing
+    in proactive mobile assistance over 373 replayable episodes (GUI-Only, Active, Long-Term) that pair
+    GUI streams with evolving, queryable user-specific phone worlds; agents Search, Wait, or Commit without
+    explicit requests. Across 13 multimodal models the strongest reaches 61.0 Need F1 but only 42.6 Evidence
+    F1, and removing persistent state reduces Long-Term Evidence F1 by 63.9-78.2% across four models.
+  urls:
+    paper: https://arxiv.org/abs/2612.26541
+  added_date: '2026-12-17'
+  source: arxiv
+  authors:
+  - Jie Yin
+  - Mu Qiao
+  - Sitong Gong
+  - Zhiyi Gong
+  - Chengyi Wang
+  - Lu Zhang
+  - Huchuan Lu
+  - Yunzhi Zhuge
+  published: '2026-12-16'
+  arxiv: '2612.26541'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3370,6 +3434,30 @@ entries:
   published: '2026-12-09'
   arxiv: '2612.14993'
   notes: No official code or project URL was listed on the arXiv abstract page checked on 2026-12-10.
+- id: '2612.25673'
+  title: 'My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: memory
+  tags:
+  - benchmark
+  - memory
+  summary: 'Measures whether assistant memory systems keep speaker-relative references apart: "my mom"
+    said by two people refers to two different people. On a preregistered benchmark of 120 paired two-speaker
+    histories, Graphiti, Cognee, and Mem0 all store more merged or misfiled facts under relative wording
+    than under explicit names; Graphiti does so in 39 of 120 relative histories versus 3 of 120 explicit
+    ones.'
+  urls:
+    paper: https://arxiv.org/abs/2612.25673
+    code: https://github.com/jarkeeper/my-mom-is-not-your-mom
+  added_date: '2026-12-17'
+  source: arxiv
+  authors:
+  - Ali Rahbar
+  published: '2026-12-16'
+  arxiv: '2612.25673'
+  notes: arXiv comment links the code and data.
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
