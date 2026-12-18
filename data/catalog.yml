@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-17'
+last_updated: '2026-12-18'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -2491,6 +2491,36 @@ entries:
   - Yunzhi Zhuge
   published: '2026-12-16'
   arxiv: '2612.26541'
+- id: '2612.27759'
+  title: 'Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric
+    Recordings'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  summary: 'EgoDIA benchmarks whether personal memory assistants can explain why a wearer''s question
+    about their own past cannot be answered as asked, over long first-person recordings: 211 egocentric
+    recordings totaling 503 hours and 2,340 human-verified queries.'
+  urls:
+    paper: https://arxiv.org/abs/2612.27759
+  added_date: '2026-12-18'
+  source: arxiv
+  authors:
+  - Yuho Lee
+  - Jisu Shin
+  - Chanjoong Kim
+  - Minsun Yu
+  - Hayoon Park
+  - Jihwan Bang
+  - Juntae Lee
+  - Kyuwoong Hwang
+  - Fatih Porikli
+  - Hwanjun Song
+  published: '2026-12-17'
+  arxiv: '2612.27759'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3458,6 +3488,65 @@ entries:
   published: '2026-12-16'
   arxiv: '2612.25673'
   notes: arXiv comment links the code and data.
+- id: '2612.28175'
+  title: 'WeLA: Everything as Evidence for Local Personal Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - context
+  - on-device
+  summary: WeLA is an evidence-grounded on-device agent for understanding one person's life records, with
+    an addressable evidence ledger and provenance, plus the synthetic WeTrace dataset of personal life
+    records (238 personal worlds, 657K life events, 785K records across five sources, and 38K closed-evidence
+    tasks).
+  urls:
+    paper: https://arxiv.org/abs/2612.28175
+  added_date: '2026-12-18'
+  source: arxiv
+  authors:
+  - Zhiqiang Yuan
+  - Jinzhe Liu
+  - Liwei Yang
+  - Yang Liu
+  - Qiwei Yan
+  - Zhongyan Hou
+  - Yu Qiu
+  - Xudong Yan
+  - Peixiang Luo
+  - Jiapei Zhang
+  - Ying Deng
+  - Jie Zhou
+  - Jinchao Zhang
+  published: '2026-12-17'
+  arxiv: '2612.28175'
+- id: '2612.29118'
+  title: Quantifying Modality Contribution in Continuous User Memory
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: Measures which desktop observation modalities (screen pixels, OCR text, accessibility trees,
+    interaction metadata) capture useful user knowledge for personalized desktop agents, and compares
+    proposition-merging strategies that consolidate repeated observations into a compact persistent user
+    memory.
+  urls:
+    paper: https://arxiv.org/abs/2612.29118
+  added_date: '2026-12-18'
+  source: arxiv
+  authors:
+  - Yurii Laba
+  - Kyrylo Yemets
+  - Viktor Zozulia
+  - Yana Kurliak
+  - Mariya Hirna
+  published: '2026-12-17'
+  arxiv: '2612.29118'
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
