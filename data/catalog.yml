@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-18'
+last_updated: '2026-12-20'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -640,6 +640,33 @@ entries:
   - Jiangning Zhang
   published: '2026-10-06'
   arxiv: '2610.08699'
+- id: siming
+  title: Siming (司命)
+  year: 2026
+  venue: Open-source system
+  type: product
+  section: products
+  tags:
+  - product
+  - open-source
+  - self-hosted
+  - proactivity
+  - memory
+  - delegation
+  - authority
+  - privacy
+  - harness
+  summary: Local-first, deterministic personal agent daemon and cross-agent task continuity OS in Python
+    and SQLite (zero inbound ports). Combines typed conditional deferral across coding agents, a six-layer
+    event chain with human-editable routines.md memory, night-owl attention and push-guard proactivity
+    control, and code-gated A1/A2/A3 approval boundaries.
+  urls:
+    code: https://github.com/kouyichi/siming
+  added_date: '2026-12-20'
+  source: official
+  notes: Author submission; MIT-licensed open-source personal agent daemon with bilingual README and offline
+    sandbox test suite.
+
 - id: '2605.27141'
   title: 'VitaBench 2.0: Evaluating Personalized and Proactive Agents in Long-Term User Interactions'
   year: 2026
