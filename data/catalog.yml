@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-18'
+last_updated: '2026-12-21'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -3547,6 +3547,81 @@ entries:
   - Mariya Hirna
   published: '2026-12-17'
   arxiv: '2612.29118'
+- id: '2612.30095'
+  title: 'IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - retrieval
+  summary: IMPRINT replaces dense cosine retrieval in long-term conversational agent memory with rarity-weighted
+    exact matching over user-specific identifiers, using a token profile table and an online consolidation
+    pool; on LoCoMo and LongMemEval it reports up to +15.8 Recall@3 and +3.9 QA-F1 over the strongest
+    prior memory system.
+  urls:
+    paper: https://arxiv.org/abs/2612.30095
+  added_date: '2026-12-21'
+  source: arxiv
+  authors:
+  - Yilin Zhang
+  - Chunyu Wei
+  - Yueguo Chen
+  published: '2026-12-18'
+  arxiv: '2612.30095'
+- id: '2612.30091'
+  title: When Does Reranking Resolve Conflicts in Conversational Memory?
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - staleness
+  - retrieval
+  summary: Shows that conversational-memory rerankers often fail to select the report that matches a question's
+    temporal direction even when they retrieve relevant evidence, using date-swap tests on LongMemEval-S
+    and MemConflict, and argues evaluation should separate evidence delivery, direction-sensitive selection,
+    and answer generation.
+  urls:
+    paper: https://arxiv.org/abs/2612.30091
+  added_date: '2026-12-21'
+  source: arxiv
+  authors:
+  - Jinhu Qi
+  - Wentao Zhang
+  - Bingguang Hao
+  - Irwin King
+  published: '2026-12-18'
+  arxiv: '2612.30091'
+- id: '2612.30181'
+  title: 'MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized
+    Retention Replay'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - forgetting
+  summary: Formalizes silent forgetting in RL-trained memory builders that compress multi-session dialogues,
+    and trains retention by replaying historical questions against the current memory, prioritizing questions
+    with informative cross-rollout variance; evaluated on LoCoMo, LongMemEval, and PerLTQA.
+  urls:
+    paper: https://arxiv.org/abs/2612.30181
+  added_date: '2026-12-21'
+  source: arxiv
+  authors:
+  - Leikun Liang
+  - Guoshuai Wang
+  - Yushan Han
+  - Xingsheng He
+  - Qifang Zhao
+  - Xiaoxiao Xu
+  - Lin Qu
+  published: '2026-12-18'
+  arxiv: '2612.30181'
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
