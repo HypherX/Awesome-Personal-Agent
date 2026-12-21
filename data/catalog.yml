@@ -363,6 +363,31 @@ entries:
     is generally available on Team plans; the setting turns on by default on 1 Dec 2026 unless an admin
     selects Keep disabled; the separate Chat and Cowork interface is scheduled to be deprecated on 1 Feb
     2027. These dates do not apply to organizations with zero data retention.'
+- id: orkas
+  title: Orkas
+  year: 2026
+  venue: Product
+  type: product
+  section: products
+  tags:
+  - product
+  - personalization
+  - memory
+  - delegation
+  - harness
+  - open-source
+  summary: A local-first desktop agent workspace that reuses reviewable preferences and project memory across
+    tasks. Users choose connector permissions and can configure device-bound automations. It is a work assistant
+    with personal-agent features.
+  urls:
+    official: https://orkas.ai/
+    code: https://github.com/Orkas-AI/Orkas
+    docs: https://orkas.ai/docs/
+  added_date: '2026-12-21'
+  source: official
+  notes: 'Borderline inclusion: user memory, permissions, and scheduled execution are documented. Product materials
+    frame Orkas as a personal and small-team work assistant. Schedule and auto-advance require user configuration
+    and the assigned device; the sources do not establish evidence-triggered initiative across personal life.'
 - id: claude-duet
   title: Claude Duet (Anthropic)
   year: 2026
