@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-21'
+last_updated: '2026-12-22'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -221,7 +221,13 @@ entries:
     local connector partners across markets, and people can chat with the same Muse in the app or on WhatsApp.
     Muse asks before taking actions like sending an email or making a purchase, and it can''t see passwords
     or card details. Those posts are official notes for the US Charm sale and for availability in Brazil
-    and the EU, not a worldwide-availability claim.'
+    and the EU, not a worldwide-availability claim. An official post dated 21 Dec 2026 introduces Muse
+    Network: a user can connect their Muse with the Muses of people they trust so the Muses can coordinate
+    plans, relay information, and handle follow-ups, while each person keeps their own Muse, preferences,
+    and context; users choose who to connect with and what their Muse may share, can review the Muse-to-Muse
+    conversation, and by default Muse checks before sharing details beyond what was allowed for that
+    connection. Shared spaces can be shared and collaborated on. Muse Network and shared spaces will be
+    available everywhere Muse is.'
   urls:
     official: https://ai.meta.com/muse/
     blog: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
@@ -230,6 +236,7 @@ entries:
     charm: https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/
     brazil: https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/
     eu: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
+    network: https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
   added_date: '2026-12-03'
   source: official
   notes: 'Primary industrial reference for a consumer personal agent with isolation, approvals, memory,
@@ -241,7 +248,8 @@ entries:
     The Brazil post is an official availability note for Brazil, not a worldwide-availability claim. The
     EU post is an official availability note for the EU, not a worldwide-availability claim. The earlier
     closing line ''Limited testing; not available in all locations'' was replaced because it contradicts
-    the 3 Dec Charm sale (US) and Brazil availability posts.'
+    the 3 Dec Charm sale (US) and Brazil availability posts. Updated 2026-12-22 from the official Muse
+    Network post dated 21 Dec 2026.'
 - id: grok-bot
   title: Grok Bot (xAI)
   year: 2026
@@ -2521,6 +2529,38 @@ entries:
   - Hwanjun Song
   published: '2026-12-17'
   arxiv: '2612.27759'
+- id: '2612.29976'
+  title: 'OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World'
+  year: 2026
+  venue: ICLR 2027
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - mobile
+  - delegation
+  summary: Introduces OS-native agents on Android that receive device and app changes as they happen,
+    route each change to the ongoing task it concerns, and act under the OS permission checks and the
+    user's authorization until the task ends. DynamicWorld benchmarks managing multiple ongoing tasks
+    on one shared Android phone while apps, system state, and user requests change. With GPT-5.4 the agent
+    completes 78.4% of tasks, versus 47.0% for the GUI agent MobileClaw, using 51.1% fewer model calls.
+  urls:
+    paper: https://arxiv.org/abs/2612.29976
+    code: https://github.com/FreedomIntelligence/OSNativeAgent
+    project: https://qiming-zhu.github.io/OSNativeAgent-trajectories/
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Qiming Zhu
+  - Shunian Chen
+  - Wentao Ge
+  - Zhengyang Tang
+  - Xiaoguang Li
+  - Pinjia He
+  - Benyou Wang
+  published: '2026-12-18'
+  arxiv: '2612.29976'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3622,6 +3662,30 @@ entries:
   - Lin Qu
   published: '2026-12-18'
   arxiv: '2612.30181'
+- id: '2612.30089'
+  title: 'AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM
+    Agents'
+  year: 2026
+  venue: ICLR 2027
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: 'AffectLedger is a host-modular memory layer for longitudinal user histories: it keeps source-grounded
+    local affective observations in an append-only ledger, then at access time assembles relevant observations
+    and reconstructs compact evidence-linked claims about how experiences, attitudes, and preferences
+    persist or change. Across five memory hosts and two CloneMem history scales it improves accuracy in
+    all ten comparisons (+3.10 to +13.98 percentage points); additional evaluations use BEAM, PersonaMem,
+    ES-MemEval, and REALTALK.'
+  urls:
+    paper: https://arxiv.org/abs/2612.30089
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Rui Zhang
+  published: '2026-12-18'
+  arxiv: '2612.30089'
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
@@ -4243,6 +4307,40 @@ entries:
   arxiv: '2612.19334'
   notes: arXiv comment says this is an extended version of a paper accepted at AAAI 2027 (Main Technical
     Track).
+- id: '2612.30186'
+  title: 'Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts'
+  year: 2026
+  venue: ICLR 2027
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - user-simulation
+  summary: OASIS trains interactive assistants to infer latent user intents, preferences, and concerns
+    that utterances only partly reveal. It cold-starts from user-simulator latent states, then uses on-policy
+    asymmetric self-distillation from the gap between a privileged view with latent thoughts and a dialogue-only
+    view. On WildBench and DianJin-CSC, on-policy self-distillation improves over the SFT initialization
+    by up to 52.4% and 22%.
+  urls:
+    paper: https://arxiv.org/abs/2612.30186
+    project: https://chenjiawei30.github.io/oasis/
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Jiawei Chen
+  - Ruotong Pan
+  - Boxi Cao
+  - Yunfei Zhang
+  - Lingdi Kong
+  - Wenwu Ou
+  - Xianpei Han
+  - Le Sun
+  - Xiangyu Wu
+  - Hongyu Lin
+  published: '2026-12-18'
+  arxiv: '2612.30186'
+  notes: Evaluated on open-ended general assistance and goal-oriented commercial customer service; included
+    for inferring a particular user's unspoken preferences and intents.
 - id: '2410.12361'
   title: 'Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance'
   year: 2024
@@ -4816,6 +4914,37 @@ entries:
     (writers' labels, reader outputs, device-trial logs, and code for Sections 6 and 8); it returned HTTP
     200 on 2026-12-11. The abstract page itself has no code URL. The authors note that completion of people's
     own tasks remains to be tested.
+- id: '2612.30125'
+  title: Delegated-Authority Underuse in Large Language Models
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: delegation
+  tags:
+  - benchmark
+  - delegation
+  - authority
+  summary: 'Studies delegated-authority underuse: when a user explicitly gives a model the final say,
+    the model still returns the decision for approval. DelegatedAuthorityBench covers user-held, shared,
+    and model-held final approval in English, French, and Chinese. Across five LLMs the baseline error
+    rate is 74.0% on multiple-choice cases where the model held final approval; a short prompt controller,
+    DARC, lowers that error rate to 4.2%.'
+  urls:
+    paper: https://arxiv.org/abs/2612.30125
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Tiantian Liu
+  - Jue Wang
+  - Ningming Nie
+  - Meng Wan
+  - Zhiqiang Liang
+  - Yangang Wang
+  published: '2026-12-18'
+  arxiv: '2612.30125'
+  notes: 'Borderline: a general LLM delegation-behavior benchmark, not a persistent personal-agent system.
+    Included because it measures whether a model exercises final decision authority a person explicitly
+    delegated.'
 - id: '2611.07554'
   title: 'The Memory Trap: Language Agents Overgeneralize from Benign Interactions'
   year: 2026
