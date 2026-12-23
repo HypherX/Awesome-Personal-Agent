@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-22'
+last_updated: '2026-12-23'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -327,7 +327,12 @@ entries:
     the dot to email other people on the user's behalf from the dot's own address, read the replies,
     and compare results; recipients can reply, but only the user can give the dot instructions, and
     if the user has already approved what to send and to whom, the dot can send without asking again.
-    On Enterprise, the dot still receives email only from the user.
+    On Enterprise, the dot still receives email only from the user. On 22 Dec 2026, OpenAI's release
+    notes say that, with everyone's permission, a dot can follow along and transcribe meetings from
+    the computer's audio without joining as a participant; the user can message the dot privately during
+    the meeting, and the dot can offer to help with things the user promised to do, for example following
+    up proactively with a draft for review. It is rolling out to eligible ChatGPT Business and Enterprise
+    users in the macOS desktop app, and Enterprise admins must enable it first.
   urls:
     official: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
     release-notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
@@ -341,7 +346,7 @@ entries:
     18+ can now also use dots in the EEA, the UK, and Switzerland. Distinct from Memory and from Scheduled
     Tasks (the latter replaced Pulse). This email update was recorded on 2026-12-09 from the official
     8 Dec 2026 release notes. Updated 2026-12-16 from the official ChatGPT release notes dated 15 Dec
-    2026.
+    2026. Updated 2026-12-23 from the official ChatGPT release notes dated 22 Dec 2026.
 - id: claude-cowork
   title: Claude Cowork and computer use (Anthropic)
   year: 2026
@@ -2561,6 +2566,29 @@ entries:
   - Benyou Wang
   published: '2026-12-18'
   arxiv: '2612.29976'
+- id: '2612.33143'
+  title: 'Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  summary: Tests whether a stored personal fact is applied when a later request depends on it only through
+    commonsense and the user does not mention it, using a counterfactual non-owner condition and length-matched
+    non-personal filler as controls. On InMind, per-user LoRA adapters recalled the fact 94% of the time
+    when asked directly but applied it in a personalized way only 6% of the time, versus 73% with the
+    fact in context.
+  urls:
+    paper: https://arxiv.org/abs/2612.33143
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - HuangSheng Gan
+  published: '2026-12-20'
+  arxiv: '2612.33143'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3686,6 +3714,95 @@ entries:
   - Rui Zhang
   published: '2026-12-18'
   arxiv: '2612.30089'
+- id: '2612.31810'
+  title: 'Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration
+    Across Sessions'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: A two-week, nine-session study with 20 interface designers using the Memento probe finds that
+    stored agent memory can be accurate yet mismatch what users wanted remembered, including misinferred
+    intent, over-generalization beyond context, loss of wanted specifics, and omissions the memory structure
+    could not capture.
+  urls:
+    paper: https://arxiv.org/abs/2612.31810
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Hyunseung Lim
+  - Sunmyeong Lee
+  - Kihoon Son
+  - Taewan Kim
+  - Hwajung Hong
+  published: '2026-12-19'
+  arxiv: '2612.31810'
+- id: '2612.34037'
+  title: 'T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory'
+  year: 2026
+  venue: AAAI 2027
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - staleness
+  - retrieval
+  summary: Organizes extracted facts into semantic slots and version chains that mark whether a new fact
+    confirms, coexists with, or supersedes an earlier one, then retrieves evidence for the user's current
+    state by combining structural and semantic retrieval. On LoCoMo and LongMemEval-S it reports maximum
+    relative gains of 6.3% and 18.9% over the strongest baselines.
+  urls:
+    paper: https://arxiv.org/abs/2612.34037
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Jinying Xiao
+  - Bin Ji
+  - Jianling Li
+  - Xiaopeng Li
+  - Shasha Li
+  - Xiaodong Liu
+  - Jun Ma
+  - Luxiang Guo
+  - Jie Yu
+  published: '2026-12-21'
+  arxiv: '2612.34037'
+  notes: Venue AAAI 2027 is taken from the arXiv comments field ("Accepted to AAAI 2027").
+- id: '2612.32931'
+  title: 'MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: A recurrent parametric memory that separates what to revise from how strongly to write, so new
+    sessions interfere less with competing preferences stored in a fixed-size state. With Qwen3-8B on
+    PERMA, PersonaMem-v2, and PrefEval it reports 70.63% macro accuracy, 6.24 and 18.34 points above the
+    strongest parametric and textual baselines.
+  urls:
+    paper: https://arxiv.org/abs/2612.32931
+    code: https://github.com/Tasselszcx/MemDelta
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Chenxu Zhang
+  - Weihan Peng
+  - Pingwei Sun
+  - Jianchao Tan
+  - Han Luo
+  - Xincheng Wei
+  - Jiaxin Guo
+  - Yiyan Peng
+  - Kefeng Zhang
+  - Yuchen Xie
+  - Xunliang Cai
+  published: '2026-12-20'
+  arxiv: '2612.32931'
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
@@ -4945,6 +5062,55 @@ entries:
   notes: 'Borderline: a general LLM delegation-behavior benchmark, not a persistent personal-agent system.
     Included because it measures whether a model exercises final decision authority a person explicitly
     delegated.'
+- id: '2612.31368'
+  title: A Graded Delegation Architecture for Agentic Commerce
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - authority
+  summary: Describes consumer shopping agents that pay on a person's behalf along three axes, decision
+    authority, execution autonomy, and exception authority, and proposes a policy layer where widening
+    the delegated authority is allowed only through a delayed governance channel with out-of-band authentication.
+  urls:
+    paper: https://arxiv.org/abs/2612.31368
+    code: https://github.com/cjwu/gda
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Chi-Jen Wu
+  - Yun-Chien Lin
+  - Ying-Hsin Lu
+  - Yi-Hsuan Wang
+  published: '2026-12-20'
+  arxiv: '2612.31368'
+  notes: arXiv comments say the paper is prepared for IEEE Transactions on Dependable and Secure Computing;
+    do not record that as an acceptance.
+- id: '2612.33814'
+  title: 'Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - authority
+  - safety
+  summary: Argues that confirming a tap is not the same as authorizing the task a person approved, because
+    a phone agent can commit an action whose recipient, scope, or purpose differs from what was consented
+    to, and specifies a verifiable, revocable task contract enforced at the point of effect.
+  urls:
+    paper: https://arxiv.org/abs/2612.33814
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Feng Wei
+  - Guojun Xiong
+  published: '2026-12-18'
+  arxiv: '2612.33814'
+  notes: Position paper grounded in an October 2026 questionnaire of eight AI-phone vendors.
 - id: '2611.07554'
   title: 'The Memory Trap: Language Agents Overgeneralize from Benign Interactions'
   year: 2026
