@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-23'
+last_updated: '2026-12-24'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -2589,6 +2589,31 @@ entries:
   - HuangSheng Gan
   published: '2026-12-20'
   arxiv: '2612.33143'
+- id: '2612.34986'
+  title: 'Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  - evaluation
+  summary: Pre-registered study across 19 histories, three public benchmarks, and five memory systems
+    showing the same conversational memory flips winner between LongMemEval (+11.1 for plain vector search)
+    and six people's real chat histories (+17.4 for ICE), largely driven by whether questions target user
+    or assistant turns and carried by a reranker at a 2,000-token budget. Releases the LSREP replay harness
+    and synthetic suite.
+  urls:
+    paper: https://arxiv.org/abs/2612.34986
+    code: https://github.com/Deepnar/ice
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Deepesh Sonar
+  published: '2026-12-21'
+  arxiv: '2612.34986'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3803,6 +3828,39 @@ entries:
   - Xunliang Cai
   published: '2026-12-20'
   arxiv: '2612.32931'
+- id: '2612.37536'
+  title: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - systems
+  - benchmark
+  summary: Introduces MemoraX-Text-Writer-1.0 (MemoraX W1), dedicated Qwen3.5-9B memory-writing models
+    trained via SFT and two-stage RL to emit structured five-field memories balancing downstream QA accuracy
+    and token cost, alongside EvalFramework and MemoraX-MemBench. Across eight public benchmarks and the
+    private benchmark, Quality Writer and Efficient Writer achieve the top score in each setting while
+    Efficient Writer cuts serialized memory tokens by 52.1%.
+  urls:
+    paper: https://arxiv.org/abs/2612.37536
+    project: https://www.memoraxai.com/
+  added_date: '2026-12-24'
+  source: hf-daily
+  authors:
+  - Heng You
+  - Jinyi Liu
+  - Haoran Li
+  - Yuanliang Zhu
+  - Hao Wei
+  - Xiaoyong Chen
+  - Qiyu Wu
+  - Dong Li
+  - Yan Zheng
+  - Jianye Hao
+  published: '2026-12-22'
+  arxiv: '2612.37536'
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
@@ -4458,6 +4516,30 @@ entries:
   arxiv: '2612.30186'
   notes: Evaluated on open-ended general assistance and goal-oriented commercial customer service; included
     for inferring a particular user's unspoken preferences and intents.
+- id: '2612.36552'
+  title: 'Knowing How to Profile: Difficulty-Adaptive Inference for Reliable User Profiling'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - memory
+  summary: Proposes Difficulty-Adaptive User Profile Inference (DAUPI), which diagnoses whether historical
+    interaction evidence for a user attribute is explicit, distributed, conflicting, or insufficient,
+    routes each attribute to direct extraction, aggregation, or conflict verification, and abstains as
+    Unknown without traceable evidence and calibrated confidence (78.75% harmonic mean of selective accuracy
+    and coverage).
+  urls:
+    paper: https://arxiv.org/abs/2612.36552
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Xinchi Wei
+  - Yinghan Shen
+  - Huawei Shen
+  published: '2026-12-22'
+  arxiv: '2612.36552'
 - id: '2410.12361'
   title: 'Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance'
   year: 2024
@@ -5402,6 +5484,56 @@ entries:
   - Haibo Hu
   published: '2026-05-07'
   arxiv: '2605.06731'
+- id: '2612.39085'
+  title: 'Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - privacy
+  - forgetting
+  - memory
+  summary: Shows that when an agent acts repeatedly for the same user on services that link choices, deleting
+    its memory can leak more user preference information than keeping it because deletion resets choice-consistency
+    randomness (0.35 more acceptable options revealed across nine models and three environments). Proves
+    with Lean-checked steps that deleting user data while retaining a user-independent secret seed avoids
+    this price of forgetting.
+  urls:
+    paper: https://arxiv.org/abs/2612.39085
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Igor Santos-Grueiro
+  published: '2026-12-23'
+  arxiv: '2612.39085'
+- id: '2612.38128'
+  title: Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - privacy
+  - delegation
+  - authority
+  summary: Presents NeedProof, a zero-knowledge protocol allowing a tool-using agent to prove before disclosing
+    a user's private attributes that the requested set is strictly necessary to reach the declared goal
+    without revealing its proprietary workflow graph. On TMDB and UltraTool it achieves 0.979 and 0.933
+    F1 with zero privacy-harmful over-requests, versus 15-45% over-requesting by LLM planners.
+  urls:
+    paper: https://arxiv.org/abs/2612.38128
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Mohammad M Maheri
+  - Alberto Centelles Hidalgo
+  - Hamed Haddadi
+  - Alex Davidson
+  published: '2026-12-23'
+  arxiv: '2612.38128'
 - id: '2612.02238'
   title: Robust LLM-based User Simulation With Trained Latent-State Dynamics
   year: 2026
