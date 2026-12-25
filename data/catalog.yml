@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-24'
+last_updated: '2026-12-25'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -2614,6 +2614,58 @@ entries:
   - Deepesh Sonar
   published: '2026-12-21'
   arxiv: '2612.34986'
+- id: '2612.40465'
+  title: 'Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - safety
+  - privacy
+  - personalization
+  summary: Introduces Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events) to audit
+    personalized, time-evolving user authorization in LLM agent memory (category stops, deletions,
+    narrowed consent, expiring memories). Across nine models, shows default Mem0 ingestion leaves
+    stores 37–57 points less privacy-compliant than explicit decisions and reveals cascading
+    lifecycle failures where expired memories escape later deletions.
+  urls:
+    paper: https://arxiv.org/abs/2612.40465
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Haotian Chen
+  published: '2026-12-24'
+  arxiv: '2612.40465'
+- id: '2612.40235'
+  title: 'AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents'
+  year: 2026
+  venue: AAMAS 2027 Findings
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - context
+  - voice
+  summary: Introduces AAC-Bench to evaluate whether proactive voice agents use surrounding
+    environmental audio as behavioral context rather than merely transcribing it. Shows frontier
+    audio-language models drop 30–45% in F1 when context must be heard instead of read, struggling
+    both to detect acoustic cues during user speech and to act on recognized events.
+  urls:
+    paper: https://arxiv.org/abs/2612.40235
+    project: https://hieugiaosu.github.io/AAC-Bench
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Hieu Pham
+  - Phuc Huynh
+  - Long Quan Ton
+  - Duc Dung Nguyen
+  published: '2026-12-24'
+  arxiv: '2612.40235'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3861,6 +3913,83 @@ entries:
   - Jianye Hao
   published: '2026-12-22'
   arxiv: '2612.37536'
+- id: '2612.40302'
+  title: 'SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - authorization
+  - lifecycle
+  - benchmark
+  summary: Formalizes persistent memory authorization (which records may keep influencing future
+    decisions) as a sequential decision problem and proposes SQCAD, a scope- and lineage-qualified
+    lifecycle controller separating persistent permission from temporary access, along with
+    LifecycleBench; achieves top frozen F1 on LoCoMo while authorizing 97.6% fewer decision-memory
+    tokens.
+  urls:
+    paper: https://arxiv.org/abs/2612.40302
+    code: https://github.com/Topps-2025/SQCAD
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Shenshen Gao
+  - Junrui Wei
+  - Zhao Zhang
+  - Ju Zhang
+  published: '2026-12-24'
+  arxiv: '2612.40302'
+- id: '2612.39825'
+  title: 'HandyMem: A Live Conversational Memory System for Edge Devices'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - on-device
+  - privacy
+  - systems
+  summary: Presents HandyMem, an on-device personal-assistant conversational memory system running
+    end-to-end on Android, iPhone, and Raspberry Pi 5 with zero LLM calls on the write path—storing
+    raw turns, resolving relative dates with rules, reranking via a cross-encoder, and answering
+    with a 1.7B reader—outperforming at least 9 of 11 local configurations on LoCoMo at a fraction
+    of the energy cost.
+  urls:
+    paper: https://arxiv.org/abs/2612.39825
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Jiayi Chen
+  - Guiling Wang
+  published: '2026-12-23'
+  arxiv: '2612.39825'
+- id: '2612.40094'
+  title: What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval
+  year: 2026
+  venue: AAAI 2027 FrontierIR Workshop
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - retrieval
+  - evaluation
+  summary: Empirically evaluates candidate availability, reranking, and memory representation for
+    conversational assistants under 512–8192 token budgets on LongMemEval and LoCoMo, finding that
+    zero-shot cross-encoder reranking over a hybrid top-50 candidate pool improves 512-token answer
+    accuracy by +22.6 pp on LongMemEval and +11.0 pp on LoCoMo.
+  urls:
+    paper: https://arxiv.org/abs/2612.40094
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Keerthi Koneru
+  - Sheethal Kumar
+  - Ramesh Radhakrishnan
+  published: '2026-12-24'
+  arxiv: '2612.40094'
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
@@ -5534,6 +5663,56 @@ entries:
   - Alex Davidson
   published: '2026-12-23'
   arxiv: '2612.38128'
+- id: '2612.40629'
+  title: 'Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - memory
+  - delegation
+  - security
+  summary: Identifies 'authorization amplification,' where poisoned, stale, or derived long-term
+    memories (via summarization, merging, or replay) steer agents into unauthorized tool arguments,
+    and introduces an evaluation benchmark plus ATLAS-Scope, an authorization control plane
+    compiling authenticated delegations into argument-level receipts (0.84% average unauthorized
+    tool-call rate and 95.56% benign task success across ten panels).
+  urls:
+    paper: https://arxiv.org/abs/2612.40629
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Cheng Liu
+  - Xingyu Li
+  - Xiaolei Liu
+  published: '2026-12-24'
+  arxiv: '2612.40629'
+- id: '2612.41075'
+  title: Decomposing the Residue of Deletion Requests in Agent Memory
+  year: 2026
+  venue: WSDM 2027 Context4Agents (Oral)
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - privacy
+  - memory
+  - forgetting
+  summary: Studies why user deletion requests in long-term personal-assistant memory leave
+    recoverable residue across derived summaries, entity indexes, and corroborating retained
+    entries, decomposing whether failures stem from incomplete dependency tracking versus overly
+    narrow deletion scope.
+  urls:
+    paper: https://arxiv.org/abs/2612.41075
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Zhimei Chen
+  - Mu Chen
+  published: '2026-12-24'
+  arxiv: '2612.41075'
 - id: '2612.02238'
   title: Robust LLM-based User Simulation With Trained Latent-State Dynamics
   year: 2026
