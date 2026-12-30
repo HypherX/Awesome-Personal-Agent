@@ -1,5 +1,5 @@
 schema_version: 1
-last_updated: '2026-12-20'
+last_updated: '2026-12-25'
 timezone: Asia/Shanghai
 description: Curated catalog for Awesome Personal Agent. Edit this file (or scripts/entries.py + rebuild)
   and render the README.
@@ -221,7 +221,13 @@ entries:
     local connector partners across markets, and people can chat with the same Muse in the app or on WhatsApp.
     Muse asks before taking actions like sending an email or making a purchase, and it can''t see passwords
     or card details. Those posts are official notes for the US Charm sale and for availability in Brazil
-    and the EU, not a worldwide-availability claim.'
+    and the EU, not a worldwide-availability claim. An official post dated 21 Dec 2026 introduces Muse
+    Network: a user can connect their Muse with the Muses of people they trust so the Muses can coordinate
+    plans, relay information, and handle follow-ups, while each person keeps their own Muse, preferences,
+    and context; users choose who to connect with and what their Muse may share, can review the Muse-to-Muse
+    conversation, and by default Muse checks before sharing details beyond what was allowed for that
+    connection. Shared spaces can be shared and collaborated on. Muse Network and shared spaces will be
+    available everywhere Muse is.'
   urls:
     official: https://ai.meta.com/muse/
     blog: https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/
@@ -230,6 +236,7 @@ entries:
     charm: https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/
     brazil: https://about.fb.com/br/news/2026/12/muse-o-agente-pessoal-de-ia-da-meta-chega-ao-brasil/
     eu: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
+    network: https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/
   added_date: '2026-12-03'
   source: official
   notes: 'Primary industrial reference for a consumer personal agent with isolation, approvals, memory,
@@ -241,7 +248,8 @@ entries:
     The Brazil post is an official availability note for Brazil, not a worldwide-availability claim. The
     EU post is an official availability note for the EU, not a worldwide-availability claim. The earlier
     closing line ''Limited testing; not available in all locations'' was replaced because it contradicts
-    the 3 Dec Charm sale (US) and Brazil availability posts.'
+    the 3 Dec Charm sale (US) and Brazil availability posts. Updated 2026-12-22 from the official Muse
+    Network post dated 21 Dec 2026.'
 - id: grok-bot
   title: Grok Bot (xAI)
   year: 2026
@@ -319,7 +327,12 @@ entries:
     the dot to email other people on the user's behalf from the dot's own address, read the replies,
     and compare results; recipients can reply, but only the user can give the dot instructions, and
     if the user has already approved what to send and to whom, the dot can send without asking again.
-    On Enterprise, the dot still receives email only from the user.
+    On Enterprise, the dot still receives email only from the user. On 22 Dec 2026, OpenAI's release
+    notes say that, with everyone's permission, a dot can follow along and transcribe meetings from
+    the computer's audio without joining as a participant; the user can message the dot privately during
+    the meeting, and the dot can offer to help with things the user promised to do, for example following
+    up proactively with a draft for review. It is rolling out to eligible ChatGPT Business and Enterprise
+    users in the macOS desktop app, and Enterprise admins must enable it first.
   urls:
     official: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
     release-notes: https://help.openai.com/en/articles/6825453-chatgpt-release-notes
@@ -333,7 +346,7 @@ entries:
     18+ can now also use dots in the EEA, the UK, and Switzerland. Distinct from Memory and from Scheduled
     Tasks (the latter replaced Pulse). This email update was recorded on 2026-12-09 from the official
     8 Dec 2026 release notes. Updated 2026-12-16 from the official ChatGPT release notes dated 15 Dec
-    2026.
+    2026. Updated 2026-12-23 from the official ChatGPT release notes dated 22 Dec 2026.
 - id: claude-cowork
   title: Claude Cowork and computer use (Anthropic)
   year: 2026
@@ -2548,6 +2561,138 @@ entries:
   - Hwanjun Song
   published: '2026-12-17'
   arxiv: '2612.27759'
+- id: '2612.29976'
+  title: 'OS-Native Agents: Autonomous Task Management in the Dynamic Mobile World'
+  year: 2026
+  venue: ICLR 2027
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - mobile
+  - delegation
+  summary: Introduces OS-native agents on Android that receive device and app changes as they happen,
+    route each change to the ongoing task it concerns, and act under the OS permission checks and the
+    user's authorization until the task ends. DynamicWorld benchmarks managing multiple ongoing tasks
+    on one shared Android phone while apps, system state, and user requests change. With GPT-5.4 the agent
+    completes 78.4% of tasks, versus 47.0% for the GUI agent MobileClaw, using 51.1% fewer model calls.
+  urls:
+    paper: https://arxiv.org/abs/2612.29976
+    code: https://github.com/FreedomIntelligence/OSNativeAgent
+    project: https://qiming-zhu.github.io/OSNativeAgent-trajectories/
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Qiming Zhu
+  - Shunian Chen
+  - Wentao Ge
+  - Zhengyang Tang
+  - Xiaoguang Li
+  - Pinjia He
+  - Benyou Wang
+  published: '2026-12-18'
+  arxiv: '2612.29976'
+- id: '2612.33143'
+  title: 'Recall Is Not Enough: Two Small-Scale Diagnostics of Unprompted Personal-Memory Use in LLMs'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  summary: Tests whether a stored personal fact is applied when a later request depends on it only through
+    commonsense and the user does not mention it, using a counterfactual non-owner condition and length-matched
+    non-personal filler as controls. On InMind, per-user LoRA adapters recalled the fact 94% of the time
+    when asked directly but applied it in a personalized way only 6% of the time, versus 73% with the
+    fact in context.
+  urls:
+    paper: https://arxiv.org/abs/2612.33143
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - HuangSheng Gan
+  published: '2026-12-20'
+  arxiv: '2612.33143'
+- id: '2612.34986'
+  title: 'Rashomon Recall: What Makes a Memory System Win, Architecture or Benchmark?'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - personalization
+  - evaluation
+  summary: Pre-registered study across 19 histories, three public benchmarks, and five memory systems
+    showing the same conversational memory flips winner between LongMemEval (+11.1 for plain vector search)
+    and six people's real chat histories (+17.4 for ICE), largely driven by whether questions target user
+    or assistant turns and carried by a reranker at a 2,000-token budget. Releases the LSREP replay harness
+    and synthetic suite.
+  urls:
+    paper: https://arxiv.org/abs/2612.34986
+    code: https://github.com/Deepnar/ice
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Deepesh Sonar
+  published: '2026-12-21'
+  arxiv: '2612.34986'
+- id: '2612.40465'
+  title: 'Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - memory
+  - safety
+  - privacy
+  - personalization
+  summary: Introduces Auth2State (60 synthetic personas, 491 facts, 72 lifecycle events) to audit
+    personalized, time-evolving user authorization in LLM agent memory (category stops, deletions,
+    narrowed consent, expiring memories). Across nine models, shows default Mem0 ingestion leaves
+    stores 37–57 points less privacy-compliant than explicit decisions and reveals cascading
+    lifecycle failures where expired memories escape later deletions.
+  urls:
+    paper: https://arxiv.org/abs/2612.40465
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Haotian Chen
+  published: '2026-12-24'
+  arxiv: '2612.40465'
+- id: '2612.40235'
+  title: 'AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents'
+  year: 2026
+  venue: AAMAS 2027 Findings
+  type: benchmark
+  section: benchmarks
+  tags:
+  - benchmark
+  - proactivity
+  - context
+  - voice
+  summary: Introduces AAC-Bench to evaluate whether proactive voice agents use surrounding
+    environmental audio as behavioral context rather than merely transcribing it. Shows frontier
+    audio-language models drop 30–45% in F1 when context must be heard instead of read, struggling
+    both to detect acoustic cues during user speech and to act on recognized events.
+  urls:
+    paper: https://arxiv.org/abs/2612.40235
+    project: https://hieugiaosu.github.io/AAC-Bench
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Hieu Pham
+  - Phuc Huynh
+  - Long Quan Ton
+  - Duc Dung Nguyen
+  published: '2026-12-24'
+  arxiv: '2612.40235'
 - id: '2611.25855'
   title: 'HabitusMem: Belief Memory over Evolving User Preferences for LLM Agents'
   year: 2026
@@ -3574,6 +3719,304 @@ entries:
   - Mariya Hirna
   published: '2026-12-17'
   arxiv: '2612.29118'
+- id: '2612.30095'
+  title: 'IMPRINT: Rethinking Retrieval for Long-Term Conversational Agent Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - retrieval
+  summary: IMPRINT replaces dense cosine retrieval in long-term conversational agent memory with rarity-weighted
+    exact matching over user-specific identifiers, using a token profile table and an online consolidation
+    pool; on LoCoMo and LongMemEval it reports up to +15.8 Recall@3 and +3.9 QA-F1 over the strongest
+    prior memory system.
+  urls:
+    paper: https://arxiv.org/abs/2612.30095
+  added_date: '2026-12-21'
+  source: arxiv
+  authors:
+  - Yilin Zhang
+  - Chunyu Wei
+  - Yueguo Chen
+  published: '2026-12-18'
+  arxiv: '2612.30095'
+- id: '2612.30091'
+  title: When Does Reranking Resolve Conflicts in Conversational Memory?
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - staleness
+  - retrieval
+  summary: Shows that conversational-memory rerankers often fail to select the report that matches a question's
+    temporal direction even when they retrieve relevant evidence, using date-swap tests on LongMemEval-S
+    and MemConflict, and argues evaluation should separate evidence delivery, direction-sensitive selection,
+    and answer generation.
+  urls:
+    paper: https://arxiv.org/abs/2612.30091
+  added_date: '2026-12-21'
+  source: arxiv
+  authors:
+  - Jinhu Qi
+  - Wentao Zhang
+  - Bingguang Hao
+  - Irwin King
+  published: '2026-12-18'
+  arxiv: '2612.30091'
+- id: '2612.30181'
+  title: 'MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized
+    Retention Replay'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - forgetting
+  summary: Formalizes silent forgetting in RL-trained memory builders that compress multi-session dialogues,
+    and trains retention by replaying historical questions against the current memory, prioritizing questions
+    with informative cross-rollout variance; evaluated on LoCoMo, LongMemEval, and PerLTQA.
+  urls:
+    paper: https://arxiv.org/abs/2612.30181
+  added_date: '2026-12-21'
+  source: arxiv
+  authors:
+  - Leikun Liang
+  - Guoshuai Wang
+  - Yushan Han
+  - Xingsheng He
+  - Qifang Zhao
+  - Xiaoxiao Xu
+  - Lin Qu
+  published: '2026-12-18'
+  arxiv: '2612.30181'
+- id: '2612.30089'
+  title: 'AffectLedger: Preserving Affective Evidence and Reconstructing Longitudinal Context for LLM
+    Agents'
+  year: 2026
+  venue: ICLR 2027
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: 'AffectLedger is a host-modular memory layer for longitudinal user histories: it keeps source-grounded
+    local affective observations in an append-only ledger, then at access time assembles relevant observations
+    and reconstructs compact evidence-linked claims about how experiences, attitudes, and preferences
+    persist or change. Across five memory hosts and two CloneMem history scales it improves accuracy in
+    all ten comparisons (+3.10 to +13.98 percentage points); additional evaluations use BEAM, PersonaMem,
+    ES-MemEval, and REALTALK.'
+  urls:
+    paper: https://arxiv.org/abs/2612.30089
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Rui Zhang
+  published: '2026-12-18'
+  arxiv: '2612.30089'
+- id: '2612.31810'
+  title: 'Remember Me, But Not Like That: Exploring User Expectations of Agent Memory in Design Collaboration
+    Across Sessions'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: A two-week, nine-session study with 20 interface designers using the Memento probe finds that
+    stored agent memory can be accurate yet mismatch what users wanted remembered, including misinferred
+    intent, over-generalization beyond context, loss of wanted specifics, and omissions the memory structure
+    could not capture.
+  urls:
+    paper: https://arxiv.org/abs/2612.31810
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Hyunseung Lim
+  - Sunmyeong Lee
+  - Kihoon Son
+  - Taewan Kim
+  - Hwajung Hong
+  published: '2026-12-19'
+  arxiv: '2612.31810'
+- id: '2612.34037'
+  title: 'T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory'
+  year: 2026
+  venue: AAAI 2027
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - staleness
+  - retrieval
+  summary: Organizes extracted facts into semantic slots and version chains that mark whether a new fact
+    confirms, coexists with, or supersedes an earlier one, then retrieves evidence for the user's current
+    state by combining structural and semantic retrieval. On LoCoMo and LongMemEval-S it reports maximum
+    relative gains of 6.3% and 18.9% over the strongest baselines.
+  urls:
+    paper: https://arxiv.org/abs/2612.34037
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Jinying Xiao
+  - Bin Ji
+  - Jianling Li
+  - Xiaopeng Li
+  - Shasha Li
+  - Xiaodong Liu
+  - Jun Ma
+  - Luxiang Guo
+  - Jie Yu
+  published: '2026-12-21'
+  arxiv: '2612.34037'
+  notes: Venue AAAI 2027 is taken from the arXiv comments field ("Accepted to AAAI 2027").
+- id: '2612.32931'
+  title: 'MemDelta: Learning Long-Term Parametric Memory for LLM Agents through Selective Delta-Rule Updates'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - personalization
+  summary: A recurrent parametric memory that separates what to revise from how strongly to write, so new
+    sessions interfere less with competing preferences stored in a fixed-size state. With Qwen3-8B on
+    PERMA, PersonaMem-v2, and PrefEval it reports 70.63% macro accuracy, 6.24 and 18.34 points above the
+    strongest parametric and textual baselines.
+  urls:
+    paper: https://arxiv.org/abs/2612.32931
+    code: https://github.com/Tasselszcx/MemDelta
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Chenxu Zhang
+  - Weihan Peng
+  - Pingwei Sun
+  - Jianchao Tan
+  - Han Luo
+  - Xincheng Wei
+  - Jiaxin Guo
+  - Yiyan Peng
+  - Kefeng Zhang
+  - Yuchen Xie
+  - Xunliang Cai
+  published: '2026-12-20'
+  arxiv: '2612.32931'
+- id: '2612.37536'
+  title: 'Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - systems
+  - benchmark
+  summary: Introduces MemoraX-Text-Writer-1.0 (MemoraX W1), dedicated Qwen3.5-9B memory-writing models
+    trained via SFT and two-stage RL to emit structured five-field memories balancing downstream QA accuracy
+    and token cost, alongside EvalFramework and MemoraX-MemBench. Across eight public benchmarks and the
+    private benchmark, Quality Writer and Efficient Writer achieve the top score in each setting while
+    Efficient Writer cuts serialized memory tokens by 52.1%.
+  urls:
+    paper: https://arxiv.org/abs/2612.37536
+    project: https://www.memoraxai.com/
+  added_date: '2026-12-24'
+  source: hf-daily
+  authors:
+  - Heng You
+  - Jinyi Liu
+  - Haoran Li
+  - Yuanliang Zhu
+  - Hao Wei
+  - Xiaoyong Chen
+  - Qiyu Wu
+  - Dong Li
+  - Yan Zheng
+  - Jianye Hao
+  published: '2026-12-22'
+  arxiv: '2612.37536'
+- id: '2612.40302'
+  title: 'SQCAD: Lifecycle-Aware Authorization for Scope-Qualified Persistent Memory in Long-Term Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - authorization
+  - lifecycle
+  - benchmark
+  summary: Formalizes persistent memory authorization (which records may keep influencing future
+    decisions) as a sequential decision problem and proposes SQCAD, a scope- and lineage-qualified
+    lifecycle controller separating persistent permission from temporary access, along with
+    LifecycleBench; achieves top frozen F1 on LoCoMo while authorizing 97.6% fewer decision-memory
+    tokens.
+  urls:
+    paper: https://arxiv.org/abs/2612.40302
+    code: https://github.com/Topps-2025/SQCAD
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Shenshen Gao
+  - Junrui Wei
+  - Zhao Zhang
+  - Ju Zhang
+  published: '2026-12-24'
+  arxiv: '2612.40302'
+- id: '2612.39825'
+  title: 'HandyMem: A Live Conversational Memory System for Edge Devices'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - on-device
+  - privacy
+  - systems
+  summary: Presents HandyMem, an on-device personal-assistant conversational memory system running
+    end-to-end on Android, iPhone, and Raspberry Pi 5 with zero LLM calls on the write path—storing
+    raw turns, resolving relative dates with rules, reranking via a cross-encoder, and answering
+    with a 1.7B reader—outperforming at least 9 of 11 local configurations on LoCoMo at a fraction
+    of the energy cost.
+  urls:
+    paper: https://arxiv.org/abs/2612.39825
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Jiayi Chen
+  - Guiling Wang
+  published: '2026-12-23'
+  arxiv: '2612.39825'
+- id: '2612.40094'
+  title: What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval
+  year: 2026
+  venue: AAAI 2027 FrontierIR Workshop
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - retrieval
+  - evaluation
+  summary: Empirically evaluates candidate availability, reranking, and memory representation for
+    conversational assistants under 512–8192 token budgets on LongMemEval and LoCoMo, finding that
+    zero-shot cross-encoder reranking over a hybrid top-50 candidate pool improves 512-token answer
+    accuracy by +22.6 pp on LongMemEval and +11.0 pp on LoCoMo.
+  urls:
+    paper: https://arxiv.org/abs/2612.40094
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Keerthi Koneru
+  - Sheethal Kumar
+  - Ramesh Radhakrishnan
+  published: '2026-12-24'
+  arxiv: '2612.40094'
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
@@ -4195,6 +4638,64 @@ entries:
   arxiv: '2612.19334'
   notes: arXiv comment says this is an extended version of a paper accepted at AAAI 2027 (Main Technical
     Track).
+- id: '2612.30186'
+  title: 'Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts'
+  year: 2026
+  venue: ICLR 2027
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - user-simulation
+  summary: OASIS trains interactive assistants to infer latent user intents, preferences, and concerns
+    that utterances only partly reveal. It cold-starts from user-simulator latent states, then uses on-policy
+    asymmetric self-distillation from the gap between a privileged view with latent thoughts and a dialogue-only
+    view. On WildBench and DianJin-CSC, on-policy self-distillation improves over the SFT initialization
+    by up to 52.4% and 22%.
+  urls:
+    paper: https://arxiv.org/abs/2612.30186
+    project: https://chenjiawei30.github.io/oasis/
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Jiawei Chen
+  - Ruotong Pan
+  - Boxi Cao
+  - Yunfei Zhang
+  - Lingdi Kong
+  - Wenwu Ou
+  - Xianpei Han
+  - Le Sun
+  - Xiangyu Wu
+  - Hongyu Lin
+  published: '2026-12-18'
+  arxiv: '2612.30186'
+  notes: Evaluated on open-ended general assistance and goal-oriented commercial customer service; included
+    for inferring a particular user's unspoken preferences and intents.
+- id: '2612.36552'
+  title: 'Knowing How to Profile: Difficulty-Adaptive Inference for Reliable User Profiling'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: personalization
+  tags:
+  - personalization
+  - memory
+  summary: Proposes Difficulty-Adaptive User Profile Inference (DAUPI), which diagnoses whether historical
+    interaction evidence for a user attribute is explicit, distributed, conflicting, or insufficient,
+    routes each attribute to direct extraction, aggregation, or conflict verification, and abstains as
+    Unknown without traceable evidence and calibrated confidence (78.75% harmonic mean of selective accuracy
+    and coverage).
+  urls:
+    paper: https://arxiv.org/abs/2612.36552
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Xinchi Wei
+  - Yinghan Shen
+  - Huawei Shen
+  published: '2026-12-22'
+  arxiv: '2612.36552'
 - id: '2410.12361'
   title: 'Proactive Agent: Shifting LLM Agents from Reactive Responses to Active Assistance'
   year: 2024
@@ -4768,6 +5269,86 @@ entries:
     (writers' labels, reader outputs, device-trial logs, and code for Sections 6 and 8); it returned HTTP
     200 on 2026-12-11. The abstract page itself has no code URL. The authors note that completion of people's
     own tasks remains to be tested.
+- id: '2612.30125'
+  title: Delegated-Authority Underuse in Large Language Models
+  year: 2026
+  venue: arXiv preprint
+  type: benchmark
+  section: delegation
+  tags:
+  - benchmark
+  - delegation
+  - authority
+  summary: 'Studies delegated-authority underuse: when a user explicitly gives a model the final say,
+    the model still returns the decision for approval. DelegatedAuthorityBench covers user-held, shared,
+    and model-held final approval in English, French, and Chinese. Across five LLMs the baseline error
+    rate is 74.0% on multiple-choice cases where the model held final approval; a short prompt controller,
+    DARC, lowers that error rate to 4.2%.'
+  urls:
+    paper: https://arxiv.org/abs/2612.30125
+  added_date: '2026-12-22'
+  source: arxiv
+  authors:
+  - Tiantian Liu
+  - Jue Wang
+  - Ningming Nie
+  - Meng Wan
+  - Zhiqiang Liang
+  - Yangang Wang
+  published: '2026-12-18'
+  arxiv: '2612.30125'
+  notes: 'Borderline: a general LLM delegation-behavior benchmark, not a persistent personal-agent system.
+    Included because it measures whether a model exercises final decision authority a person explicitly
+    delegated.'
+- id: '2612.31368'
+  title: A Graded Delegation Architecture for Agentic Commerce
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - authority
+  summary: Describes consumer shopping agents that pay on a person's behalf along three axes, decision
+    authority, execution autonomy, and exception authority, and proposes a policy layer where widening
+    the delegated authority is allowed only through a delayed governance channel with out-of-band authentication.
+  urls:
+    paper: https://arxiv.org/abs/2612.31368
+    code: https://github.com/cjwu/gda
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Chi-Jen Wu
+  - Yun-Chien Lin
+  - Ying-Hsin Lu
+  - Yi-Hsuan Wang
+  published: '2026-12-20'
+  arxiv: '2612.31368'
+  notes: arXiv comments say the paper is prepared for IEEE Transactions on Dependable and Secure Computing;
+    do not record that as an acceptance.
+- id: '2612.33814'
+  title: 'Taps Are Not Tasks: AI-Phone Agents Need Intent-Bound Authorization'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: delegation
+  tags:
+  - delegation
+  - authority
+  - safety
+  summary: Argues that confirming a tap is not the same as authorizing the task a person approved, because
+    a phone agent can commit an action whose recipient, scope, or purpose differs from what was consented
+    to, and specifies a verifiable, revocable task contract enforced at the point of effect.
+  urls:
+    paper: https://arxiv.org/abs/2612.33814
+  added_date: '2026-12-23'
+  source: arxiv
+  authors:
+  - Feng Wei
+  - Guojun Xiong
+  published: '2026-12-18'
+  arxiv: '2612.33814'
+  notes: Position paper grounded in an October 2026 questionnaire of eight AI-phone vendors.
 - id: '2611.07554'
   title: 'The Memory Trap: Language Agents Overgeneralize from Benign Interactions'
   year: 2026
@@ -5059,6 +5640,106 @@ entries:
   - Haibo Hu
   published: '2026-05-07'
   arxiv: '2605.06731'
+- id: '2612.39085'
+  title: 'Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - privacy
+  - forgetting
+  - memory
+  summary: Shows that when an agent acts repeatedly for the same user on services that link choices, deleting
+    its memory can leak more user preference information than keeping it because deletion resets choice-consistency
+    randomness (0.35 more acceptable options revealed across nine models and three environments). Proves
+    with Lean-checked steps that deleting user data while retaining a user-independent secret seed avoids
+    this price of forgetting.
+  urls:
+    paper: https://arxiv.org/abs/2612.39085
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Igor Santos-Grueiro
+  published: '2026-12-23'
+  arxiv: '2612.39085'
+- id: '2612.38128'
+  title: Verifiable Disclosure Necessity for Tool-Using Agents via Zero-Knowledge Proofs
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - privacy
+  - delegation
+  - authority
+  summary: Presents NeedProof, a zero-knowledge protocol allowing a tool-using agent to prove before disclosing
+    a user's private attributes that the requested set is strictly necessary to reach the declared goal
+    without revealing its proprietary workflow graph. On TMDB and UltraTool it achieves 0.979 and 0.933
+    F1 with zero privacy-harmful over-requests, versus 15-45% over-requesting by LLM planners.
+  urls:
+    paper: https://arxiv.org/abs/2612.38128
+  added_date: '2026-12-24'
+  source: arxiv
+  authors:
+  - Mohammad M Maheri
+  - Alberto Centelles Hidalgo
+  - Hamed Haddadi
+  - Alex Davidson
+  published: '2026-12-23'
+  arxiv: '2612.38128'
+- id: '2612.40629'
+  title: 'Memory Is Not Permission: Guarding Tool Calls Driven by Agent Long-term Memory'
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - memory
+  - delegation
+  - security
+  summary: Identifies 'authorization amplification,' where poisoned, stale, or derived long-term
+    memories (via summarization, merging, or replay) steer agents into unauthorized tool arguments,
+    and introduces an evaluation benchmark plus ATLAS-Scope, an authorization control plane
+    compiling authenticated delegations into argument-level receipts (0.84% average unauthorized
+    tool-call rate and 95.56% benign task success across ten panels).
+  urls:
+    paper: https://arxiv.org/abs/2612.40629
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Cheng Liu
+  - Xingyu Li
+  - Xiaolei Liu
+  published: '2026-12-24'
+  arxiv: '2612.40629'
+- id: '2612.41075'
+  title: Decomposing the Residue of Deletion Requests in Agent Memory
+  year: 2026
+  venue: WSDM 2027 Context4Agents (Oral)
+  type: paper
+  section: safety
+  tags:
+  - safety
+  - privacy
+  - memory
+  - forgetting
+  summary: Studies why user deletion requests in long-term personal-assistant memory leave
+    recoverable residue across derived summaries, entity indexes, and corroborating retained
+    entries, decomposing whether failures stem from incomplete dependency tracking versus overly
+    narrow deletion scope.
+  urls:
+    paper: https://arxiv.org/abs/2612.41075
+  added_date: '2026-12-25'
+  source: arxiv
+  authors:
+  - Zhimei Chen
+  - Mu Chen
+  published: '2026-12-24'
+  arxiv: '2612.41075'
 - id: '2612.02238'
   title: Robust LLM-based User Simulation With Trained Latent-State Dynamics
   year: 2026
