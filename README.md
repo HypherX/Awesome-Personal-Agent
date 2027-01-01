@@ -1,12 +1,12 @@
 # Awesome Personal Agent
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![entries](https://img.shields.io/badge/entries-209-blue) ![License](https://img.shields.io/badge/License-CC0_1.0-lightgrey) ![Updated](https://img.shields.io/badge/Updated-2026--12--25-green)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![entries](https://img.shields.io/badge/entries-210-blue) ![License](https://img.shields.io/badge/License-CC0_1.0-lightgrey) ![Updated](https://img.shields.io/badge/Updated-2026--12--25-green)
 
 A curated, survey-grade list of **personal agents** — long-lived AI assistants grounded in a *particular person's* life, preferences, memory, and authority — with an emphasis on **personalization and proactivity (P&P)**.
 
 > **中文简介。** 本仓库是面向高质量综述的 Personal Agent（个人智能体）精选目录：先给出可操作的定义与分类，再收录经过核对的论文、基准与产品。关注以特定自然人为中心的长生命周期助手，尤其是个性化与主动性，并覆盖记忆、授权、时空上下文与安全治理。它不是通用 tool-use / 编程 agent / RAG 的链接合集。分类依据与收录标准见 [TAXONOMY.md](TAXONOMY.md)；结构化条目在 [`data/catalog.yml`](data/catalog.yml)，本 README 由 [`scripts/render_readme.py`](scripts/render_readme.py) 生成。
 
-Maintained as a backbone for a survey on personalization and proactivity for LLM agents. Last updated **2026-12-25 (Asia/Shanghai)**. 209 curated entries (benchmark 69, paper 117, product 13, resource 4, survey 6). Every included HTTP(S) link was fetched during curation; 404s were dropped or flagged.
+Maintained as a backbone for a survey on personalization and proactivity for LLM agents. Last updated **2026-12-25 (Asia/Shanghai)**. 210 curated entries (benchmark 69, paper 118, product 13, resource 4, survey 6). Every included HTTP(S) link was fetched during curation; 404s were dropped or flagged.
 
 ## What a personal agent is
 
@@ -71,7 +71,7 @@ flowchart TB
 - [Surveys (6)](#surveys)
 - [Products and Systems (16)](#products-and-systems)
 - [Benchmarks and Evaluation (66)](#benchmarks-and-evaluation)
-- [Memory (49)](#memory)
+- [Memory (50)](#memory)
 - [Personalization (24)](#personalization)
 - [Proactivity (15)](#proactivity)
 - [Context, World, and Time (4)](#context-world-and-time)
@@ -235,6 +235,7 @@ flowchart TB
 - **What Matters Under a Token Budget? An Empirical Study of Conversational Memory Retrieval** (2026, AAAI 2027 FrontierIR Workshop) — Empirically evaluates candidate availability, reranking, and memory representation for conversational assistants under 512–8192 token budgets on LongMemEval and LoCoMo, finding that zero-shot cross-encoder reranking over a hybrid top-50 candidate pool improves 512-token answer accuracy by +22.6 pp on LongMemEval and +11.0 pp on LoCoMo. [[paper](https://arxiv.org/abs/2612.40094)]  `#memory` `#retrieval` `#evaluation`
 - **When Does Reranking Resolve Conflicts in Conversational Memory?** (2026, arXiv preprint) — Shows that conversational-memory rerankers often fail to select the report that matches a question's temporal direction even when they retrieve relevant evidence, using date-swap tests on LongMemEval-S and MemConflict, and argues evaluation should separate evidence delivery, direction-sensitive selection, and answer generation. [[paper](https://arxiv.org/abs/2612.30091)]  `#memory` `#staleness` `#retrieval`
 - **When Should LLM Agents Forget? Memory Filtering Under Query-Critical Resolver Errors** (2026, arXiv preprint) — Analyzes hard-deletion risk: mistakenly dropping a query-critical fact is far more damaging than keeping an extra one, so forgetting should be cost-sensitive. [[paper](https://arxiv.org/abs/2611.17338)]  `#memory` `#forgetting` `#risk`
+- **Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction** (2026, arXiv preprint) — Distills each user's agent trajectories into lessons and assigns every lesson to a user-agent pair, user, agent, or global scope, so stated preferences stay with the person while private facts are kept out of memory other users can read. Introduces CrossLearnBench; with five users and seven agents, it keeps up to 90% of stated preferences, and at most 0.02% of privacy probes find a planted private fact in a forbidden scope. [[paper](https://arxiv.org/abs/2611.10439)]  `#memory` `#privacy` `#personalization` `#benchmark`
 - **In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents** (2025, ACL 2025) — Reflective Memory Management (RMM) for long-term personalized dialogue agents, combining prospective and retrospective memory updates. [[paper](https://arxiv.org/abs/2503.08026)]  `#memory` `#reflection` `#dialogue` `#personalization`
 - **O-Mem: Omni Memory System for Personalized, Long Horizon, Self-Evolving Agents** (2025, arXiv preprint) — O-Mem is an omni memory system for personalized, long-horizon, self-evolving agents. [[paper](https://arxiv.org/abs/2511.13593)]  `#memory` `#omni-memory` `#self-evolving` `#personalization`
 - **On Memory Construction and Retrieval for Personalized Conversational Agents** (2025, arXiv preprint) — Studies how to construct and retrieve memory for personalized conversational agents, an influential 2025 method paper on the memory pipeline itself. [[paper](https://arxiv.org/abs/2502.05589)]  `#memory` `#construction` `#retrieval` `#dialogue`
