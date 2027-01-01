@@ -3990,6 +3990,35 @@ entries:
   - Ramesh Radhakrishnan
   published: '2026-12-24'
   arxiv: '2612.40094'
+- id: '2611.10439'
+  title: Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction
+  year: 2026
+  venue: arXiv preprint
+  type: paper
+  section: memory
+  tags:
+  - memory
+  - privacy
+  - personalization
+  - benchmark
+  summary: Distills each user's agent trajectories into lessons and assigns every lesson to a user-agent
+    pair, user, agent, or global scope, so stated preferences stay with the person while private facts
+    are kept out of memory other users can read. Introduces CrossLearnBench; with five users and seven
+    agents, it keeps up to 90% of stated preferences, and at most 0.02% of privacy probes find a planted
+    private fact in a forbidden scope.
+  urls:
+    paper: https://arxiv.org/abs/2611.10439
+  added_date: '2027-01-01'
+  source: arxiv
+  authors:
+  - Yunzhe Wang
+  - Mesut Erhan Unal
+  - Sheng Zhang
+  - Shabnam Ghadar
+  - Peng Tang
+  published: '2026-11-07'
+  arxiv: '2611.10439'
+  notes: Multi-user setting; included for user-scoped memory, stated preferences, and cross-user privacy.
 - id: '2601.07468'
   title: 'Beyond Dialogue Time: Temporal Semantic Memory for Personalized LLM Agents'
   year: 2026
